@@ -1,0 +1,1029 @@
+[
+ {
+  "id": "2130328936668373463",
+  "url": "https://x.com/siddhantmohan1/status/2130328936668373463",
+  "handle": "/siddhantmohan1",
+  "author": "Siddhant Mohan",
+  "date": "2026-12-08T15:49:32.000Z",
+  "text": "Worth trying one open source option before you sign. Disclosure: I built OpenQodex. It's free (Apache-2.0) and runs reviews on your own Claude Code or Codex plan, so there's no per-review contract to sign.",
+  "links": [
+   {
+    "href": "https://t.co/O8zCUUBeAa",
+    "text": "GitHub - openqodex/openqodex: Open source AI code review. A separate reviewer checks your change..."
+   },
+   {
+    "href": "https://t.co/O8zCUUBeAa",
+    "text": "From github.com"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "1 reply, 4 bookmarks, 461 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2130192514326163515",
+  "url": "https://x.com/alaymanguy/status/2130192514326163515",
+  "handle": "/alaymanguy",
+  "author": "Aniket Pawar",
+  "date": "2026-12-08T06:47:27.000Z",
+  "text": "thank me later freeapi.so\nwtf this is crazy freeapi.so\nWTF this is free????? freeapi.so\nthis is for you freeapi.so\nsave this rn freeapi.so",
+  "links": [
+   {
+    "href": "https://t.co/YsPNOhGBEx",
+    "text": "freeapi.so"
+   },
+   {
+    "href": "https://t.co/YsPNOhGBEx",
+    "text": "freeapi.so"
+   },
+   {
+    "href": "https://t.co/YsPNOhGBEx",
+    "text": "freeapi.so"
+   },
+   {
+    "href": "https://t.co/YsPNOhGBEx",
+    "text": "freeapi.so"
+   },
+   {
+    "href": "https://t.co/YsPNOhGBEx",
+    "text": "freeapi.so"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "12 replies, 19 reposts, 208 likes, 499 bookmarks, 26036 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2130164719290130586",
+  "url": "https://x.com/AroraBhavyam/status/2130164719290130586",
+  "handle": "/AroraBhavyam",
+  "author": "Bhavyam Arora",
+  "date": "2026-12-08T04:57:00.000Z",
+  "text": "You don't need a pitch deck, an application or even a warm intro to get upto $25K, just a text message describing what you are building:\n\nIt's called Macrogrants by @willdepue, the ex-OpenAI researcher who helped create Sora & post-train GPT-5, and he's now funding anyone who wants to build something cool...\n\nTagline:  \"we fund cool projects, fast\"\n\n> Grants usually run $500 - $25k\n> There's no application form, you just email/text a short description of your project\n> A rough budget or a link to past work is enough to back it up\n> Approvals take a day or two\n\nCheckout macrogrants.com for more details.\n\nThe first program is claudestronomy.com, a $50K pool Will is seeding himself, covering grants, GPU and model credits for anyone using AI agents on public sky data, and first-timers are welcome!",
+  "links": [
+   {
+    "href": "https://t.co/3jcDMOik9j",
+    "text": "macrogrants.com"
+   },
+   {
+    "href": "https://t.co/lEaA8628AG",
+    "text": "claudestronomy.com"
+   },
+   {
+    "href": "https://t.co/3jcDMOik9j",
+    "text": "Macrogrants Foundation"
+   },
+   {
+    "href": "https://t.co/3jcDMOik9j",
+    "text": "From macrogrants.com"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "35 replies, 58 reposts, 698 likes, 1263 bookmarks, 41180 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2130377751869739132",
+  "url": "https://x.com/zeddotdev/status/2130377751869739132",
+  "handle": "/zeddotdev",
+  "author": "Zed",
+  "date": "2026-12-08T19:03:31.000Z",
+  "text": "There are no PRs in our present.\n\ndelta.dev/blog/pull-requ…",
+  "links": [
+   {
+    "href": "https://t.co/3EelFWsXMy",
+    "text": "delta.dev/blog/pull-requ…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "14 replies, 57 reposts, 1123 likes, 954 bookmarks, 176447 views",
+  "quote": "ThePrimeagen @ThePrimeagen Dec 7 There are no PRs in the future",
+  "quoteUrl": "https://x.com/ThePrimeagen/status/2129746703171608669",
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2130377920824877172",
+  "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+  "handle": "/ClaudeDevs",
+  "author": "ClaudeDevs",
+  "date": "2026-12-08T19:04:11.000Z",
+  "text": "Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.",
+  "links": [
+   {
+    "href": "https://t.co/wT8br5yfsr",
+    "text": "Unhobbling agent harnesses / claude.dev Blog"
+   },
+   {
+    "href": "https://t.co/wT8br5yfsr",
+    "text": "From claude.dev"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "379 replies, 1351 reposts, 13838 likes, 27076 bookmarks, 2838348 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2130248604271161623",
+  "url": "https://x.com/0xRajat/status/2130248604271161623",
+  "handle": "/0xRajat",
+  "author": "Rajat Gupta",
+  "date": "2026-12-08T10:30:20.000Z",
+  "text": "i think custom lint rules are one of the highest leverage ways to scale code quality with coding agents\n\nmost people use linters for formatting and syntax\n\ni’d go much further\n\nhere are 59 lint rules to use for an agent-native codebase:\n\narchitecture\n\n1/ no business logic inside controllers (controllers should handle requests, not become dumping grounds for domain logic)\n\n2/ no database queries inside ui components\n\n3/ no importing private internals of another module (enforce public module interfaces)\n\n4/ no circular dependencies between features\n\n5/ no cross-layer imports (make your architectural boundaries enforceable instead of just documenting them)\n\n6/ no direct instantiation of external service clients (use shared clients with consistent configuration)\n\n7/ enforce complexity limits on files and functions (agents love turning small files into massive ones)\n\n8/ require versioned names for durable workflows (make workflow evolution explicit)\n\ndatabase and performance\n\n9/ no database queries inside loops or map callbacks (catch common n+1 patterns before they reach production)\n\n10/ no select * in production queries (fetch what you actually need)\n\n11/ require pagination on collection endpoints\n\n12/ require transaction wrappers for designated multi-step database writes\n\n13/ no unbounded promise concurrency (agents can accidentally turn a simple batch operation into thousands of simultaneous requests)\n\n14/ require explicit timeouts on external api calls\n\n15/ no synchronous filesystem operations inside request handlers\n\nsecurity and privacy\n\n16/ require authorization middleware on protected routes\n\n17/ require schema validation at api boundaries (never blindly trust external input)\n\n18/ no sensitive fields in application logs\n\n19/ no raw sql string interpolation\n\n20/ no hardcoded credentials or secrets\n\n21/ no direct access to environment variables outside the config module\n\n22/ no unsanitized html rendering\n\n23/ no eval or dynamic function construction\n\nreliability\n\n24/ no empty catch blocks (errors shouldn’t disappear just because an agent doesn’t know how to handle them)\n\n25/ no floating promises\n\n26/ require idempotency keys for payment operations\n\n27/ require explicit retry policies for designated external services\n\n28/ no silent error swallowing\n\n29/ require cleanup for event listeners and subscriptions\n\n30/ require explicit failure handling for background jobs\n\n31/ enforce a consistent error taxonomy (not a new error pattern every time an agent writes a feature)\n\n32/ require structured logging with relevant error metadata\n\ndesign and frontend\n\n33/ no arbitrary tailwind values (use your design system tokens)\n\n34/ no hardcoded colors, spacing or typography\n\n35/ no raw html buttons where design system components exist\n\n36/ no hardcoded z-index values\n\n37/ require accessible labels on interactive elements\n\n38/ no duplicated inline svg icons (use the shared icon library)\n\n39/ require loading, empty and error state handling for designated data-fetching components\n\ncode quality and organization\n\n40/ no any or unsafe type assertions without an approved exception\n\n41/ no ts-ignore\n\n42/ no disabling lint rules without justification\n\n43/ no skipped tests without an issue reference\n\n44/ no placeholder implementations in production code\n\n45/ no mock data outside test and development directories\n\n46/ no deprecated api usage\n\n47/ require named exports (make the codebase easier to search and refactor)\n\n48/ require branded ids at domain boundaries (a user id shouldn’t accidentally become an organization id)\n\n49/ enforce predictable file naming and placement (agents should know where something belongs without searching the entire repo)\n\n50/ require colocated unit tests for designated logic files\n\n51/ enforce one consistent function declaration style (fewer ways to write the same thing means easier search, debugging and refactoring)\n\nai application development\n\n52/ no direct llm calls outside the shared model gateway\n\n53/ require structured output schemas where applicable\n\n54/ require token budgets for agent loops\n\n55/ require execution limits for recursive agent calls\n\n56/ require permission checks for destructive tools\n\n57/ require versioned prompt identifiers\n\n58/ no hardcoded model names outside the model registry\n\n59/ require cost and latency instrumentation for model calls\n\nthe interesting thing is that every code review comment, recurring bug or architectural violation can become a candidate for a new lint rule\n\nmy approach would be:\n\n- identify a recurring mistake\n- turn it into a custom lint rule\n- give the rule a clear and actionable error message\n- let agents fix existing violations\n- enforce it in ci so the same mistake doesn’t come back\n\nsome of these need type-aware or framework-specific rules\n\nothers need runtime checks alongside linting\n\nbut the principle remains the same\n\ni don’t want to keep reminding my agents about the same conventions\n\ni want to encode those conventions into the environment they operate in\n\nevery good lint rule is a little piece of engineering knowledge that compounds\n\nthe more intelligence we give our coding agents, the more important it becomes to give them deterministic guardrails\n\nbe ambitious with what you ask agents to build\n\nbe rigorous about how you let them build it",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "56 replies, 30 reposts, 638 likes, 1346 bookmarks, 55936 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2129988558354280921",
+  "url": "https://x.com/AbhishekEswaran/status/2129988558354280921",
+  "handle": "/AbhishekEswaran",
+  "author": "Abhishek Eswaran",
+  "date": "2026-12-07T17:17:00.000Z",
+  "text": "The product seems super cool but it is not available for everyone. So I gave neon a goal.\n\nBuild a model better than Prose.\n\nIt decided to use a 9B model since that's the one that could fit my gpu. It performed the data curation, model training(SFT, DPO) and after 24 hours the model was ready.\n\nThe model beats Prose on their own slopbench and scores better on both pangram and gptzero.\n\nHF link - huggingface.co/abhisheke203/c…",
+  "links": [
+   {
+    "href": "https://t.co/vADFff7daN",
+    "text": "huggingface.co/abhisheke203/c…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "75 replies, 89 reposts, 2139 likes, 2502 bookmarks, 150459 views",
+  "quote": "Harsha from Slashy @GaddipatiHarsha Dec 3 Introducing Prose, a writing model from @slashylabs that pushes the quality frontier. Prose is already used in production to personalize outbound for AI SDRs, write engaging blog posts for SEO agencies, humanize conversational agents, and write viral social media posts, among",
+  "quoteUrl": "https://x.com/GaddipatiHarsha/status/2128546643347988749",
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2129950509200986403",
+  "url": "https://x.com/nex_ify/status/2129950509200986403",
+  "handle": "/nex_ify",
+  "author": "Nexx",
+  "date": "2026-12-07T14:45:48.000Z",
+  "text": "list of companies offering free startup credits, AI tools and others\n\nsome are worth thousands of dollars.\n\nAI & developer tools:\n→ Devin: devin.ai/startups\n→ Grok: grok.com/builders\n→ Qoder: qoder.com/open-source-ac…\n→ Anthropic (Claude for OSS): claude.com/contact-sales/…\n→ Kimi for Science (deadline: Dec 8): kimi.ai/news/kimi-for-…\n\nCloud & infrastructure:\n→ Google Cloud: cloud.google.com/startup\n→ Cloudflare: cloudflare.com/startups/\n→ AWS Activate: aws.amazon.com/startups/credi…\n→ NVIDIA: nvidia.com/en-us/startups/\n→ Microsoft: portal.startups.microsoft.com/signup\n→ Super Protocol: superprotocol.com/developers/sta…\n→ Together AI: together.ai/startup-accele…\n→ Neon: neon.com/startups\n→ Vercel: vercel.com/startups?ref=a…\n→ Yandex Cloud: yandex.cloud/en/cloud-credi…\n\nOther startup perks:\n→ CoFound Partners (US, UK and Canada only): cofoundpartners.com/solo\n→ xAI startup credits: grok.com/startups\n→ PostHog: us.posthog.com/login?next=/st…\n→ Notion: app.notion.com/onboarding\n→ GitHub Startup Program: github.com/enterprise/sta…\n\nMore startup credit directories:\n→ startupcredits.fyi\n→ startupcreds.com\n→ founden.ai/data/startup-c…\n\nSave this list.",
+  "links": [
+   {
+    "href": "https://t.co/fVEODP7qYR",
+    "text": "devin.ai/startups"
+   },
+   {
+    "href": "https://t.co/RTVuFdgvSV",
+    "text": "grok.com/builders"
+   },
+   {
+    "href": "https://t.co/bzKIkOquit",
+    "text": "qoder.com/open-source-ac…"
+   },
+   {
+    "href": "https://t.co/6ZA7dHVqxw",
+    "text": "claude.com/contact-sales/…"
+   },
+   {
+    "href": "https://t.co/F3mUKmyQW8",
+    "text": "kimi.ai/news/kimi-for-…"
+   },
+   {
+    "href": "https://t.co/FYuIOvtNlC",
+    "text": "cloud.google.com/startup"
+   },
+   {
+    "href": "https://t.co/rbohtJSeF0",
+    "text": "cloudflare.com/startups/"
+   },
+   {
+    "href": "https://t.co/MDLTaXHb8D",
+    "text": "aws.amazon.com/startups/credi…"
+   },
+   {
+    "href": "https://t.co/zVCMXEGBd4",
+    "text": "nvidia.com/en-us/startups/"
+   },
+   {
+    "href": "https://t.co/1QUdkYvGCu",
+    "text": "portal.startups.microsoft.com/signup"
+   },
+   {
+    "href": "https://t.co/U2nwW0vXht",
+    "text": "superprotocol.com/developers/sta…"
+   },
+   {
+    "href": "https://t.co/sSoOWxKvKa",
+    "text": "together.ai/startup-accele…"
+   },
+   {
+    "href": "https://t.co/naSI6ke6Yb",
+    "text": "neon.com/startups"
+   },
+   {
+    "href": "https://t.co/LWaO3OSdYk",
+    "text": "vercel.com/startups?ref=a…"
+   },
+   {
+    "href": "https://t.co/aX62Fhwex8",
+    "text": "yandex.cloud/en/cloud-credi…"
+   },
+   {
+    "href": "https://t.co/wFmgrlpAja",
+    "text": "cofoundpartners.com/solo"
+   },
+   {
+    "href": "https://t.co/jMaYbUm9ct",
+    "text": "grok.com/startups"
+   },
+   {
+    "href": "https://t.co/8BQHvxWaG7",
+    "text": "us.posthog.com/login?next=/st…"
+   },
+   {
+    "href": "https://t.co/LlLnv1uJSE",
+    "text": "app.notion.com/onboarding"
+   },
+   {
+    "href": "https://t.co/KpIkIjlUma",
+    "text": "github.com/enterprise/sta…"
+   },
+   {
+    "href": "https://t.co/kL6ZYv0sGS",
+    "text": "startupcredits.fyi"
+   },
+   {
+    "href": "https://t.co/bvBWXCPzSl",
+    "text": "startupcreds.com"
+   },
+   {
+    "href": "https://t.co/8sKKPMpEMO",
+    "text": "founden.ai/data/startup-c…"
+   },
+   {
+    "href": "https://t.co/eRexuMZH5r",
+    "text": "Devin for Startups"
+   },
+   {
+    "href": "https://t.co/eRexuMZH5r",
+    "text": "From devin.ai"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "17 replies, 55 reposts, 559 likes, 1030 bookmarks, 38771 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2129859074619760924",
+  "url": "https://x.com/woodchipdaddy/status/2129859074619760924",
+  "handle": "/woodchipdaddy",
+  "author": "Jared Smith",
+  "date": "2026-12-07T08:42:28.000Z",
+  "text": "my friend you need colab fleet\n\ngithub.com/ratacat/colab-…\n\nI have 4 accounts, and I train all day long on A100's mostly, never click the button myself",
+  "links": [
+   {
+    "href": "https://t.co/adeNSE27Jb",
+    "text": "github.com/ratacat/colab-…"
+   },
+   {
+    "href": "https://t.co/adeNSE27Jb",
+    "text": "GitHub - ratacat/colab-fleet: Fleet of headless Colab browsers that hunt and hold GPU runtimes, one..."
+   },
+   {
+    "href": "https://t.co/adeNSE27Jb",
+    "text": "From github.com"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "7 replies, 2 reposts, 66 likes, 159 bookmarks, 4949 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2129532783521616088",
+  "url": "https://x.com/KingBootoshi/status/2129532783521616088",
+  "handle": "/KingBootoshi",
+  "author": "BOOTOSHI 👑",
+  "date": "2026-12-06T11:05:55.000Z",
+  "text": "GOD TIER ENGINEERING PROMPT I JUST COOKED RN LOL I’M SO GOATED\n\nThis will allow your development flow for PROD with real users to accelerate a fat multiplier, allowing you to essentially vibe code (aka give product direction) and TRUST that any updates that happen will NOT break any golden user paths/core infrastructure and logic\n\nFirst, thank you @poteto (agent engineering workflow QUEEN- no, EMPRESS) and my friend @alexlavaee (THE KING OF FORMAL VERIFICATION) who both taught me the fundamentals I needed to figure this out\n\n# PROMPT\n\nGoal: Lock this codebase's golden user paths so any future change is proven not to break them.\n\nSuccess means:\n- Every golden path is listed in one registry with its owner files\n- Each path has a formal spec, tests that tie the spec to the real code, and one end-to-end test\n- A short set of core ADRs states the laws\n- Lint and CI enforce those laws, and no agent can skip them\n- AGENTS.md is one lean file that points at all of it\n\nStop when: a change that breaks a golden path fails CI by itself, and a change that touches none of them stays fast.\n\n1. Audit. Read the code and list the golden user paths: the flows that must always work (signup, onboarding, the core loop, billing, each core module). For each, name the entry point, the state it changes, the files that own it, and the tests it has today. One agent per path. Report the gaps before building.\n\n2. One core truth. Find every duplicate path, helper or source of truth on a golden path and move callers onto one owner. Delete what it replaces.\n\n3. Formal verification. Write a spec for each path's state machine (TLA+ and TLC, or the best fit for this stack). Add a broken config per spec that must fail, to prove the check catches bugs. Add a drift lock: a file maps each spec to the code it models, and CI blocks a change to that code with no spec update. Where the path writes to a database, record real writes in tests and check them against the spec.\n\n4. Tests. Give each path one end-to-end test on a seeded database. Map changed files to paths so a change runs only the tests for the paths it touches, plus one full run for changes to the core. Add fuzz tests at every input boundary (prompt, query and logic injection) and prove valid input still passes.\n\n5. ADRs. Write the base laws: one canonical path, one owner per concept, golden paths change only with their proofs passing, the linter is unbypassable.\n\n6. Enforce in code. Turn each ADR into a lint rule (oxlint, ast-grep, or this stack's tools) and a CI check. Make the guards unskippable: CI fails on disable comments, skipped tests, edited guard configs and bypass flags, and the guard files are protected paths too. Every failure message names the fix.\n\n7. AGENTS . md - Rewrite it as one lean file: what done looks like, the golden path registry, the commands to run, where the ADRs live. Write it as the path to follow. Move every rule a machine can check out of prose and into code.\n\n——\n\nRECOMMENDED MODEL TO DO THIS: GEMINI 4 NEON",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "44 replies, 47 reposts, 1115 likes, 2346 bookmarks, 79126 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2129286770781290752",
+  "url": "https://x.com/mylesndav/status/2129286770781290752",
+  "handle": "/mylesndav",
+  "author": "Tochi",
+  "date": "2026-12-05T18:48:21.000Z",
+  "text": "",
+  "links": [
+   {
+    "href": "https://t.co/wrrdf5UBm9",
+    "text": "GitHub - mylesndavid/slackboard: Slackboard: a Slack-style channel-and-thread client for any..."
+   },
+   {
+    "href": "https://t.co/wrrdf5UBm9",
+    "text": "From github.com"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "17 likes, 52 bookmarks, 1522 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128595523787431957",
+  "url": "https://x.com/poteto/status/2128595523787431957",
+  "handle": "/poteto",
+  "author": "lauren",
+  "date": "2026-12-03T21:01:34.000Z",
+  "text": "here's a prompt you can try\n\nAudit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.\n\n1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:\n   - Restates code or types (delete)\n   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)\n   - Irreducible judgment call (candidate to keep, only if concise)\n\n2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.\n\n3. Run a blinded ablation eval before keeping any remaining instructions/skills:\n   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.\n   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).\n   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:\n     - A: full current instructions/skills\n     - B: domain-only instructions\n     - C: minimal root instructions only (0 skills/extra docs)\n   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).\n   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.\n\n4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "588 replies, 2503 reposts, 23452 likes, 59113 bookmarks, 3001234 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128665016585064466",
+  "url": "https://x.com/mernit/status/2128665016585064466",
+  "handle": "/mernit",
+  "author": "Eli Mernit",
+  "date": "2026-12-04T01:37:43.000Z",
+  "text": "PSA: you can rent an H200 for less than $1 on beam.cloud",
+  "links": [
+   {
+    "href": "https://t.co/O2YAndL2uq",
+    "text": "beam.cloud"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "15 replies, 10 reposts, 315 likes, 350 bookmarks, 22322 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128472815917727758",
+  "url": "https://x.com/SandipanKundu42/status/2128472815917727758",
+  "handle": "/SandipanKundu42",
+  "author": "Sandipan Kundu 🛠",
+  "date": "2026-12-03T12:53:59.000Z",
+  "text": "A lot of people are reaching out to get access to these GPUs.\n\nSeems like one of the main challenges is finding providers and capacity.\n\nSo, I built a peer-to-peer, GPU bazzar. Providers can sign up and list available GPUs and users can connect with those providers directly. \n\nLet's ensure compute is not wasted!\n\ngpu-bazaar.tensorant.io",
+  "links": [
+   {
+    "href": "https://t.co/jAHMly2vOj",
+    "text": "gpu-bazaar.tensorant.io"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "2 replies, 5 reposts, 55 likes, 54 bookmarks, 7600 views",
+  "quote": "Sandipan Kundu 🛠 @SandipanKundu42 Dec 2 India's AI efforts are so bad that I am personally aware of more than 11k+ B300 GPUs sitting idle in India region and providers looking to rent it out to foreign AI labs because there is literally no local demand for them. Absolute embarrassment.",
+  "quoteUrl": "https://x.com/SandipanKundu42/status/2128030136725647671",
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128521152884842749",
+  "url": "https://x.com/flick__23/status/2128521152884842749",
+  "handle": "/flick__23",
+  "author": "Venkatesh Dhongadi",
+  "date": "2026-12-03T16:06:03.000Z",
+  "text": "My mom got stuck at BLR airport with zero delay updates, so I built Skye.\n\nskyelive.netlify.app",
+  "links": [
+   {
+    "href": "https://t.co/bi4YzfuLfl",
+    "text": "skyelive.netlify.app"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "33 replies, 32 reposts, 357 likes, 403 bookmarks, 63340 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128505308486189565",
+  "url": "https://x.com/OrcaCyberHQ/status/2128505308486189565",
+  "handle": "/OrcaCyberHQ",
+  "author": "OrcaCyber",
+  "date": "2026-12-03T15:03:05.000Z",
+  "text": "OrcaCyber's Flint 1.1 uncensored / abliterated weights are now live.\n\n39.8B MoE. Only 2.5B active parameters. 262K context.\n\nFlint 1.1 original benchmark results:\n- SWE-bench Pro v2: 91.5%\n- SWE-bench Verified: 76.6%\n- Terminal-Bench 2.1: 64.5%\n- MCP-Atlas: 44.2% → 66.8%\n- Claude Code task completion: 67% → 93.5%\n\nOur abliterated checkpoint shows no statistically significant degradation across tested general reasoning benchmarks.\n\nAvailable in BF16 and MLX. Apache 2.0.\n\nBuilt for coding agents. Released for open research.\n\nGet the weights:",
+  "links": [
+   {
+    "href": "https://t.co/5BhfrgcEr7",
+    "text": "orcarouter/Flint-v1.1-abliterated · Hugging Face"
+   },
+   {
+    "href": "https://t.co/5BhfrgcEr7",
+    "text": "From huggingface.co"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "8 replies, 16 reposts, 145 likes, 119 bookmarks, 12514 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2127833137883312497",
+  "url": "https://x.com/PatrickToulme/status/2127833137883312497",
+  "handle": "/PatrickToulme",
+  "author": "Patrick C Toulme",
+  "date": "2026-12-01T18:32:07.000Z",
+  "text": "One of the best ways to make your app or website faster - simply move less bytes. Less bytes up and less bytes down on wire.\n\nOne of my personal prompts for Gemini Neon in @antigravity \n\n“/goal Use a swarm to minimize the total number of bytes sent and received by my application over the wire. Aim for 50% reduction and make PRs as you go.” \n\nIt sounds simple, but it works.",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "26 replies, 24 reposts, 563 likes, 836 bookmarks, 24641 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128539761963098374",
+  "url": "https://x.com/dreamyskyline/status/2128539761963098374",
+  "handle": "/dreamyskyline",
+  "author": "A",
+  "date": "2026-12-03T17:20:00.000Z",
+  "text": "You can save ~250ms on every Claude Code bash call just by putting your Python hooks in one C binary. 251ms -> 4ms (Linux), 2ms (Mac), same safety checks.\n\nfour fixes did almost all the work, zero safety cut:\n\nreplace Python PreToolUse/PostToolUse hooks with one compiled C binary (251ms -> 4ms on Linux, 2.3ms on Mac). docs: \ncode.claude.com/docs/en/hooks\n\nsplit session-start checks onto a tiny cache and skip vault hints in worker lanes (5.3s -> 220ms).\n\nswap full SQLite backups for VACUUM INTO + zstd under a memory cap, and gate parallel builds on /proc/pressure/cpu (PSI > 40%). sqlite.org/lang_vacuum.ht… docs.kernel.org/accounting/psi…\n\nstrip boilerplate from subagent worktree CLAUDE.md files (15.7 KB -> 195 B).",
+  "links": [
+   {
+    "href": "https://t.co/9juwloxu2L",
+    "text": "code.claude.com/docs/en/hooks"
+   },
+   {
+    "href": "https://t.co/5s9n0hp6w0",
+    "text": "sqlite.org/lang_vacuum.ht…"
+   },
+   {
+    "href": "https://t.co/hDPPMEPTTs",
+    "text": "docs.kernel.org/accounting/psi…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "35 replies, 67 reposts, 1684 likes, 2700 bookmarks, 148481 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128215919084343528",
+  "url": "https://x.com/alannnfx/status/2128215919084343528",
+  "handle": "/alannnfx",
+  "author": "Alan",
+  "date": "2026-12-02T19:53:10.000Z",
+  "text": "A CYBER MODEL THAT BEATS CLAUDE OPUS 5 AND NEVER REFUSES 😳\n\nno lectures, no refusals and no watered down answers\n\nMeet Ergo 1.0 Cyber on @silkcompute\n\n- 45 percent more pentest labs solved than claude opus 5\n- 74.2 percent on agentic coding, above claude opus 5.5\n- 5 times cheaper at $1 input and $3 output\n\nsecurity folks are going to cook with this\n\ntry it here: silkcompute.com",
+  "links": [
+   {
+    "href": "https://t.co/Y08JXxAjMc",
+    "text": "silkcompute.com"
+   },
+   {
+    "href": "https://help.x.com/rules-and-policies/paid-partnerships-policy",
+    "text": "Paid partnership"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "15 replies, 9 reposts, 241 likes, 226 bookmarks, 23603 views",
+  "quote": "Silk Compute @silkcompute Dec 3 Introducing Ergo 1.0 Cyber on Silk Compute: the strongest openly available cyber model. > 45% more pentest labs solved than Claude Opus 5 > 74.2% on agentic coding, above Claude Opus 5.5 > 0 refusals > 5x cheaper: $1 input, $3 output Live now 🧵",
+  "quoteUrl": "https://x.com/silkcompute/status/2128200747250806962",
+  "images": 2,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128400686367010888",
+  "url": "https://x.com/OrcaRouter/status/2128400686367010888",
+  "handle": "/OrcaRouter",
+  "author": "OrcaRouter 🐳",
+  "date": "2026-12-03T08:07:22.000Z",
+  "text": "We had to take down the abliterated weights.\n\nBut we're now opening up our cyber post-trained Amazon Ergo 1.0 via API.\n\nNot fully abliterated or uncensored, but specialized for cybersecurity research.\n\norcarouter.ai/models/orca/or…",
+  "links": [
+   {
+    "href": "https://t.co/EkEj2ORhqO",
+    "text": "orcarouter.ai/models/orca/or…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "19 replies, 15 reposts, 105 likes, 61 bookmarks, 45692 views",
+  "quote": "OrcaCyber @OrcaCyberHQ Dec 3 OMG. The Orca is back. Introducing OrcaCyber Ergo 1.0 — Amazon's frontier intelligence, cyber post-trained. The weights are gone. The research continues. Now live as API on OrcaRouter for verified security researchers. orcarouter.ai/models/orca/or… Orca never stops swimming. Quote OrcaRouter 🐳 @OrcaRouter Dec 3 Update: Removal of Abliterated Amazon Ergo Weights We have …",
+  "quoteUrl": "https://x.com/OrcaCyberHQ/status/2128400240197976282",
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128204729679233100",
+  "url": "https://x.com/tarasshyn/status/2128204729679233100",
+  "handle": "/tarasshyn",
+  "author": "Taras",
+  "date": "2026-12-02T19:08:42.000Z",
+  "text": "Your reminder to do this today:\n\n> Put these links in your Organisation schema under `sameAs`\n\n It helps Google establish your entity and KGMID",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "16 replies, 24 reposts, 629 likes, 1306 bookmarks, 53248 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128203228391395390",
+  "url": "https://x.com/WrongNebula/status/2128203228391395390",
+  "handle": "/WrongNebula",
+  "author": "꙲",
+  "date": "2026-12-02T19:02:44.000Z",
+  "text": "Blink and your model is already done 💥\nI rewrote Blender to 1.1mb in Rust (800x smaller)\n77x faster, 100x lighter (ram), saves up to 15.5x tokens\n\nMade by agents, for agents\nOpen source, skill.md included!\n\ngithub.com/wrong-nebula/f…",
+  "links": [
+   {
+    "href": "https://t.co/4OBplmnGvX",
+    "text": "github.com/wrong-nebula/f…"
+   },
+   {
+    "href": "https://t.co/0EFBiJA2XD",
+    "text": "github.com/wrong-nebula/f…"
+   },
+   {
+    "href": "https://t.co/ecDUqPUuie",
+    "text": "blender.org"
+   },
+   {
+    "href": "https://t.co/xA6EZdkTc4",
+    "text": "x.com/WrongNebula/st…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "329 replies, 966 reposts, 8809 likes, 12643 bookmarks, 1301904 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": true,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128147443107946673",
+  "url": "https://x.com/rnikhilcom/status/2128147443107946673",
+  "handle": "/rnikhilcom",
+  "author": "Nikhil R",
+  "date": "2026-12-02T15:21:04.000Z",
+  "text": "This is pretty cool\nI loved this but the weights weren't downloadable so I retrained it on @tinkerapi for $2\n\nThen merged the lora, made a gguf, and now it runs locally on my mac with @ollama at ~27 tok/sec\n\ndownload here:\nhuggingface.co/rnikhilcom/Ink…",
+  "links": [
+   {
+    "href": "https://t.co/D77Bmj5Y4D",
+    "text": "huggingface.co/rnikhilcom/Ink…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "9 replies, 6 reposts, 166 likes, 239 bookmarks, 8996 views",
+  "quote": "Jacob Posel @jacob_posel Dec 1 Can you train a model to tweet better? Yes, we just did! We trained a 3.4B Inkling-2-Mini LoRA for $0 on Tinker. It was trained on 619 real human tweets from 64 accounts and graded by a 3-model local OSS AI detector (92.6% AUC) + logic gate. It beats Opus 5.5 10/10 on sounding",
+  "quoteUrl": "https://x.com/jacob_posel/status/2127470258923712881",
+  "images": 3,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128067868655050828",
+  "url": "https://x.com/th_clarence/status/2128067868655050828",
+  "handle": "/th_clarence",
+  "author": "Clarence",
+  "date": "2026-12-02T10:04:52.000Z",
+  "text": "Made a menu bar app that tells me which of my PRs are ready to merge\n\nOpen source, link in thread. Just fork & send it to your agent to customize according to your preference.",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "8 replies, 1 repost, 47 likes, 21 bookmarks, 2222 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": true,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2128085519448117722",
+  "url": "https://x.com/DanielLockyer/status/2128085519448117722",
+  "handle": "/DanielLockyer",
+  "author": "Daniel Lockyer",
+  "date": "2026-12-02T11:15:00.000Z",
+  "text": "introducing setup-eatmydata: a one-line speedup for write-heavy GitHub Actions\n\nit makes fsync() a no-op for the rest of the job\n\nno durability, but CI runners are thrown away anyway\n\nSQLite inserts 7x faster, MySQL 3x, Postgres migrations 2x\n\ngithub.com/lockyer-labs/s…",
+  "links": [
+   {
+    "href": "https://t.co/WU1w6U5k55",
+    "text": "github.com/lockyer-labs/s…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "13 replies, 7 reposts, 135 likes, 204 bookmarks, 20243 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2127807913230209418",
+  "url": "https://x.com/paoloanzn/status/2127807913230209418",
+  "handle": "/paoloanzn",
+  "author": "Paolo",
+  "date": "2026-12-01T16:51:53.000Z",
+  "text": "open sourcing ane-native. thanks to the great work of gpt-6.2 astra we managed to fully unlock the Apple Neural Engine. you can now run model inference on it directly from C and C++ code, without going through Apple's proprietary CoreML framework\n\nane-native already benchmarks 43% faster than the same implementation running on CoreML. we reversed engineered the full undocumented ANE system API into a library you can use\n\nhardware RE is almost solved. new frontier models, especially astra 6.2, are virtually unlimited in capability in this field. nothing is private anymore",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "50 replies, 153 reposts, 1583 likes, 1152 bookmarks, 63770 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": true,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2127695420914532806",
+  "url": "https://x.com/oracomputing/status/2127695420914532806",
+  "handle": "/oracomputing",
+  "author": "Ora Computing",
+  "date": "2026-12-01T09:24:53.000Z",
+  "text": "We compressed Thinking Machines' Inkling-2-Mini (26B MoE) from 18.9 GB to 8.4 GB, keeping 97.9% of its benchmark accuracy. Our even smaller 7.8 GB version keeps 96.3%.\n\nBoth run locally in llama.cpp, vision included:\nhuggingface.co/oracomputing/I… \n(1/4)",
+  "links": [
+   {
+    "href": "https://t.co/OurswJH4Zf",
+    "text": "huggingface.co/oracomputing/I…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "65 replies, 222 reposts, 2624 likes, 2524 bookmarks, 124030 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2127486213879947518",
+  "url": "https://x.com/migtissera/status/2127486213879947518",
+  "handle": "/migtissera",
+  "author": "Migel Tissera",
+  "date": "2026-11-30T19:33:34.000Z",
+  "text": "Here's a skill repo to fine-tune Inkling 2 Mini. Import it to your coding agent and you're good to go: github.com/drost-ai/finet…\n\nIt contains everything your agent needs: a SKILL.md file, Python scripts and a requirements.txt file to get your Python environment set up.\n\nThis is a proven recipe, used to fine-tune the Tess-4.5 Inkling-2-Mini model. Enjoy! 🚀",
+  "links": [
+   {
+    "href": "https://t.co/qCWF1kw7NU",
+    "text": "github.com/drost-ai/finet…"
+   },
+   {
+    "href": "https://t.co/GYYyvI8bqW",
+    "text": "GitHub - drost-ai/finetune-inkling-2-mini: Agent Skill for fine-tuning Thinking Machines' Inkling 2..."
+   },
+   {
+    "href": "https://t.co/GYYyvI8bqW",
+    "text": "From github.com"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "6 replies, 17 reposts, 223 likes, 325 bookmarks, 10067 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2127470258923712881",
+  "url": "https://x.com/jacob_posel/status/2127470258923712881",
+  "handle": "/jacob_posel",
+  "author": "Jacob Posel",
+  "date": "2026-11-30T18:30:10.000Z",
+  "text": "Can you train a model to tweet better?\n\nYes, we just did!\n\nWe trained a 3.4B Inkling-2-Mini LoRA for $0 on Tinker. It was trained on 619 real human tweets from 64 accounts and graded by a 3-model local OSS AI detector (92.6% AUC) + logic gate.\n\nIt beats Opus 5.5 10/10 on sounding human (no \"not X, it's Y\" AI slop).\n\nThis tweet was written by the model\n\nModel: huggingface.co/poseljacob/Ink…\nTraining data: huggingface.co/datasets/posel…\nMethodology: huggingface.co/poseljacob/Ink…",
+  "links": [
+   {
+    "href": "https://t.co/lb2iLQFaWf",
+    "text": "huggingface.co/poseljacob/Ink…"
+   },
+   {
+    "href": "https://t.co/UQPzIz9FAw",
+    "text": "huggingface.co/datasets/posel…"
+   },
+   {
+    "href": "https://t.co/utCFnXeVGw",
+    "text": "huggingface.co/poseljacob/Ink…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "417 replies, 522 reposts, 8750 likes, 12120 bookmarks, 869054 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2126620868000276729",
+  "url": "https://x.com/uwwgo/status/2126620868000276729",
+  "handle": "/uwwgo",
+  "author": "Hugo Montenegro",
+  "date": "2026-11-28T10:15:00.000Z",
+  "text": "You've seen that implicit state machines prompt everywhere. Go beyond. Also formally verify with Lean and TLA+. Bring your code into 2027.\n\nGive this to Gemini Neon xhigh and let it rip through your codebase. Thank me later",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "22 replies, 30 reposts, 879 likes, 1835 bookmarks, 55615 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 2,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2125273542568853615",
+  "url": "https://x.com/azolotov/status/2125273542568853615",
+  "handle": "/azolotov",
+  "author": "Anton Zolotov",
+  "date": "2026-11-24T17:01:12.000Z",
+  "text": "Heard @tobi suggest asking AI to identify implicit state machines in a codebase, map the states and transitions and build a TLA model to find bug.\n\nI asked AI to grab the podcast episode and turn what he said into a skill. Found 10+ bugs.",
+  "links": [
+   {
+    "href": "https://t.co/LkCUSXRtfk",
+    "text": "Jensen Huang, AI & Why Founders Are Irreplaceable | Tobi Lütke, Shopify"
+   },
+   {
+    "href": "https://t.co/LkCUSXRtfk",
+    "text": "From youtube.com"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "22 replies, 28 reposts, 717 likes, 1657 bookmarks, 230729 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2126919693122617661",
+  "url": "https://x.com/iamhenryyuan/status/2126919693122617661",
+  "handle": "/iamhenryyuan",
+  "author": "Henry",
+  "date": "2026-11-29T06:02:25.000Z",
+  "text": "Open source: github.com/onehumanbeing/…\nTestFlight: manina.ai\n5,400+ stars, 2,100+ beta testers so far.",
+  "links": [
+   {
+    "href": "https://t.co/6r3p7V7Zvg",
+    "text": "github.com/onehumanbeing/…"
+   },
+   {
+    "href": "https://t.co/DtwO565QX7",
+    "text": "manina.ai"
+   },
+   {
+    "href": "https://t.co/6r3p7V7Zvg",
+    "text": "GitHub - onehumanbeing/esp32-iphone-agent: Manina AI: let an AI model use a real iPhone with a $7..."
+   },
+   {
+    "href": "https://t.co/6r3p7V7Zvg",
+    "text": "From github.com"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "2 replies, 8 reposts, 110 likes, 252 bookmarks, 5090 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2126441489412808894",
+  "url": "https://x.com/spreadjam/status/2126441489412808894",
+  "handle": "/spreadjam",
+  "author": "jam",
+  "date": "2026-11-27T22:22:13.000Z",
+  "text": "\"yeah we can handle AEO ourselves\"\n\noh good luck, here's everything you'll need to do:\n\n> find what buyers actually ask chatgpt, not what they google\n> pull questions from sales calls, support tickets and reddit\n> test industry jargon vs normal buyer language\n> split prompts by persona, budget, country and use case\n> test \"best X\", \"X vs Y\", alternatives and pricing questions\n> keep branded prompts out of your discovery score\n> check branded prompts for wrong prices and made-up features\n> run hundreds of questions across chatgpt, claude, gemini, perplexity and google AI\n> compare API answers with the actual consumer apps\n> test different countries, because the answers change\n> rerun everything regularly\n> track mentions, citations and actual recommendations separately\n> record where you appear, not just if you appear\n> calculate share of voice against every competitor\n> discover competitors you weren't even tracking\n> find the questions where nobody gets recommended\n> save every URL AI cites\n> find the domains dominating citations in your niche\n> figure out why AI trusts their pages over yours\n> get into the \"best X tools\" articles AI keeps quoting\n> email the authors and hope they reply\n> find reddit threads and youtube videos appearing in answers\n> check G2, Capterra and GitHub for outdated information\n> make your company description consistent everywhere\n> catch cases where AI confuses you with another company\n> check robots.txt and Cloudflare for blocked crawlers\n> make sure your important content works without javascript\n> inspect server logs for AI bot activity\n> fix indexing issues, broken canonicals and dead URLs\n> make pricing and feature limits readable by crawlers\n> build pages around actual buyer questions\n> write honest competitor comparisons\n> publish original benchmarks and research\n> update outdated prices, features and integrations\n> fix pages AI cites without recommending your product\n> trace incorrect AI claims back to their sources\n> convince third-party sites to correct outdated information\n> keep documentation and changelogs current\n> track AI referrals, signups and demos\n> prioritize the gaps costing you actual customers\n> write the fixes, review them and ship them\n> rerun the original questions to see what changed\n> repeat every time your competitors or the models change\n\nand if you sell devtool use with AI agents:\n\n> check whether coding agents recommend your product\n> test if agents can install your SDK using only your docs\n> find outdated code examples agents keep copying\n> fix deprecated API calls and incorrect package versions\n> make authentication and setup instructions agent-readable\n> test the installation instead of trusting generated code\n> check whether agents can use your APIs without getting stuck\n> test real tasks in claude code, cursor and other coding agents\n> find where agents fail\n> fix the docs and test again\n> repeat after every major release\n\noh, and you'll still need:\n\n> OpenAI, Anthropic and Google API access\n> consumer-app testing and location-specific infrastructure\n> SERP data (DataForSEO, SerpAPI)\n> crawling tools (Screaming Frog)\n> backlink research (Ahrefs, Semrush)\n> analytics (GA4, PostHog)\n> Google Search Console and Bing Webmaster Tools\n> somewhere to store thousands of prompts and answers\n> writers, engineers and someone to manage the whole thing\n\n…but at least you saved $144/mo not letting @spreadjam win AEO for you on autopilot.",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "258 replies, 202 reposts, 2806 likes, 10235 bookmarks, 1065415 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2126300774732906839",
+  "url": "https://x.com/BHolmesDev/status/2126300774732906839",
+  "handle": "/BHolmesDev",
+  "author": "Ben Holmes",
+  "date": "2026-11-27T13:03:04.000Z",
+  "text": "We’ve open sourced /merge-risk for you to try out!\n\nwarp.dev/merge-risk",
+  "links": [
+   {
+    "href": "https://t.co/4OFEn7Cwjd",
+    "text": "warp.dev/merge-risk"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "19 replies, 22 reposts, 512 likes, 1051 bookmarks, 43101 views",
+  "quote": "sathvik @vikvang1 Nov 27 My heuristic for how deeply i look at a PR is based on the output of a “merge risk” analysis that’s triggered on every PR, kind of like code review. Instead of traditional code review, /merge-risk assesses the risk of any PR across 5 criteria: > alignment— would any",
+  "quoteUrl": "https://x.com/vikvang1/status/2126029364697469400",
+  "images": 1,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2126342689159344501",
+  "url": "https://x.com/samuelxzhang/status/2126342689159344501",
+  "handle": "/samuelxzhang",
+  "author": "Samuel Zhang",
+  "date": "2026-11-27T15:49:37.000Z",
+  "text": "introducing rsrc\n\nlet your agents read x, reddit, and 5 other sites web search misses\n\nfree and open source. cli + agent skill",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "63 replies, 98 reposts, 1634 likes, 2391 bookmarks, 117087 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 1,
+  "video": true,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2067287959615709213",
+  "url": "https://x.com/kapso_com/status/2067287959615709213",
+  "handle": "/kapso_com",
+  "author": "Kapso",
+  "date": "2026-06-17T16:47:12.000Z",
+  "text": "WhatsApp numbers for agents.\n\nnpm install -g @kapso/cli\nkapso setup\n\nDone, your agent has WhatsApp.",
+  "links": [
+   {
+    "href": "https://kapso.com/?utm_source=x&utm_medium=paid_social&utm_campaign=xads_whatsapp_developers&utm_content=agent_cli_setup&x_creative=agent_cli_setup&x_campaign_id=ot5ft&x_line_item_id=x01ls",
+    "text": "WhatsApp for agents"
+   },
+   {
+    "href": "https://kapso.com/?utm_source=x&utm_medium=paid_social&utm_campaign=xads_whatsapp_developers&utm_content=agent_cli_setup&x_creative=agent_cli_setup&x_campaign_id=ot5ft&x_line_item_id=x01ls",
+    "text": "From kapso.com"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "186 replies, 309 reposts, 2295 likes, 1684 bookmarks, 12529111 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2125767279900328055",
+  "url": "https://x.com/RezAIT00/status/2125767279900328055",
+  "handle": "/RezAIT00",
+  "author": "Rez",
+  "date": "2026-11-26T01:43:09.000Z",
+  "text": "github.com/RezAIT00/agent…\n\nTo anyone who wants the prompt. I will start uploading all my prompts and generations here :)",
+  "links": [
+   {
+    "href": "https://t.co/ZOxLDGds39",
+    "text": "github.com/RezAIT00/agent…"
+   }
+  ],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "3 replies, 60 likes, 100 bookmarks, 7840 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ },
+ {
+  "id": "2125757143051809049",
+  "url": "https://x.com/goldengrape/status/2125757143051809049",
+  "handle": "/goldengrape",
+  "author": "goldengrape",
+  "date": "2026-11-26T01:02:52.000Z",
+  "text": "Grab any open-source project, give the link to ChatGPT/Gemini, and have it extract the functional requirements (FRs) and perform an “MIT Axiomatic Design” analysis. Then you can ask it whether the design matrix is lower triangular.\nOnly lower triangular matrices or diagonal matrices are uncoupled. A severely coupled project is like an old pirate ship that has to turn the whole ship to fire a cannon—the kind where the turrets can’t even rotate.\nI checked t3 code. It’s a total mess.",
+  "links": [],
+  "cardLink": null,
+  "cardText": "",
+  "stats": "57 replies, 90 reposts, 1328 likes, 2169 bookmarks, 84138 views",
+  "quote": "",
+  "quoteUrl": null,
+  "images": 0,
+  "video": false,
+  "socialContext": "",
+  "known": false
+ }
+]

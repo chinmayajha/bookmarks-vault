@@ -20,7 +20,7 @@
    "wiki": "AI & LLM",
    "title": "🗂 AI & LLM",
    "group": "category",
-   "count": 121
+   "count": 137
   },
   {
    "name": "Dev Tools & Productivity",
@@ -29,7 +29,7 @@
    "wiki": "Dev Tools & Productivity",
    "title": "🗂 Dev Tools & Productivity",
    "group": "category",
-   "count": 116
+   "count": 130
   },
   {
    "name": "Programming & CS Learning",
@@ -65,7 +65,7 @@
    "wiki": "Quant & Trading",
    "title": "🗂 Quant & Trading",
    "group": "category",
-   "count": 22
+   "count": 21
   },
   {
    "name": "Personal Finance & Money",
@@ -74,7 +74,7 @@
    "wiki": "Personal Finance & Money",
    "title": "🗂 Personal Finance & Money",
    "group": "category",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Startups, Product & Marketing",
@@ -83,7 +83,7 @@
    "wiki": "Startups, Product & Marketing",
    "title": "🗂 Startups, Product & Marketing",
    "group": "category",
-   "count": 60
+   "count": 65
   },
   {
    "name": "Health, Fitness & Wellness",
@@ -969,24 +969,6 @@
     "agents-md",
     "code-design",
     "claude-skills",
-    "twitter",
-    "ai-llm"
-   ]
-  },
-  {
-   "path": "Entries/X-002 - yash-offers-cheaper-coding-agent-subscriptions-v.md",
-   "wiki": "X-002 - yash-offers-cheaper-coding-agent-subscriptions-v",
-   "title": "Yash offers cheaper coding-agent subscriptions via Supercode AI Nova",
-   "group": "entry",
-   "uid": "X-002",
-   "platform": "Twitter",
-   "category": "AI & LLM",
-   "followup": "low",
-   "tags": [
-    "ai-code-review",
-    "supercode",
-    "coding-agents",
-    "devtools-promo",
     "twitter",
     "ai-llm"
    ]
@@ -4566,24 +4548,6 @@
    ]
   },
   {
-   "path": "Entries/X-204 - 15-ai-tools-beyond-chatgpt-to-save-hours.md",
-   "wiki": "X-204 - 15-ai-tools-beyond-chatgpt-to-save-hours",
-   "title": "15 AI tools beyond ChatGPT to save hours",
-   "group": "entry",
-   "uid": "X-204",
-   "platform": "Twitter",
-   "category": "AI & LLM",
-   "followup": "high",
-   "tags": [
-    "ai-tools",
-    "listicle",
-    "productivity",
-    "directories",
-    "twitter",
-    "ai-llm"
-   ]
-  },
-  {
    "path": "Entries/X-205 - pattern-to-learn-anything-with-gpt-4.md",
    "wiki": "X-205 - pattern-to-learn-anything-with-gpt-4",
    "title": "Pattern to learn anything with GPT-4",
@@ -4618,43 +4582,6 @@
     "twilio",
     "twitter",
     "dev-tools-productivity"
-   ]
-  },
-  {
-   "path": "Entries/X-207 - axis-magnus-how-to-extract-15-20-rewards.md",
-   "wiki": "X-207 - axis-magnus-how-to-extract-15-20-rewards",
-   "title": "Axis Magnus: how to extract 15-20% rewards",
-   "group": "entry",
-   "uid": "X-207",
-   "platform": "Twitter",
-   "category": "Personal Finance & Money",
-   "followup": "high",
-   "tags": [
-    "credit-card",
-    "axis-magnus",
-    "rewards",
-    "miles",
-    "india-finance",
-    "twitter",
-    "personal-finance-money"
-   ]
-  },
-  {
-   "path": "Entries/X-208 - chatgpt-1m-users-in-5-days-and-10-things-to-do-w.md",
-   "wiki": "X-208 - chatgpt-1m-users-in-5-days-and-10-things-to-do-w",
-   "title": "ChatGPT: 1M users in 5 days - and 10 things to do with it",
-   "group": "entry",
-   "uid": "X-208",
-   "platform": "Twitter",
-   "category": "AI & LLM",
-   "followup": "high",
-   "tags": [
-    "chatgpt",
-    "use-cases",
-    "ai-tools",
-    "productivity",
-    "twitter",
-    "ai-llm"
    ]
   },
   {
@@ -4990,24 +4917,6 @@
     "kernels",
     "twitter",
     "ai-llm"
-   ]
-  },
-  {
-   "path": "Entries/X-229 - quant-memo-releases-this-monday.md",
-   "wiki": "X-229 - quant-memo-releases-this-monday",
-   "title": "Quant memo releases this Monday",
-   "group": "entry",
-   "uid": "X-229",
-   "platform": "Twitter",
-   "category": "Quant & Trading",
-   "followup": "medium",
-   "tags": [
-    "quant",
-    "newsletter",
-    "launch",
-    "career-content",
-    "twitter",
-    "quant-trading"
    ]
   },
   {
@@ -9137,6 +9046,729 @@
     "twitter",
     "ai-llm"
    ]
+  },
+  {
+   "path": "Entries/X-452 - openqodex-open-source-ai-code-review-that-runs-o.md",
+   "wiki": "X-452 - openqodex-open-source-ai-code-review-that-runs-o",
+   "title": "OpenQodex: open-source AI code review that runs on your own Claude Code or Codex plan",
+   "group": "entry",
+   "uid": "X-452",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "code-review",
+    "open-source",
+    "claude-code",
+    "codex",
+    "github-action",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-453 - freeapi-so-free-reddit-tiktok-and-youtube-data-a.md",
+   "wiki": "X-453 - freeapi-so-free-reddit-tiktok-and-youtube-data-a",
+   "title": "freeapi.so: free Reddit, TikTok and YouTube data APIs for agents (Monid)",
+   "group": "entry",
+   "uid": "X-453",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "free-api",
+    "reddit",
+    "tiktok",
+    "youtube",
+    "monid",
+    "agents",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-454 - macrogrants-500-to-25k-grants-by-text-message-wi.md",
+   "wiki": "X-454 - macrogrants-500-to-25k-grants-by-text-message-wi",
+   "title": "Macrogrants: $500 to $25K grants by text message, with no application form",
+   "group": "entry",
+   "uid": "X-454",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "high",
+   "tags": [
+    "grants",
+    "funding",
+    "macrogrants",
+    "claudestronomy",
+    "will-depue",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-455 - zed-s-delta-review-and-merge-code-inside-agent-t.md",
+   "wiki": "X-455 - zed-s-delta-review-and-merge-code-inside-agent-t",
+   "title": "Zed's Delta: review and merge code inside agent threads instead of pull requests",
+   "group": "entry",
+   "uid": "X-455",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "zed",
+    "delta",
+    "pull-requests",
+    "agents",
+    "code-review",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-456 - unhobbling-agent-harnesses-anthropic-s-anti-patt.md",
+   "wiki": "X-456 - unhobbling-agent-harnesses-anthropic-s-anti-patt",
+   "title": "Unhobbling agent harnesses: Anthropic's anti-patterns and the harness-audit command",
+   "group": "entry",
+   "uid": "X-456",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "claude",
+    "agents",
+    "harness",
+    "prompt-engineering",
+    "skills",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-457 - 59-custom-lint-rules-that-make-an-agent-written.md",
+   "wiki": "X-457 - 59-custom-lint-rules-that-make-an-agent-written",
+   "title": "59 custom lint rules that make an agent-written codebase enforce its own architecture",
+   "group": "entry",
+   "uid": "X-457",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "lint-rules",
+    "eslint",
+    "agents",
+    "code-quality",
+    "architecture",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-458 - an-agent-trained-cadence-9b-in-24-hours-and-clai.md",
+   "wiki": "X-458 - an-agent-trained-cadence-9b-in-24-hours-and-clai",
+   "title": "An agent trained cadence-9b in 24 hours and claims it beats Slashy's Prose on slopbench",
+   "group": "entry",
+   "uid": "X-458",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "autonomous-research",
+    "fine-tuning",
+    "writing-model",
+    "slopbench",
+    "pangram",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-459 - a-list-of-free-startup-credits-devin-grok-claude.md",
+   "wiki": "X-459 - a-list-of-free-startup-credits-devin-grok-claude",
+   "title": "A list of free startup credits: Devin, Grok, Claude for OSS, Cloudflare, AWS, Vercel, Neon and more",
+   "group": "entry",
+   "uid": "X-459",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "high",
+   "tags": [
+    "startup-credits",
+    "free-credits",
+    "cloud",
+    "ai-tools",
+    "perks",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-460 - colab-fleet-headless-colab-sessions-that-train-o.md",
+   "wiki": "X-460 - colab-fleet-headless-colab-sessions-that-train-o",
+   "title": "colab-fleet: headless Colab sessions that train on A100s across four accounts",
+   "group": "entry",
+   "uid": "X-460",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "colab",
+    "gpu",
+    "training",
+    "automation",
+    "compute",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-461 - golden-paths-prompt-prove-that-no-change-can-bre.md",
+   "wiki": "X-461 - golden-paths-prompt-prove-that-no-change-can-bre",
+   "title": "Golden-paths prompt: prove that no change can break your core user flows (TLA+, tests, lint, CI)",
+   "group": "entry",
+   "uid": "X-461",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "golden-paths",
+    "formal-verification",
+    "tla-plus",
+    "agents-md",
+    "ci",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-462 - slackboard-a-slack-style-channel-and-thread-clie.md",
+   "wiki": "X-462 - slackboard-a-slack-style-channel-and-thread-clie",
+   "title": "Slackboard: a Slack-style channel and thread client for any Vercel Board",
+   "group": "entry",
+   "uid": "X-462",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "low",
+   "tags": [
+    "vercel-board",
+    "slack",
+    "agents",
+    "client",
+    "open-source",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-463 - poteto-s-prompt-replace-agent-facing-text-with-c.md",
+   "wiki": "X-463 - poteto-s-prompt-replace-agent-facing-text-with-c",
+   "title": "poteto's prompt: replace agent-facing text with code, lints and tests, then prove the rest with blind evals",
+   "group": "entry",
+   "uid": "X-463",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "agents-md",
+    "evals",
+    "ablation",
+    "context-engineering",
+    "lint",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-464 - beam-spot-h200-for-under-1-an-hour-spot-capacity.md",
+   "wiki": "X-464 - beam-spot-h200-for-under-1-an-hour-spot-capacity",
+   "title": "Beam spot H200 for under $1 an hour: spot capacity, with caveats",
+   "group": "entry",
+   "uid": "X-464",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "gpu",
+    "spot-instances",
+    "h200",
+    "beam",
+    "compute",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-465 - gpu-bazaar-a-peer-to-peer-marketplace-that-links.md",
+   "wiki": "X-465 - gpu-bazaar-a-peer-to-peer-marketplace-that-links",
+   "title": "GPU Bazaar: a peer-to-peer marketplace that links GPU providers with users",
+   "group": "entry",
+   "uid": "X-465",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "gpu",
+    "marketplace",
+    "b300",
+    "india",
+    "compute",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-466 - skye-live-3d-radar-of-8-indian-airports-built-fr.md",
+   "wiki": "X-466 - skye-live-3d-radar-of-8-indian-airports-built-fr",
+   "title": "Skye: live 3D radar of 8 Indian airports built from free ADS-B feeds",
+   "group": "entry",
+   "uid": "X-466",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "medium",
+   "tags": [
+    "side-project",
+    "ads-b",
+    "aviation",
+    "3d",
+    "india",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-467 - orcacyber-flint-1-1-abliterated-39-8b-moe-coding.md",
+   "wiki": "X-467 - orcacyber-flint-1-1-abliterated-39-8b-moe-coding",
+   "title": "OrcaCyber Flint 1.1: abliterated 39.8B MoE coding-agent weights, taken down the same day",
+   "group": "entry",
+   "uid": "X-467",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "open-weights",
+    "moe",
+    "abliterated",
+    "coding-agents",
+    "orcacyber",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-468 - a-goal-prompt-that-makes-an-agent-swarm-cut-your.md",
+   "wiki": "X-468 - a-goal-prompt-that-makes-an-agent-swarm-cut-your",
+   "title": "A /goal prompt that makes an agent swarm cut your app's network bytes by 50%",
+   "group": "entry",
+   "uid": "X-468",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "prompts",
+    "web-performance",
+    "agent-swarm",
+    "antigravity",
+    "goal",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-469 - hookc-one-c-binary-cuts-claude-code-hook-time-fr.md",
+   "wiki": "X-469 - hookc-one-c-binary-cuts-claude-code-hook-time-fr",
+   "title": "hookc: one C binary cuts Claude Code hook time from 251 ms to 4 ms",
+   "group": "entry",
+   "uid": "X-469",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "claude-code",
+    "hooks",
+    "performance",
+    "c",
+    "sqlite",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-470 - silk-compute-s-ergo-1-0-cyber-a-sponsored-claim.md",
+   "wiki": "X-470 - silk-compute-s-ergo-1-0-cyber-a-sponsored-claim",
+   "title": "Silk Compute's Ergo 1.0 Cyber: a sponsored claim of a no-refusal model that beats Opus 5",
+   "group": "entry",
+   "uid": "X-470",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "cyber-model",
+    "pentest",
+    "abliterated",
+    "silk-compute",
+    "sponsored",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-471 - orcarouter-pulls-its-abliterated-weights-and-ope.md",
+   "wiki": "X-471 - orcarouter-pulls-its-abliterated-weights-and-ope",
+   "title": "OrcaRouter pulls its abliterated weights and opens OrcaCyber Ergo 1.0 by API for verified researchers",
+   "group": "entry",
+   "uid": "X-471",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "orcarouter",
+    "takedown",
+    "cyber-model",
+    "api",
+    "open-weights",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-472 - seo-reminder-list-your-brand-profiles-under-same.md",
+   "wiki": "X-472 - seo-reminder-list-your-brand-profiles-under-same",
+   "title": "SEO reminder: list your brand profiles under sameAs in Organization schema to help Google find your entity",
+   "group": "entry",
+   "uid": "X-472",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "medium",
+   "tags": [
+    "seo",
+    "schema-org",
+    "sameas",
+    "knowledge-graph",
+    "entity",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-473 - forma-now-sculta-a-rust-rewrite-of-blender-model.md",
+   "wiki": "X-473 - forma-now-sculta-a-rust-rewrite-of-blender-model",
+   "title": "Forma (now Sculta): a Rust rewrite of Blender modeling for agents, about 1.7 MB and 77x faster",
+   "group": "entry",
+   "uid": "X-473",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "blender",
+    "rust",
+    "3d",
+    "agents",
+    "mcp",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-474 - retrain-a-tweet-writer-lora-for-2-on-tinker-then.md",
+   "wiki": "X-474 - retrain-a-tweet-writer-lora-for-2-on-tinker-then",
+   "title": "Retrain a tweet-writer LoRA for $2 on Tinker, then run it locally with Ollama at 27 tok/s",
+   "group": "entry",
+   "uid": "X-474",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "lora",
+    "gguf",
+    "ollama",
+    "tinker",
+    "fine-tuning",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-475 - ready-board-a-macos-menu-bar-app-that-shows-whic.md",
+   "wiki": "X-475 - ready-board-a-macos-menu-bar-app-that-shows-whic",
+   "title": "Ready Board: a macOS menu bar app that shows which of your PRs can be merged",
+   "group": "entry",
+   "uid": "X-475",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "low",
+   "tags": [
+    "menu-bar",
+    "pull-requests",
+    "cloudflare-workers",
+    "github",
+    "macos",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-476 - setup-eatmydata-one-github-actions-line-that-mak.md",
+   "wiki": "X-476 - setup-eatmydata-one-github-actions-line-that-mak",
+   "title": "setup-eatmydata: one GitHub Actions line that makes fsync a no-op for faster database tests",
+   "group": "entry",
+   "uid": "X-476",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "github-actions",
+    "ci",
+    "fsync",
+    "sqlite",
+    "postgres",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-477 - ane-native-run-models-on-the-apple-neural-engine.md",
+   "wiki": "X-477 - ane-native-run-models-on-the-apple-neural-engine",
+   "title": "ane-native: run models on the Apple Neural Engine from C and C++, 43% faster than CoreML",
+   "group": "entry",
+   "uid": "X-477",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "apple-neural-engine",
+    "reverse-engineering",
+    "coreml",
+    "c",
+    "on-device-ai",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-478 - ora-s-gguf-cuts-inkling-2-mini-from-18-9-gb-to-8.md",
+   "wiki": "X-478 - ora-s-gguf-cuts-inkling-2-mini-from-18-9-gb-to-8",
+   "title": "Ora's GGUF cuts Inkling-2-Mini from 18.9 GB to 8.4 GB and keeps 97.9% of accuracy",
+   "group": "entry",
+   "uid": "X-478",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "quantization",
+    "gguf",
+    "llama-cpp",
+    "inkling-2-mini",
+    "moe",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-479 - a-skill-md-repo-that-lets-your-coding-agent-fine.md",
+   "wiki": "X-479 - a-skill-md-repo-that-lets-your-coding-agent-fine",
+   "title": "A SKILL.md repo that lets your coding agent fine-tune Inkling 2 Mini on Tinker",
+   "group": "entry",
+   "uid": "X-479",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "fine-tuning",
+    "skills",
+    "tinker",
+    "inkling-2-mini",
+    "agents",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-480 - a-0-lora-on-tinker-writes-tweets-that-beat-opus.md",
+   "wiki": "X-480 - a-0-lora-on-tinker-writes-tweets-that-beat-opus",
+   "title": "A $0 LoRA on Tinker writes tweets that beat Opus 5.5 on sounding human, graded by an AI detector",
+   "group": "entry",
+   "uid": "X-480",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "lora",
+    "tinker",
+    "ai-detection",
+    "writing-style",
+    "fine-tuning",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-481 - architectural-hardening-prompt-shared-primitives.md",
+   "wiki": "X-481 - architectural-hardening-prompt-shared-primitives",
+   "title": "Architectural hardening prompt: shared primitives, explicit state machines and Lean or TLA+ proofs",
+   "group": "entry",
+   "uid": "X-481",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "prompts",
+    "formal-verification",
+    "tla-plus",
+    "lean",
+    "refactoring",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-482 - ask-an-agent-to-find-implicit-state-machines-map.md",
+   "wiki": "X-482 - ask-an-agent-to-find-implicit-state-machines-map",
+   "title": "Ask an agent to find implicit state machines, map them and model them in TLA+: 10+ bugs found",
+   "group": "entry",
+   "uid": "X-482",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "tla-plus",
+    "state-machines",
+    "skills",
+    "bug-finding",
+    "agents",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-483 - manina-an-agent-that-uses-a-real-iphone-through.md",
+   "wiki": "X-483 - manina-an-agent-that-uses-a-real-iphone-through",
+   "title": "Manina: an agent that uses a real iPhone through an ESP32 keyboard and mouse (open source)",
+   "group": "entry",
+   "uid": "X-483",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "phone-agent",
+    "esp32",
+    "ios",
+    "hardware",
+    "open-source",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-484 - an-aeo-checklist-of-about-60-tasks-to-win-answer.md",
+   "wiki": "X-484 - an-aeo-checklist-of-about-60-tasks-to-win-answer",
+   "title": "An AEO checklist of about 60 tasks to win answers in ChatGPT, Claude, Gemini and Perplexity",
+   "group": "entry",
+   "uid": "X-484",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "high",
+   "tags": [
+    "aeo",
+    "geo",
+    "seo",
+    "ai-search",
+    "checklist",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-485 - warp-open-sources-merge-risk-score-a-pr-on-align.md",
+   "wiki": "X-485 - warp-open-sources-merge-risk-score-a-pr-on-align",
+   "title": "Warp open-sources /merge-risk: score a PR on alignment, impact, verification, rollback cost and error detection",
+   "group": "entry",
+   "uid": "X-485",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "merge-risk",
+    "code-review",
+    "skills",
+    "warp",
+    "pull-requests",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-486 - rsrc-a-cli-and-agent-skill-that-lets-agents-read.md",
+   "wiki": "X-486 - rsrc-a-cli-and-agent-skill-that-lets-agents-read",
+   "title": "rsrc: a CLI and agent skill that lets agents read X, Reddit, Hacker News, YouTube and more",
+   "group": "entry",
+   "uid": "X-486",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "agent-skill",
+    "cli",
+    "research",
+    "reddit",
+    "hacker-news",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-487 - kapso-whatsapp-numbers-for-agents-with-two-comma.md",
+   "wiki": "X-487 - kapso-whatsapp-numbers-for-agents-with-two-comma",
+   "title": "Kapso: WhatsApp numbers for agents with two commands (a paid ad from June)",
+   "group": "entry",
+   "uid": "X-487",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "low",
+   "tags": [
+    "whatsapp",
+    "agents",
+    "cli",
+    "kapso",
+    "messaging",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-488 - opus-creates-a-prompt-that-makes-a-coding-agent.md",
+   "wiki": "X-488 - opus-creates-a-prompt-that-makes-a-coding-agent",
+   "title": "Opus Creates: a prompt that makes a coding agent produce a 55-second film about itself in pure code",
+   "group": "entry",
+   "uid": "X-488",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "opus",
+    "video",
+    "prompts",
+    "generative-art",
+    "agent-demos",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-489 - axiomatic-design-check-ask-an-ai-if-a-repo-s-des.md",
+   "wiki": "X-489 - axiomatic-design-check-ask-an-ai-if-a-repo-s-des",
+   "title": "Axiomatic design check: ask an AI if a repo's design matrix is lower triangular",
+   "group": "entry",
+   "uid": "X-489",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "axiomatic-design",
+    "coupling",
+    "architecture",
+    "refactoring",
+    "code-review",
+    "twitter",
+    "dev-tools-productivity"
+   ]
   }
  ],
  "categories": [
@@ -9147,7 +9779,7 @@
    "wiki": "AI & LLM",
    "title": "🗂 AI & LLM",
    "group": "category",
-   "count": 121
+   "count": 137
   },
   {
    "name": "Dev Tools & Productivity",
@@ -9156,7 +9788,7 @@
    "wiki": "Dev Tools & Productivity",
    "title": "🗂 Dev Tools & Productivity",
    "group": "category",
-   "count": 116
+   "count": 130
   },
   {
    "name": "Programming & CS Learning",
@@ -9192,7 +9824,7 @@
    "wiki": "Quant & Trading",
    "title": "🗂 Quant & Trading",
    "group": "category",
-   "count": 22
+   "count": 21
   },
   {
    "name": "Personal Finance & Money",
@@ -9201,7 +9833,7 @@
    "wiki": "Personal Finance & Money",
    "title": "🗂 Personal Finance & Money",
    "group": "category",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Startups, Product & Marketing",
@@ -9210,7 +9842,7 @@
    "wiki": "Startups, Product & Marketing",
    "title": "🗂 Startups, Product & Marketing",
    "group": "category",
-   "count": 60
+   "count": 65
   },
   {
    "name": "Health, Fitness & Wellness",
@@ -10103,24 +10735,6 @@
    ]
   },
   {
-   "path": "Entries/X-002 - yash-offers-cheaper-coding-agent-subscriptions-v.md",
-   "wiki": "X-002 - yash-offers-cheaper-coding-agent-subscriptions-v",
-   "title": "Yash offers cheaper coding-agent subscriptions via Supercode AI Nova",
-   "group": "entry",
-   "uid": "X-002",
-   "platform": "Twitter",
-   "category": "AI & LLM",
-   "followup": "low",
-   "tags": [
-    "ai-code-review",
-    "supercode",
-    "coding-agents",
-    "devtools-promo",
-    "twitter",
-    "ai-llm"
-   ]
-  },
-  {
    "path": "Entries/X-003 - technical-writer-pitch-riding-on-a-get-your-webs.md",
    "wiki": "X-003 - technical-writer-pitch-riding-on-a-get-your-webs",
    "title": "Technical writer pitch riding on a 'get your website cited by AI tools' article",
@@ -13695,24 +14309,6 @@
    ]
   },
   {
-   "path": "Entries/X-204 - 15-ai-tools-beyond-chatgpt-to-save-hours.md",
-   "wiki": "X-204 - 15-ai-tools-beyond-chatgpt-to-save-hours",
-   "title": "15 AI tools beyond ChatGPT to save hours",
-   "group": "entry",
-   "uid": "X-204",
-   "platform": "Twitter",
-   "category": "AI & LLM",
-   "followup": "high",
-   "tags": [
-    "ai-tools",
-    "listicle",
-    "productivity",
-    "directories",
-    "twitter",
-    "ai-llm"
-   ]
-  },
-  {
    "path": "Entries/X-205 - pattern-to-learn-anything-with-gpt-4.md",
    "wiki": "X-205 - pattern-to-learn-anything-with-gpt-4",
    "title": "Pattern to learn anything with GPT-4",
@@ -13747,43 +14343,6 @@
     "twilio",
     "twitter",
     "dev-tools-productivity"
-   ]
-  },
-  {
-   "path": "Entries/X-207 - axis-magnus-how-to-extract-15-20-rewards.md",
-   "wiki": "X-207 - axis-magnus-how-to-extract-15-20-rewards",
-   "title": "Axis Magnus: how to extract 15-20% rewards",
-   "group": "entry",
-   "uid": "X-207",
-   "platform": "Twitter",
-   "category": "Personal Finance & Money",
-   "followup": "high",
-   "tags": [
-    "credit-card",
-    "axis-magnus",
-    "rewards",
-    "miles",
-    "india-finance",
-    "twitter",
-    "personal-finance-money"
-   ]
-  },
-  {
-   "path": "Entries/X-208 - chatgpt-1m-users-in-5-days-and-10-things-to-do-w.md",
-   "wiki": "X-208 - chatgpt-1m-users-in-5-days-and-10-things-to-do-w",
-   "title": "ChatGPT: 1M users in 5 days - and 10 things to do with it",
-   "group": "entry",
-   "uid": "X-208",
-   "platform": "Twitter",
-   "category": "AI & LLM",
-   "followup": "high",
-   "tags": [
-    "chatgpt",
-    "use-cases",
-    "ai-tools",
-    "productivity",
-    "twitter",
-    "ai-llm"
    ]
   },
   {
@@ -14119,24 +14678,6 @@
     "kernels",
     "twitter",
     "ai-llm"
-   ]
-  },
-  {
-   "path": "Entries/X-229 - quant-memo-releases-this-monday.md",
-   "wiki": "X-229 - quant-memo-releases-this-monday",
-   "title": "Quant memo releases this Monday",
-   "group": "entry",
-   "uid": "X-229",
-   "platform": "Twitter",
-   "category": "Quant & Trading",
-   "followup": "medium",
-   "tags": [
-    "quant",
-    "newsletter",
-    "launch",
-    "career-content",
-    "twitter",
-    "quant-trading"
    ]
   },
   {
@@ -18265,6 +18806,729 @@
     "agents",
     "twitter",
     "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-452 - openqodex-open-source-ai-code-review-that-runs-o.md",
+   "wiki": "X-452 - openqodex-open-source-ai-code-review-that-runs-o",
+   "title": "OpenQodex: open-source AI code review that runs on your own Claude Code or Codex plan",
+   "group": "entry",
+   "uid": "X-452",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "code-review",
+    "open-source",
+    "claude-code",
+    "codex",
+    "github-action",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-453 - freeapi-so-free-reddit-tiktok-and-youtube-data-a.md",
+   "wiki": "X-453 - freeapi-so-free-reddit-tiktok-and-youtube-data-a",
+   "title": "freeapi.so: free Reddit, TikTok and YouTube data APIs for agents (Monid)",
+   "group": "entry",
+   "uid": "X-453",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "free-api",
+    "reddit",
+    "tiktok",
+    "youtube",
+    "monid",
+    "agents",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-454 - macrogrants-500-to-25k-grants-by-text-message-wi.md",
+   "wiki": "X-454 - macrogrants-500-to-25k-grants-by-text-message-wi",
+   "title": "Macrogrants: $500 to $25K grants by text message, with no application form",
+   "group": "entry",
+   "uid": "X-454",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "high",
+   "tags": [
+    "grants",
+    "funding",
+    "macrogrants",
+    "claudestronomy",
+    "will-depue",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-455 - zed-s-delta-review-and-merge-code-inside-agent-t.md",
+   "wiki": "X-455 - zed-s-delta-review-and-merge-code-inside-agent-t",
+   "title": "Zed's Delta: review and merge code inside agent threads instead of pull requests",
+   "group": "entry",
+   "uid": "X-455",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "zed",
+    "delta",
+    "pull-requests",
+    "agents",
+    "code-review",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-456 - unhobbling-agent-harnesses-anthropic-s-anti-patt.md",
+   "wiki": "X-456 - unhobbling-agent-harnesses-anthropic-s-anti-patt",
+   "title": "Unhobbling agent harnesses: Anthropic's anti-patterns and the harness-audit command",
+   "group": "entry",
+   "uid": "X-456",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "claude",
+    "agents",
+    "harness",
+    "prompt-engineering",
+    "skills",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-457 - 59-custom-lint-rules-that-make-an-agent-written.md",
+   "wiki": "X-457 - 59-custom-lint-rules-that-make-an-agent-written",
+   "title": "59 custom lint rules that make an agent-written codebase enforce its own architecture",
+   "group": "entry",
+   "uid": "X-457",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "lint-rules",
+    "eslint",
+    "agents",
+    "code-quality",
+    "architecture",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-458 - an-agent-trained-cadence-9b-in-24-hours-and-clai.md",
+   "wiki": "X-458 - an-agent-trained-cadence-9b-in-24-hours-and-clai",
+   "title": "An agent trained cadence-9b in 24 hours and claims it beats Slashy's Prose on slopbench",
+   "group": "entry",
+   "uid": "X-458",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "autonomous-research",
+    "fine-tuning",
+    "writing-model",
+    "slopbench",
+    "pangram",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-459 - a-list-of-free-startup-credits-devin-grok-claude.md",
+   "wiki": "X-459 - a-list-of-free-startup-credits-devin-grok-claude",
+   "title": "A list of free startup credits: Devin, Grok, Claude for OSS, Cloudflare, AWS, Vercel, Neon and more",
+   "group": "entry",
+   "uid": "X-459",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "high",
+   "tags": [
+    "startup-credits",
+    "free-credits",
+    "cloud",
+    "ai-tools",
+    "perks",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-460 - colab-fleet-headless-colab-sessions-that-train-o.md",
+   "wiki": "X-460 - colab-fleet-headless-colab-sessions-that-train-o",
+   "title": "colab-fleet: headless Colab sessions that train on A100s across four accounts",
+   "group": "entry",
+   "uid": "X-460",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "colab",
+    "gpu",
+    "training",
+    "automation",
+    "compute",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-461 - golden-paths-prompt-prove-that-no-change-can-bre.md",
+   "wiki": "X-461 - golden-paths-prompt-prove-that-no-change-can-bre",
+   "title": "Golden-paths prompt: prove that no change can break your core user flows (TLA+, tests, lint, CI)",
+   "group": "entry",
+   "uid": "X-461",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "golden-paths",
+    "formal-verification",
+    "tla-plus",
+    "agents-md",
+    "ci",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-462 - slackboard-a-slack-style-channel-and-thread-clie.md",
+   "wiki": "X-462 - slackboard-a-slack-style-channel-and-thread-clie",
+   "title": "Slackboard: a Slack-style channel and thread client for any Vercel Board",
+   "group": "entry",
+   "uid": "X-462",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "low",
+   "tags": [
+    "vercel-board",
+    "slack",
+    "agents",
+    "client",
+    "open-source",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-463 - poteto-s-prompt-replace-agent-facing-text-with-c.md",
+   "wiki": "X-463 - poteto-s-prompt-replace-agent-facing-text-with-c",
+   "title": "poteto's prompt: replace agent-facing text with code, lints and tests, then prove the rest with blind evals",
+   "group": "entry",
+   "uid": "X-463",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "agents-md",
+    "evals",
+    "ablation",
+    "context-engineering",
+    "lint",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-464 - beam-spot-h200-for-under-1-an-hour-spot-capacity.md",
+   "wiki": "X-464 - beam-spot-h200-for-under-1-an-hour-spot-capacity",
+   "title": "Beam spot H200 for under $1 an hour: spot capacity, with caveats",
+   "group": "entry",
+   "uid": "X-464",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "gpu",
+    "spot-instances",
+    "h200",
+    "beam",
+    "compute",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-465 - gpu-bazaar-a-peer-to-peer-marketplace-that-links.md",
+   "wiki": "X-465 - gpu-bazaar-a-peer-to-peer-marketplace-that-links",
+   "title": "GPU Bazaar: a peer-to-peer marketplace that links GPU providers with users",
+   "group": "entry",
+   "uid": "X-465",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "gpu",
+    "marketplace",
+    "b300",
+    "india",
+    "compute",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-466 - skye-live-3d-radar-of-8-indian-airports-built-fr.md",
+   "wiki": "X-466 - skye-live-3d-radar-of-8-indian-airports-built-fr",
+   "title": "Skye: live 3D radar of 8 Indian airports built from free ADS-B feeds",
+   "group": "entry",
+   "uid": "X-466",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "medium",
+   "tags": [
+    "side-project",
+    "ads-b",
+    "aviation",
+    "3d",
+    "india",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-467 - orcacyber-flint-1-1-abliterated-39-8b-moe-coding.md",
+   "wiki": "X-467 - orcacyber-flint-1-1-abliterated-39-8b-moe-coding",
+   "title": "OrcaCyber Flint 1.1: abliterated 39.8B MoE coding-agent weights, taken down the same day",
+   "group": "entry",
+   "uid": "X-467",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "open-weights",
+    "moe",
+    "abliterated",
+    "coding-agents",
+    "orcacyber",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-468 - a-goal-prompt-that-makes-an-agent-swarm-cut-your.md",
+   "wiki": "X-468 - a-goal-prompt-that-makes-an-agent-swarm-cut-your",
+   "title": "A /goal prompt that makes an agent swarm cut your app's network bytes by 50%",
+   "group": "entry",
+   "uid": "X-468",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "prompts",
+    "web-performance",
+    "agent-swarm",
+    "antigravity",
+    "goal",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-469 - hookc-one-c-binary-cuts-claude-code-hook-time-fr.md",
+   "wiki": "X-469 - hookc-one-c-binary-cuts-claude-code-hook-time-fr",
+   "title": "hookc: one C binary cuts Claude Code hook time from 251 ms to 4 ms",
+   "group": "entry",
+   "uid": "X-469",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "claude-code",
+    "hooks",
+    "performance",
+    "c",
+    "sqlite",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-470 - silk-compute-s-ergo-1-0-cyber-a-sponsored-claim.md",
+   "wiki": "X-470 - silk-compute-s-ergo-1-0-cyber-a-sponsored-claim",
+   "title": "Silk Compute's Ergo 1.0 Cyber: a sponsored claim of a no-refusal model that beats Opus 5",
+   "group": "entry",
+   "uid": "X-470",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "cyber-model",
+    "pentest",
+    "abliterated",
+    "silk-compute",
+    "sponsored",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-471 - orcarouter-pulls-its-abliterated-weights-and-ope.md",
+   "wiki": "X-471 - orcarouter-pulls-its-abliterated-weights-and-ope",
+   "title": "OrcaRouter pulls its abliterated weights and opens OrcaCyber Ergo 1.0 by API for verified researchers",
+   "group": "entry",
+   "uid": "X-471",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "orcarouter",
+    "takedown",
+    "cyber-model",
+    "api",
+    "open-weights",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-472 - seo-reminder-list-your-brand-profiles-under-same.md",
+   "wiki": "X-472 - seo-reminder-list-your-brand-profiles-under-same",
+   "title": "SEO reminder: list your brand profiles under sameAs in Organization schema to help Google find your entity",
+   "group": "entry",
+   "uid": "X-472",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "medium",
+   "tags": [
+    "seo",
+    "schema-org",
+    "sameas",
+    "knowledge-graph",
+    "entity",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-473 - forma-now-sculta-a-rust-rewrite-of-blender-model.md",
+   "wiki": "X-473 - forma-now-sculta-a-rust-rewrite-of-blender-model",
+   "title": "Forma (now Sculta): a Rust rewrite of Blender modeling for agents, about 1.7 MB and 77x faster",
+   "group": "entry",
+   "uid": "X-473",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "blender",
+    "rust",
+    "3d",
+    "agents",
+    "mcp",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-474 - retrain-a-tweet-writer-lora-for-2-on-tinker-then.md",
+   "wiki": "X-474 - retrain-a-tweet-writer-lora-for-2-on-tinker-then",
+   "title": "Retrain a tweet-writer LoRA for $2 on Tinker, then run it locally with Ollama at 27 tok/s",
+   "group": "entry",
+   "uid": "X-474",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "lora",
+    "gguf",
+    "ollama",
+    "tinker",
+    "fine-tuning",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-475 - ready-board-a-macos-menu-bar-app-that-shows-whic.md",
+   "wiki": "X-475 - ready-board-a-macos-menu-bar-app-that-shows-whic",
+   "title": "Ready Board: a macOS menu bar app that shows which of your PRs can be merged",
+   "group": "entry",
+   "uid": "X-475",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "low",
+   "tags": [
+    "menu-bar",
+    "pull-requests",
+    "cloudflare-workers",
+    "github",
+    "macos",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-476 - setup-eatmydata-one-github-actions-line-that-mak.md",
+   "wiki": "X-476 - setup-eatmydata-one-github-actions-line-that-mak",
+   "title": "setup-eatmydata: one GitHub Actions line that makes fsync a no-op for faster database tests",
+   "group": "entry",
+   "uid": "X-476",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "github-actions",
+    "ci",
+    "fsync",
+    "sqlite",
+    "postgres",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-477 - ane-native-run-models-on-the-apple-neural-engine.md",
+   "wiki": "X-477 - ane-native-run-models-on-the-apple-neural-engine",
+   "title": "ane-native: run models on the Apple Neural Engine from C and C++, 43% faster than CoreML",
+   "group": "entry",
+   "uid": "X-477",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "apple-neural-engine",
+    "reverse-engineering",
+    "coreml",
+    "c",
+    "on-device-ai",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-478 - ora-s-gguf-cuts-inkling-2-mini-from-18-9-gb-to-8.md",
+   "wiki": "X-478 - ora-s-gguf-cuts-inkling-2-mini-from-18-9-gb-to-8",
+   "title": "Ora's GGUF cuts Inkling-2-Mini from 18.9 GB to 8.4 GB and keeps 97.9% of accuracy",
+   "group": "entry",
+   "uid": "X-478",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "quantization",
+    "gguf",
+    "llama-cpp",
+    "inkling-2-mini",
+    "moe",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-479 - a-skill-md-repo-that-lets-your-coding-agent-fine.md",
+   "wiki": "X-479 - a-skill-md-repo-that-lets-your-coding-agent-fine",
+   "title": "A SKILL.md repo that lets your coding agent fine-tune Inkling 2 Mini on Tinker",
+   "group": "entry",
+   "uid": "X-479",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "fine-tuning",
+    "skills",
+    "tinker",
+    "inkling-2-mini",
+    "agents",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-480 - a-0-lora-on-tinker-writes-tweets-that-beat-opus.md",
+   "wiki": "X-480 - a-0-lora-on-tinker-writes-tweets-that-beat-opus",
+   "title": "A $0 LoRA on Tinker writes tweets that beat Opus 5.5 on sounding human, graded by an AI detector",
+   "group": "entry",
+   "uid": "X-480",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "lora",
+    "tinker",
+    "ai-detection",
+    "writing-style",
+    "fine-tuning",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-481 - architectural-hardening-prompt-shared-primitives.md",
+   "wiki": "X-481 - architectural-hardening-prompt-shared-primitives",
+   "title": "Architectural hardening prompt: shared primitives, explicit state machines and Lean or TLA+ proofs",
+   "group": "entry",
+   "uid": "X-481",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "prompts",
+    "formal-verification",
+    "tla-plus",
+    "lean",
+    "refactoring",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-482 - ask-an-agent-to-find-implicit-state-machines-map.md",
+   "wiki": "X-482 - ask-an-agent-to-find-implicit-state-machines-map",
+   "title": "Ask an agent to find implicit state machines, map them and model them in TLA+: 10+ bugs found",
+   "group": "entry",
+   "uid": "X-482",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "tla-plus",
+    "state-machines",
+    "skills",
+    "bug-finding",
+    "agents",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-483 - manina-an-agent-that-uses-a-real-iphone-through.md",
+   "wiki": "X-483 - manina-an-agent-that-uses-a-real-iphone-through",
+   "title": "Manina: an agent that uses a real iPhone through an ESP32 keyboard and mouse (open source)",
+   "group": "entry",
+   "uid": "X-483",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "phone-agent",
+    "esp32",
+    "ios",
+    "hardware",
+    "open-source",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-484 - an-aeo-checklist-of-about-60-tasks-to-win-answer.md",
+   "wiki": "X-484 - an-aeo-checklist-of-about-60-tasks-to-win-answer",
+   "title": "An AEO checklist of about 60 tasks to win answers in ChatGPT, Claude, Gemini and Perplexity",
+   "group": "entry",
+   "uid": "X-484",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "high",
+   "tags": [
+    "aeo",
+    "geo",
+    "seo",
+    "ai-search",
+    "checklist",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-485 - warp-open-sources-merge-risk-score-a-pr-on-align.md",
+   "wiki": "X-485 - warp-open-sources-merge-risk-score-a-pr-on-align",
+   "title": "Warp open-sources /merge-risk: score a PR on alignment, impact, verification, rollback cost and error detection",
+   "group": "entry",
+   "uid": "X-485",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "merge-risk",
+    "code-review",
+    "skills",
+    "warp",
+    "pull-requests",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-486 - rsrc-a-cli-and-agent-skill-that-lets-agents-read.md",
+   "wiki": "X-486 - rsrc-a-cli-and-agent-skill-that-lets-agents-read",
+   "title": "rsrc: a CLI and agent skill that lets agents read X, Reddit, Hacker News, YouTube and more",
+   "group": "entry",
+   "uid": "X-486",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "agent-skill",
+    "cli",
+    "research",
+    "reddit",
+    "hacker-news",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-487 - kapso-whatsapp-numbers-for-agents-with-two-comma.md",
+   "wiki": "X-487 - kapso-whatsapp-numbers-for-agents-with-two-comma",
+   "title": "Kapso: WhatsApp numbers for agents with two commands (a paid ad from June)",
+   "group": "entry",
+   "uid": "X-487",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "low",
+   "tags": [
+    "whatsapp",
+    "agents",
+    "cli",
+    "kapso",
+    "messaging",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-488 - opus-creates-a-prompt-that-makes-a-coding-agent.md",
+   "wiki": "X-488 - opus-creates-a-prompt-that-makes-a-coding-agent",
+   "title": "Opus Creates: a prompt that makes a coding agent produce a 55-second film about itself in pure code",
+   "group": "entry",
+   "uid": "X-488",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "opus",
+    "video",
+    "prompts",
+    "generative-art",
+    "agent-demos",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-489 - axiomatic-design-check-ask-an-ai-if-a-repo-s-des.md",
+   "wiki": "X-489 - axiomatic-design-check-ask-an-ai-if-a-repo-s-des",
+   "title": "Axiomatic design check: ask an AI if a repo's design matrix is lower triangular",
+   "group": "entry",
+   "uid": "X-489",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "axiomatic-design",
+    "coupling",
+    "architecture",
+    "refactoring",
+    "code-review",
+    "twitter",
+    "dev-tools-productivity"
    ]
   }
  ]

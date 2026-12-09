@@ -10,7 +10,7 @@ url: "https://x.com/tom_doerr/status/2018349566802743552"
 engagement: "26 replies · 1.6K likes · 141.6K views"
 followup: "high"
 media: "image"
-links: ["https://github.com/reacherhq/check-if-email-exists", "https://mailscan-vxd1.dartup.dev"]
+links: ["https://github.com/reacherhq/check-if-email-exists"]
 tags: ["email-validation", "open-source", "cold-outreach", "deliverability", "library", "twitter", "dev-tools-productivity"]
 ---
 
@@ -20,7 +20,7 @@ tags: ["email-validation", "open-source", "cold-outreach", "deliverability", "li
 
 ## 💬 Essence
 
-OP shares the open-source reacherhq/check-if-email-exists repository for verifying email addresses without sending messages. The replies turn it into a technical review: one corrects the claim - the code does open an SMTP connection, citing core/src/smtp/verif_method.rs - another warns ISPs will likely block your IPs for those requests, a reader offers a deployed instance to try, and others praise it for pre-send validation in registration flows, cleaning lists before campaigns and cutting cold-outreach bounces, while noting SMTP verification is increasingly blocked and an HTTPS backend approach is clutch.
+OP shares the open-source reacherhq/check-if-email-exists repository for verifying email addresses without sending messages. The replies turn it into a technical review: one corrects the claim - the code does open an SMTP connection, citing core/src/smtp/verif_method.rs - another warns ISPs will likely block your IPs for those requests, a reader offers a deployed instance to try (its certificate is now invalid), and others praise it for pre-send validation in registration flows, cleaning lists before campaigns and cutting cold-outreach bounces, while noting SMTP verification is increasingly blocked and an HTTPS backend approach is clutch.
 
 ## 💡 Takeaway
 
@@ -29,7 +29,6 @@ Useful OSS email-validation library - read the SMTP/IP-blocking caveats before r
 ## 🔗 Try it
 
 - [https://github.com/reacherhq/check-if-email-exists](https://github.com/reacherhq/check-if-email-exists)
-- [https://mailscan-vxd1.dartup.dev](https://mailscan-vxd1.dartup.dev)
 
 **Filed in:** [[Dev Tools & Productivity]] · [[Home]]
 
