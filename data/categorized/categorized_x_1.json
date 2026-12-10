@@ -22,28 +22,6 @@
   "worthFollowUp": "medium"
  },
  {
-  "uid": "X-002",
-  "platform": "Twitter",
-  "category": "AI & LLM",
-  "subcategory": "AI code review tool promo",
-  "title": "Yash offers cheaper coding-agent subscriptions via Supercode AI Nova",
-  "author": "Yash",
-  "date": "2026-10-01",
-  "url": "https://x.com/dewyashtwts/status/2105648453909168300",
-  "engagement": "1 reply · 9 likes · 8.5K views · 22 bookmarks",
-  "essence": "Yash pitches that he can help cut coding-agent subscription costs and throws in a free code review using Supercode AI Nova, an open-source SWE agent. His self-thread adds that Nova's AI code review is faster and more efficient than CodeRabbit or Greptile. The single reply just asks whether it's a harness; the post does 8.5K views on 9 likes with 22 bookmarks.",
-  "summary": "Positioning shot at the AI code-review category (vs CodeRabbit/Greptile) wrapped in a promo-style DM offer - useful for tracking competitor claims.",
-  "productLinks": [],
-  "hasMedia": "",
-  "topicTags": [
-   "ai-code-review",
-   "supercode",
-   "coding-agents",
-   "devtools-promo"
-  ],
-  "worthFollowUp": "low"
- },
- {
   "uid": "X-003",
   "platform": "Twitter",
   "category": "Startups, Product & Marketing",
@@ -1134,7 +1112,7 @@
   "date": "2026-05-19",
   "url": "https://x.com/DeRonin_/status/2056813470557901261",
   "engagement": "45 replies · 103 reposts · 1.1K likes · 88.3K views · 1.7K bookmarks",
-  "essence": "Ronin promotes an open-source repo (github.com/tashfeenahmed/freellmapi) promising 800M free tokens a month across every major LLM - 'this guy literally made you to forget about any limits' - with a cc to a friend for alpha. Only one captured reply calls the information priceless; 1,095 likes and 1,712 bookmarks on 88K views.",
+  "essence": "Ronin promotes an open-source repo (github.com/tashfeenahmed/freellmapi) promising 800M free tokens a month across every major LLM - 'this guy literally made you to forget about any limits' - with a cc to a friend for alpha. Only one captured reply calls the information priceless; 1,095 likes and 1,712 bookmarks on 88K views. The repo description now claims 10.1 billion tokens a month across 87 free LLM providers (checked 10 Dec 2026).",
   "summary": "A viral (and suspiciously generous) free-token aggregator repo - worth verifying before relying on it.",
   "productLinks": [
    "https://github.com/tashfeenahmed/freellmapi"

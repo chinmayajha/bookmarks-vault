@@ -10,7 +10,7 @@ url: "https://x.com/mdjunaidap/status/1567750309736243200"
 engagement: "67 replies · 1.5K likes"
 followup: "high"
 media: "none"
-links: ["http://fakerapi.it/en/", "http://wordsapi.com", "http://developer.clashroyale.com/#/", "http://sentim-api.herokuapp.com", "http://microenv.com"]
+links: ["http://fakerapi.it/en/", "http://wordsapi.com", "http://developer.clashroyale.com/#/", "http://microenv.com"]
 tags: ["api", "web-development", "free-tools", "hacking-resources", "twitter", "dev-tools-productivity"]
 ---
 
@@ -20,7 +20,7 @@ tags: ["api", "web-development", "free-tools", "hacking-resources", "twitter", "
 
 ## 💬 Essence
 
-OP's thread of 25 APIs for web projects, opening with real-time and historical world weather data, a COVID-19 API, Faker API for test data, WordsAPI, the Clash Royale developer API, a QR code API, a free sentiment-analysis API, a multi-domain URL shortener, Fake REST API for mock backends, and an email validation and verification JSON API. No reply digest was captured beyond 16 conversation tweets.
+OP's thread of 25 APIs for web projects, opening with real-time and historical world weather data, a COVID-19 API, Faker API for test data, WordsAPI, the Clash Royale developer API, a QR code API, a free sentiment-analysis API (its Heroku host is gone), a multi-domain URL shortener, Fake REST API for mock backends, and an email validation and verification JSON API. No reply digest was captured beyond 16 conversation tweets.
 
 ## 💡 Takeaway
 
@@ -31,7 +31,6 @@ Free API grab-bag for hackathons and demos - several are still live years later.
 - [http://fakerapi.it/en/](http://fakerapi.it/en/)
 - [http://wordsapi.com](http://wordsapi.com)
 - [http://developer.clashroyale.com/#/](http://developer.clashroyale.com/#/)
-- [http://sentim-api.herokuapp.com](http://sentim-api.herokuapp.com)
 - [http://microenv.com](http://microenv.com)
 
 **Filed in:** [[Dev Tools & Productivity]] · [[Home]]

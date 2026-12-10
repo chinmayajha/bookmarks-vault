@@ -1817,33 +1817,6 @@
   "worthFollowUp": "high"
  },
  {
-  "uid": "X-204",
-  "platform": "Twitter",
-  "category": "AI & LLM",
-  "subcategory": "AI tool roundup",
-  "title": "15 AI tools beyond ChatGPT to save hours",
-  "author": "Hasan Toor",
-  "date": "2023-04-17",
-  "url": "https://x.com/hasantoxr/status/1647962679703740421",
-  "engagement": "108 replies · 4.4K likes · 1M views",
-  "essence": "OP's listicle argues ChatGPT is just the tip of the iceberg and offers 15 AI tools to save hours, opening with Doclime (import a PDF, ask questions and get instant answers), Durable AI (build an entire website with images and copy in 30 seconds), AdCopy (AI ad copy for digital advertisers with unlimited outputs and instant variations) and TopApps AI (a directory of 100+ AI tools). No reply digest was captured beyond five conversation tweets.",
-  "summary": "2023-era AI tool roundup - useful as a snapshot of the tool-directory boom.",
-  "productLinks": [
-   "http://doclime.com",
-   "https://durable.co/ai-website-builder?via=hasan",
-   "https://adcopy.ai",
-   "https://topapps.ai"
-  ],
-  "hasMedia": "",
-  "topicTags": [
-   "ai tools",
-   "listicle",
-   "productivity",
-   "directories"
-  ],
-  "worthFollowUp": "high"
- },
- {
   "uid": "X-205",
   "platform": "Twitter",
   "category": "AI & LLM",
@@ -1887,51 +1860,6 @@
    "twilio"
   ],
   "worthFollowUp": "medium"
- },
- {
-  "uid": "X-207",
-  "platform": "Twitter",
-  "category": "Personal Finance & Money",
-  "subcategory": "Axis Magnus credit card rewards",
-  "title": "Axis Magnus: how to extract 15-20% rewards",
-  "author": "Aashish Punjabi",
-  "date": "2023-01-30",
-  "url": "https://x.com/AashishPunjabi1/status/1619953735777804290",
-  "engagement": "83 replies · 1.5K likes · 415.7K views",
-  "essence": "OP, unpaid, makes the case for the Axis Magnus card: it offers up to 15-20% rewards on spending and suits anyone earning over Rs18L as a primary card; the Rs10,000 + GST fee is offset by a Rs10K TataCliq voucher or domestic flight (he recommends the voucher), so you effectively pay GST only; ideal spend is Rs12-15L a year, though Rs5-6L including rent works. He does the math - 1 Edge Reward point per Rs16.66 means about 30,000 ER on Rs5L, convertible at 5:4 into 24,000 Vistara/SpiceJet miles (a BLR-BOM flight costs 4,500 CV points versus Rs4,500 cash fares) or Marriott Bonvoy - and shows how to max it: rent, groceries, bills and daily spend on the card (Swiggy, Amazon, instead of UPI) plus Gyftr vouchers, with monthly reward caps. No reply digest was captured despite 83 replies.",
-  "summary": "Detailed Indian credit-card rewards teardown with real point-to-miles conversion math.",
-  "productLinks": [],
-  "hasMedia": "",
-  "topicTags": [
-   "credit card",
-   "axis magnus",
-   "rewards",
-   "miles",
-   "india finance"
-  ],
-  "worthFollowUp": "high"
- },
- {
-  "uid": "X-208",
-  "platform": "Twitter",
-  "category": "AI & LLM",
-  "subcategory": "ChatGPT use cases",
-  "title": "ChatGPT: 1M users in 5 days - and 10 things to do with it",
-  "author": "Aleksandr Volodarsky",
-  "date": "2022-12-08",
-  "url": "https://x.com/volodarik/status/1600854935515844610",
-  "engagement": "902 replies · 44.6K likes",
-  "essence": "OP marks ChatGPT crossing 1M users in five days (Netflix took 41 months, Facebook 10 months, Instagram 2.5) and turns it into 10 use cases: generate code to build an app from scratch (citing a zero-programming-knowledge user who built a Twitter bot - '100X engineer just arrived'), build weight-loss, diet and workout plans, use it as a 24/7 debugging companion that finds and explains bugs, and integrate it into WhatsApp as a personal assistant for emails, answers and research. No reply digest was captured beyond six conversation tweets.",
-  "summary": "Early-ChatGPT hype artifact with the canonical starter use cases - high bookmarks (26K).",
-  "productLinks": [],
-  "hasMedia": "",
-  "topicTags": [
-   "chatgpt",
-   "use cases",
-   "ai tools",
-   "productivity"
-  ],
-  "worthFollowUp": "high"
  },
  {
   "uid": "X-210",
@@ -2014,13 +1942,12 @@
   "date": "2022-09-08",
   "url": "https://x.com/mdjunaidap/status/1567750309736243200",
   "engagement": "67 replies · 1.5K likes",
-  "essence": "OP's thread of 25 APIs for web projects, opening with real-time and historical world weather data, a COVID-19 API, Faker API for test data, WordsAPI, the Clash Royale developer API, a QR code API, a free sentiment-analysis API, a multi-domain URL shortener, Fake REST API for mock backends, and an email validation and verification JSON API. No reply digest was captured beyond 16 conversation tweets.",
+  "essence": "OP's thread of 25 APIs for web projects, opening with real-time and historical world weather data, a COVID-19 API, Faker API for test data, WordsAPI, the Clash Royale developer API, a QR code API, a free sentiment-analysis API (its Heroku host is gone), a multi-domain URL shortener, Fake REST API for mock backends, and an email validation and verification JSON API. No reply digest was captured beyond 16 conversation tweets.",
   "summary": "Free API grab-bag for hackathons and demos - several are still live years later.",
   "productLinks": [
    "http://fakerapi.it/en/",
    "http://wordsapi.com",
    "http://developer.clashroyale.com/#/",
-   "http://sentim-api.herokuapp.com",
    "http://microenv.com"
   ],
   "hasMedia": "",
@@ -2378,28 +2305,6 @@
   "worthFollowUp": "high"
  },
  {
-  "uid": "X-229",
-  "platform": "Twitter",
-  "category": "Quant & Trading",
-  "subcategory": "quant content launch",
-  "title": "Quant memo releases this Monday",
-  "author": "Priyanshu Priyank",
-  "date": "2026-08-14",
-  "url": "https://x.com/PriyanshuP1405/status/2088155097687826723",
-  "engagement": "8 replies · 101 likes · 6.3K views",
-  "essence": "OP announces that after long demand his 'Quant memo' will be released the coming Monday; no details about its contents appear in the capture. The replies are pure anticipation - 'peak incoming', 'looks very well made dude, great work', 'to the moon', 'finally', 'GGs', 'waiting' - with eight replies and no substantive discussion.",
-  "summary": "Launch signal from an active quant-career account; follow for the actual memo drop.",
-  "productLinks": [],
-  "hasMedia": "",
-  "topicTags": [
-   "quant",
-   "newsletter",
-   "launch",
-   "career content"
-  ],
-  "worthFollowUp": "medium"
- },
- {
   "uid": "X-230",
   "platform": "Twitter",
   "category": "AI & LLM",
@@ -2503,11 +2408,10 @@
   "date": "2026-02-02",
   "url": "https://x.com/tom_doerr/status/2018349566802743552",
   "engagement": "26 replies · 1.6K likes · 141.6K views",
-  "essence": "OP shares the open-source reacherhq/check-if-email-exists repository for verifying email addresses without sending messages. The replies turn it into a technical review: one corrects the claim - the code does open an SMTP connection, citing core/src/smtp/verif_method.rs - another warns ISPs will likely block your IPs for those requests, a reader offers a deployed instance to try, and others praise it for pre-send validation in registration flows, cleaning lists before campaigns and cutting cold-outreach bounces, while noting SMTP verification is increasingly blocked and an HTTPS backend approach is clutch.",
+  "essence": "OP shares the open-source reacherhq/check-if-email-exists repository for verifying email addresses without sending messages. The replies turn it into a technical review: one corrects the claim - the code does open an SMTP connection, citing core/src/smtp/verif_method.rs - another warns ISPs will likely block your IPs for those requests, a reader offers a deployed instance to try (its certificate is now invalid), and others praise it for pre-send validation in registration flows, cleaning lists before campaigns and cutting cold-outreach bounces, while noting SMTP verification is increasingly blocked and an HTTPS backend approach is clutch.",
   "summary": "Useful OSS email-validation library - read the SMTP/IP-blocking caveats before relying on it.",
   "productLinks": [
-   "https://github.com/reacherhq/check-if-email-exists",
-   "https://mailscan-vxd1.dartup.dev"
+   "https://github.com/reacherhq/check-if-email-exists"
   ],
   "hasMedia": "image",
   "topicTags": [
