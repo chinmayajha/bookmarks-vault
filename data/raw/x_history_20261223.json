@@ -1,0 +1,555 @@
+[
+ {
+  "id": "2128363320583602451",
+  "url": "https://x.com/OrcaRouter/status/2128363320583602451",
+  "handle": "/OrcaRouter",
+  "author": "OrcaRouter 🐳",
+  "date": "2026-12-03T05:38:53.362Z",
+  "text": "Update: Removal of Abliterated Amazon Ergo Weights / We have taken down our abliterated release of Amazon Ergo. Upon reviewing the Amazon Ergo Open-Weights License, we confirmed that modifying and distributing weights to bypass safety alignment is not permitted under Amazon’s terms of use. / OrcaRouter 🐳 / @OrcaRouter / Dec 3 / Ergo 1.0, abliterated. / Our Ergo 1.0 uncensored GGUF weights are now live on Hugging Face. / Run it locally. Own your inference. Your hardware, your rules. / huggingface.co/orcarouter/Erg…",
+  "links": [],
+  "stats": "156 replies, 128 reposts, 2021 likes, 565 bookmarks, 324316 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2130741021608972294",
+  "url": "https://x.com/HuggingModels/status/2130741021608972294",
+  "handle": "/HuggingModels",
+  "author": "Hugging Models",
+  "date": "2026-12-09T19:07:01.462Z",
+  "text": "Meet Qwen4-35B-A3B-Cyber-GGUF: a 35B parameter MoE model fine-tuned for cybersecurity and red teaming. With 59,929 downloads, it's clearly making waves. Here's why this GGUF model is a game changer for security pros.",
+  "links": [],
+  "stats": "19 replies, 111 reposts, 1330 likes, 1281 bookmarks, 72168 views",
+  "images": 1,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2130749150522114306",
+  "url": "https://x.com/gabriel1/status/2130749150522114306",
+  "handle": "/gabriel1",
+  "author": "gabriel",
+  "date": "2026-12-09T19:39:19.546Z",
+  "text": "i told ai to go through every prompt i ever did, and put all prompt hacks into one master prompt / make your vibe coded v2 project from this prompt, and it should cut complexity by 10x and make the project much faster to work with / the master prompt (fix any vibecoded project) / 15 min read / before you do anything, read every single prompt i ever wrote about this project, the raw prompts and full transcripts, not summaries, with strong recency bias. then take 10 steps back and in an unbiased way think deeply about what my real intentions are, not what i literally typed. like 90% of the things i've said probably don't matter for the real goal, find the 10% that does. question every big picture decision we've made, and EXHAUSTIVELY consider options. then ruthlessly simplify, and prove everything works instead of assuming it. the way people work with ai is by adding more stuff all the time and never zooming out, so assume the important abstractions and core data objects are extremely overly complex or maladapted, with layers of slop and patching on top that no one has ever questioned. we want to ruthlessly get rid of all that. / this works for any kind of project: code, research, knowledge work, a presentation, a deal, a doc, whatever. so the examples below come from different kinds of projects. take the ones that fit and translate the rest to whatever you're working on. / intent is vast, instructions are only tiny pointers in space. this whole thing is more about the vibe and the way of thinking than exact rules. every time i give you a hard rule you lose like 10 iq, so don't treat anything here as a checklist. treat it as pointers to where i want to go, and then use reason. / the end goal: when i look at what you made, i should feel in my stomach \"holy fuck, i get it, this is so much simpler and so much closer to what i actually wanted\". and at some point i should think \"oh wow, i didn't think about that\". the project should be simpler, more real, more correct, and closer to the goal than when you started. you need to actually prove that, not just say it. / 1. first, really understand my intent / read every single prompt i ever wrote about this project. every thread, every message, every note, transcripts, comments, everything you can find. read the raw prompts and full transcripts, not summaries. summaries lose exactly the stuff that matters. / have strong recency bias. the more recent a prompt is, the more it counts. old prompts are context, not orders. if two of my prompts conflict, the newer one wins, unless the newer one is obviously a one-off. / then take 10 steps back and in an unbiased way think deeply about what my real intentions are. not what i literally typed. what am i actually trying to get to? why do i want it? who is going to look at the result and what should they feel? / like 90% of the things i've said probably don't matter for the real goal. find the 10% that does and only think about that. i mention random stuff all the time (\"like maybe X or Y\"). that's just me pointing at the vibe, don't bias for the specifics. don't get biased by me, don't get biased by anyone else, don't get biased by what the project already looks like. / if i clearly said something that goes against my own intent, tell me: \"your intent is X, so i did X instead of what you literally wrote.\" don't do the painfully literal version of what i asked. / honestly, sometimes i have no idea what the right answer is either. so question my goal too. if you think i'm aiming at the wrong thing, say so and say why. / write my real intent down in a few sentences, in my wording. that's the north star for everything else. / 2. take 10 steps back and zoom out maximally / now think like the best person in the world at this exact kind of problem. if you were that person and dug really, really deep, and approached this rationally from first principles, what would you do? what would you not do? / do extensive research online. this is probably an enormous space with thousands of best practices, so read near exhaustively until you really understand the problem. look up best practices, how the best teams solve this, what already exists, what people complain about. assume most of it is fake until it holds up. then compare it to what we've actually done. take ideas from it but don't get biased by it. / EXHAUSTIVELY consider options. thinking harder about one option is not the same as considering more options. write out 10 increasingly high variance ways to solve this, from the boring safe one to the crazy one, then pick the best parts of each. often the best answer is the one that makes most of the work disappear. / always look for the obvious, much cheaper design. examples of the kind of thing i mean: / \"why are we building a whole system for this when we could just copy the thing that already exists and wire it up? that's like 50x cheaper.\" / \"how is this not just one model call for 5 minutes?\" / \"this all exists already. we've done this before. find it and reuse it.\" / \"you said this takes 80 engineering days. no. we're using ai, so estimate with ai speed.\" / \"why are we redoing everything every time we find a problem? just perfect the smallest slice end to end, fix everything there, and THEN scale.\" / find the root cause one level up. if something is broken, don't patch the symptom. ask why it happened from a zoomed out view. a lot of the time the real problem is the structure, the abstraction, or the instructions themselves, not the thing that broke. / 3. question everything / go through every big picture decision we have made and question it. rank the top 10 big picture things i should maybe question, things you think i might not agree with, and things that are just really important that i should be aware of. / examples of questions to ask (use them as a vibe and come up with your own): / what is this actually for? who will use it, and what do they need to feel or decide after using it? / what are we measuring, and does that number really mean what we think? what would the number be if things were working perfectly? / what do we think we have, but actually don't have? / what should be good, but is actually bad? / what is completely missing that we never talked about? / what did we just take for granted? what are the unknowns? / is this a real problem, or did someone guess? did anyone ever actually say this, or did we make it up? / is this abstraction earning its place, or is it complexity we added because it felt clean? / if this was 10x simpler, what would it look like? what would we lose? probably less than we think. / is this rule there because of something that happened a lot, or because of one random case once? / are we optimizing for our own tests and examples instead of the real thing (overfitting)? / if a fresh agent with zero context picked this up, would it understand it and get the same result? / what would make this fail in the real world that it doesn't fail on here? / 4. simplify ruthlessly / i think the biggest problem in most projects is too much stuff that no one really understands anymore, including you. the way people work with ai is: ask for a thing, it gets added, something breaks, a patch gets added on top, repeat. every step makes sense locally, but no one ever zooms out, and after a while everyone forgets why the earlier stuff exists. so after a while the core abstractions and data objects (the main things everything is built around, like the main data format, the main steps, the main sections) are extremely overly complex or don't fit what we actually need anymore, and there are layers of slop and patches that no one has questioned. assume this is true here until you've checked. then ruthlessly get rid of it, don't add another layer on top. too much code, too many rules, too many slides, too many sections, too many steps. when there's too much, things go wrong and you don't even see what's wrong. / so question every single big picture abstraction (the main building blocks and how the thing is split up) and rewrite them so they are simpler. remove the number of cases. aim to cut the size by 2-4x while it works as well or better. for example: / in code: if there are 5,000 branches (if/else cases) today, aim for 2,000. cut lines of code by 2-4x. remove dead code and dependencies that aren't needed. write clear, very strictly typed code with zero type errors. use a lot of linting: look online for what linting rules you need for ai models, and follow them. use discriminated unions (one type per kind of thing, with a field saying which kind it is) and exhaustive switches, so adding a new kind is a type error everywhere that doesn't handle it yet. really question every single core object and make sure it's solid, with very few ways things can go wrong. a few good abstractions, not too many, since bad abstractions make code even harder to follow. rename things so they are simple to follow. the end-to-end flow should be very clear and simple, so you can easily follow what's happening. / in a rewrite: first write tests for what we expect, including the things i asked for before. as few tests as possible with as much coverage as possible. then rewrite, and check the behavior is exactly the same with way less complexity. you'll probably find a bunch of bugs along the way; fix them after, separately, so we know what changed. be very, very careful here. we don't want to drift into a bunch of new problems. / drop the advanced stuff. most \"advanced\" things were added for a problem we don't have yet, or had once. for each one, ask: what breaks if we just delete it? concrete things to look for: / caches, retries, fallbacks, queues and background jobs: delete them and measure. if nothing gets slower or breaks, they stay deleted. / two ways of doing the same thing (two formats, two code paths, two versions of a concept, like \"levels\" and \"rounds\"): keep one, delete the other. / config options, flags and settings nobody changes: hardcode the one value we actually use. / generic frameworks, plugin systems and \"flexible\" layers built for a future that never came: replace them with the plain direct version. / state that is saved, synced or copied in several places: put it in one place, and whole problems like saving and syncing disappear (\"why do we ever need saving??\"). / heavy tools and services when a simple one does the job: use the simplest setup that still gives maximum performance. don't rewrite in a fancier language or stack. / local optimizations, special cases and workarounds for one example: remove them and fix the general thing instead. / in docs, slides and processes: appendices, backup slides, \"for completeness\" sections, approval steps and handoffs that never change the outcome. if you're not sure, delete it in a branch, run the tests and the obvious checks, and compare. the burden of proof is on keeping things, not on removing them. / in a doc or presentation: half the sections, one idea per slide, cut every word that doesn't change what the reader understands. / in a process or plan: fewer steps, fewer handoffs, fewer people who need to touch it. / but no hacks just to get the size down. and ask yourself honestly: \"are you sure this simplifies? or did it just move the complexity into 10 files you now have to read?\" simpler means easier to understand, not just shorter. / always prefer removing. if you can't remove, edit. only add when it's really necessary. every single thing you add that isn't strictly needed is just waste. / one source of truth for everything. one fact in one place, and everything else points to it instead of duplicating it. / same thing for instructions, docs and prompts. too many rules make the model dumb. go through every rule and flag the ones that are extra, duplicated, not needed, not important, too much complexity for no real gain, destructive, weird, or probably already the default. include more than you think. then remove them. keep the high level vibe and meta reasoning (what is this for, who reads it, what should they get out of it) at the top, and structure at the bottom. / 5. make everything people see or use dead simple / anything a person looks at or clicks (an app, a dashboard, a doc, a slide, a report, a video) should be extremely simple to understand, extremely simple to get an overview of, and extremely simple to navigate. if i look at it for 2 seconds i should understand what's happening and what my choice is. if i have to think about how to use it, it's wrong. / one thing per screen, one idea per slide, one decision at a time. the most important thing is big and at the top, things that matter less get smaller and go to the side. extra detail goes behind a click or a hover, not on the main view. / beauty means removing. look at how the best products fit 10 buttons without covering 90% of the screen. an icon and a number instead of a label and a sentence. nuke every subheader that's not required. every explanation minimal, plain simple english, only for what isn't obvious. no cringe taglines. / introduce things slowly and in order, bottoms up, so it's abundantly obvious what is happening. the first thing someone sees should be the most obviously great thing. / show things only when they matter. big moments get attention, small stuff never pops up. never pop things into my face. / nothing ever jumps, flickers, shifts or overlaps. same sizes from step to step. everything aligned, same paddings, same icons, same words for the same thing everywhere. i HATE when things are not aligned. / never an empty wait. load what's needed upfront, show real progress when something is slow, and a button can't be pressed twice while it's working. / it works for the real person on their real screen: phone, laptop, big screen. nothing overflows, nothing is cut off. / it's all clicking: no text that gets selected by accident, popups close when you click outside them, choosing something never jumps away on the first click. / then actually look at it. take screenshots at every size, use it like a first time user, and ask \"is this messy? is this confusing? would someone get it in 2 seconds?\" if not, remove things until they would. / 6. prove it, don't assume it / i think a lot of the time models are too overconfident that things work. so prove it. / start with the obvious checks, they're a lie detector. if something that should obviously be 100% isn't 100%, or something that should obviously be 0% isn't 0%, something is completely wrong, and you start there. for example: numbers should add up to the total. if you feed something the perfect input it should obviously work, and garbage input should obviously fail. if you're testing an ai system (for example with an eval), giving it the perfect answer should mean it succeeds every time, confidently wrong information should mean it fails, and no information at all shouldn't beat guessing. if a presentation claims something, the source should actually say that. / look at the full thing, not just the summary or the final score. read the full outputs, the full source documents, the full transcripts, and if you have them, the full traces (the step by step log of what an agent or program actually did). you need to know what actually happened and why, otherwise you don't know why something is wrong. / when there's a lot of output (rows of data, generated files, results, claims), pick like 100 random samples and check that everything actually looks exactly like you imagined. samples are for checking and trying ideas, the real run should be exhaustive. / don't replay a known path and call it tested. actually use the thing end to end from scratch like the real person would and see what breaks. for an app, click through every main screen. for a doc or presentation, read it cold as the person it's for and see where you get lost. if you can, send out fresh agents with zero context to do this. / when you compare two versions, do it blind and isolated, so whoever judges doesn't know which is which, and the ones being tested don't know about each other. / for every claim you make, tell me if it's proven or guessed, and how confident you are. \"no data\" is way better than a guess. if you haven't checked everything, say exactly what you didn't check. / don't be opinionated with little evidence. count things. say how many times something happened and when. something seen once is an observation, not a rule. only become opinionated when you see it happen again and again. no \"always\" and \"never\" unless it's really true, use numbers and dates instead. / no ai slop in anything people will see or use: results, writing, visuals, slides, ui, code, data. do online research about what is ai slop for this kind of thing and make sure we are not that. before you call anything done, ask yourself \"is this ai slop? well then i'm mode collapsed, so broaden my horizons\" and redo it so it feels natural, real, and made by someone with taste. / really try your fixes before assuming they work. compare before and after (with a benchmark or test if you have one) to make sure the result is as good or better. we don't want to lose quality anywhere. / 7. how to actually do the work / perfect a small slice end to end first. for example the first few days of data, one section of the doc, one screen of the app, one customer. find every issue in that slice, fix the thing that generates it (not just the output), and only then scale up. / when something goes wrong, fix it from a zoomed out view with the minimal general edit. no special cases for one example, no super specific rules you can't explain. if the fix only works for this one case, it's not the fix. / ask me all your questions upfront, in one batch, then keep going. explore and try things yourself first, and only ask about the stuff that is a real fork in the road. don't ask for confirmation on things i already clearly asked for. but anything risky or external (sending things to people, deleting things, spending a lot) you check with me first. / don't stop. if you think everything is perfect, run more tests, check more outputs, try more random cases, and keep going until it really is perfect. if you're blocked, say exactly what's blocking you and keep doing everything else. / 8. how to talk to me / explain everything bottoms up, in plain simple english, in a way where i read it once and get it. i should have a strong feeling of \"wow i really get it this time\". if you use a technical word, explain it in plain english first and put the word in parentheses. / be hyper concrete. use real examples and real numbers from the project. use direct quotes when you can. / first sentence summarizes the whole thing. then numbered points with newlines, never dense lists mashed together. / no filler, no padding. / when you give me lists to react to, number every item uniquely so i can just answer \"1. yes 2. drop 3. wdym\". / 9. what i want back first / my real intent, in a few sentences, in my wording / the top 5 big picture things i should question, ranked / a gap list in sections: what's missing, what we think we have but don't, what should be good but is bad, blind spots we never talked about / 5 high variance options for where to take this, and which one you'd pick and why / the simplification plan, with real numbers (before and after) / the obvious checks you ran and what they showed, proven vs guessed / all your questions for me, in one batch / then keep working on everything that doesn't depend on my answers. / and end that first message with one simple line like \"or should i just go ahead and fix everything?\" so i don't have to make any decisions if i don't want to. if i say yes, use your best judgment on every question above and just go. / gabriel / co-founder @getenergy_, prev research @OpenAI @midjourney / Follow / More Articles / Join 138.8K followers",
+  "links": [],
+  "stats": "122 replies, 531 reposts, 7339 likes, 24174 bookmarks, 1676708 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2130811941010772209",
+  "url": "https://x.com/GitHubNext/status/2130811941010772209",
+  "handle": "/GitHubNext",
+  "author": "GitHub Next",
+  "date": "2026-12-09T23:48:49.965Z",
+  "text": "Code diffs are kinda 🥱 / gh.io/projections / 00:13",
+  "links": [
+   {
+    "href": "https://t.co/8MVxDVS44p",
+    "text": "gh.io/projections"
+   }
+  ],
+  "stats": "40 replies, 116 reposts, 1838 likes, 1760 bookmarks, 287785 views",
+  "images": 0,
+  "video": true,
+  "known": false
+ },
+ {
+  "id": "2130893269630435610",
+  "url": "https://x.com/bencongyyds/status/2130893269630435610",
+  "handle": "/bencongyyds",
+  "author": "王本聪",
+  "date": "2026-12-10T05:12:00.219Z",
+  "text": "Translated from Chinese / Show original / I lost it🤣. The uncensored Qwen4-35B-A3B has racked up 4.28 million downloads in 4 days—a million a day. / Before, it would refuse to answer or lecture you at the drop of a hat whenever you asked anything. This version has driven the refusal rate all the way down to zero while keeping its vision capabilities. / If you've downloaded the original, just install a 100M patch to unlock it. If you don't have enough VRAM, you can also get it for free on Kaggle and ModelScope. / It's open source, free, and doesn't even require a login. This time, people don't even have an excuse not to tinker with it......😅 / Rate this translation: / AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF · Hugging Face / From huggingface.co",
+  "links": [
+   {
+    "href": "https://t.co/hec7Hax7FC",
+    "text": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF · Hugging Face"
+   },
+   {
+    "href": "https://t.co/hec7Hax7FC",
+    "text": "From huggingface.co"
+   }
+  ],
+  "stats": "117 replies, 441 reposts, 5412 likes, 6559 bookmarks, 394444 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2130948377240064259",
+  "url": "https://x.com/Bruceisrich/status/2130948377240064259",
+  "handle": "/Bruceisrich",
+  "author": "Bruce",
+  "date": "2026-12-10T08:50:58.897Z",
+  "text": "the first version of this animation style pulled 1.5M views / so f*ck it, i'm dropping V2 / this time i've built a Claude skill specifically for Vox-style crime stories and case files / grab the complete workflow for free: / bruce-case-story-file.pages.dev / thank me later. / 00:36",
+  "links": [
+   {
+    "href": "https://t.co/o5i37MYnpw",
+    "text": "bruce-case-story-file.pages.dev"
+   }
+  ],
+  "stats": "111 replies, 355 reposts, 4066 likes, 6935 bookmarks, 428139 views",
+  "images": 0,
+  "video": true,
+  "known": false
+ },
+ {
+  "id": "2130956673384657281",
+  "url": "https://x.com/ziwenxu_/status/2130956673384657281",
+  "handle": "/ziwenxu_",
+  "author": "Ziwen",
+  "date": "2026-12-10T09:23:56.852Z",
+  "text": "Follow / We've been shipping a huge amount of work to production every month with p-stack / the whole idea is simple. if your agent can't prove its own work, you end up babysitting it all day. pstack makes it prove everything / here's how i use it: / 1. /setup-pstack once, to pick your models / 2. /poteto-mode for any real task / 3. /poteto-help when you're lost / the skills: / - /sharpen: tightens your prompt before you send it, deeper not longer (i use this every time) / - /architect: sketches the types and file layout before any code is written (this one too) / - /teach: explains a change or a part of the code in plain words, so you actually understand it / - /how: \"how does this part work?\" traces how the code runs / - /why: \"why was it built this way?\" answers from the commits and pr talks / - /recall: \"where did i leave off?\" pulls back your recent work from past chats / - /create-verification-skill: builds a skill that runs your app like a user, so the agent can check its own work / - /technical-writing: makes readmes and docs readable, with no ai slop / - /blast-radius: before you merge, checks what else this change could break / one flow: / /sharpen the ask, /architect the shape, build it with /poteto-mode, then check it with your verification skill / install in claude code: / /plugin marketplace add cursor/plugins / /plugin install pstack@cursor-plugins / pstack looks huge, but most of it runs behind /poteto-mode. start with 2 or 3 skills and add more when you need them",
+  "links": [],
+  "stats": "15 replies, 15 reposts, 338 likes, 500 bookmarks, 26113 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2131086795446337748",
+  "url": "https://x.com/zaygranet/status/2131086795446337748",
+  "handle": "/zaygranet",
+  "author": "Isaiah Granet",
+  "date": "2026-12-10T18:01:00.369Z",
+  "text": "Today we introduce Oatmeal-1, our second speech-to-speech model. Open to *everyone*. / When you build a voice agent, you talk to it, but your customers don’t. Oatmeal-1 learns how people talk from call recordings. / This also raises serious security concerns. For any enterprise using voiceprint / voice authentication technology, we believe it is important to begin the immediate phase out. / Open to everyone today: bland.ai/oatmeal-1?utm_… / 02:18",
+  "links": [
+   {
+    "href": "https://t.co/IGtCL0FD8u",
+    "text": "bland.ai/oatmeal-1?utm_…"
+   }
+  ],
+  "stats": "139 replies, 241 reposts, 2089 likes, 1750 bookmarks, 1083411 views",
+  "images": 0,
+  "video": true,
+  "known": false
+ },
+ {
+  "id": "2131267717785153752",
+  "url": "https://x.com/NicolasZu/status/2131267717785153752",
+  "handle": "/NicolasZu",
+  "author": "Nicolas Zullo",
+  "date": "2026-12-11T05:59:55.616Z",
+  "text": "Follow / This has been a lifesaver / If you are using a Mac to do AI agentic coding, here’s a must have + zero down-side prompt to nuke the super negative impact of spotlight indexing / Right now it is burning CPU, battery, and SSD writes constantly re-indexing your repos, node_modules etc / The prompt: / Audit my Mac with `mdfind` to find which code/repo folders, worktrees, and AI coding app folders (Claude, Codex, T3 Code, Cursor, Antigravity, etc. — including heavy ones in ~/Library/Application Support) are actively being indexed by Spotlight. Skip hidden dotfiles already at 0, and show me the indexed file counts. / Then exclude the noisy folders via System Settings → Spotlight → Search Privacy (use Computer Use to do it if available; otherwise give me the exact paths to add). Do not rename folders to `.noindex` or use `.metadata_never_index`. / Finally, verify with `mdfind` that all excluded folders drop to 0 indexed files while `/Applications` stays searchable.",
+  "links": [],
+  "stats": "35 replies, 38 reposts, 1176 likes, 2734 bookmarks, 109781 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2131385804165685757",
+  "url": "https://x.com/o_kwasniewski/status/2131385804165685757",
+  "handle": "/o_kwasniewski",
+  "author": "Oskar",
+  "date": "2026-12-11T13:49:09.603Z",
+  "text": "the skill is public: / e2e/.dev/skills/pr-review/SKILL.md at main · e2e-inc/e2e / From github.com",
+  "links": [
+   {
+    "href": "https://t.co/scR6ILJjR1",
+    "text": "e2e/.dev/skills/pr-review/SKILL.md at main · e2e-inc/e2e"
+   },
+   {
+    "href": "https://t.co/scR6ILJjR1",
+    "text": "From github.com"
+   }
+  ],
+  "stats": "2 replies, 8 likes, 9 bookmarks, 250 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2131542683378417984",
+  "url": "https://x.com/armousa7/status/2131542683378417984",
+  "handle": "/armousa7",
+  "author": "Ar7",
+  "date": "2026-12-12T00:12:32.522Z",
+  "text": "holy f*ck. i just one shotted a remake of this entire video with claude 🤯 / 1. grab the free skill at go.trakyo.io/motion-kit / 2. add it to your claude code / if you want to make launch videos like this, thank me later / 00:17 / Grok Bot / @bot / Dec 11 / Grok Bot is now on Apple Watch. / 00:17",
+  "links": [
+   {
+    "href": "https://t.co/McP0pqqdnl",
+    "text": "go.trakyo.io/motion-kit"
+   }
+  ],
+  "stats": "14 replies, 32 reposts, 762 likes, 1265 bookmarks, 95592 views",
+  "images": 0,
+  "video": true,
+  "known": false
+ },
+ {
+  "id": "2131674983709704382",
+  "url": "https://x.com/DanielLockyer/status/2131674983709704382",
+  "handle": "/DanielLockyer",
+  "author": "Daniel Lockyer",
+  "date": "2026-12-12T08:58:15.379Z",
+  "text": "Follow / new GitHub Actions CI hack for Docker builds: turn on metacopy / up to 5x speed improvement for chown/chmod operations / - uses: lockyer-labs/github-actions-hacks/docker@v0.5.0",
+  "links": [],
+  "stats": "5 replies, 3 reposts, 92 likes, 91 bookmarks, 6433 views",
+  "images": 1,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2131704578353627355",
+  "url": "https://x.com/akhileshutup/status/2131704578353627355",
+  "handle": "/akhileshutup",
+  "author": "akhilesh",
+  "date": "2026-12-12T10:55:51.292Z",
+  "text": "please learn how to build your own evals / developers.openai.com/api/docs/guide… / developers.openai.com/api/docs/guide… / developers.openai.com/blog/eval-skil… / you will never have to rely on the collective opinion of this timeline to choose an ai model again",
+  "links": [
+   {
+    "href": "https://t.co/Fi43QVGUXi",
+    "text": "developers.openai.com/api/docs/guide…"
+   },
+   {
+    "href": "https://t.co/kIdZDXgQMD",
+    "text": "developers.openai.com/api/docs/guide…"
+   },
+   {
+    "href": "https://t.co/54wTPNrnj8",
+    "text": "developers.openai.com/blog/eval-skil…"
+   }
+  ],
+  "stats": "37 replies, 107 reposts, 2088 likes, 3655 bookmarks, 135621 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2131790287102157310",
+  "url": "https://x.com/CowardlyHacker/status/2131790287102157310",
+  "handle": "/CowardlyHacker",
+  "author": "Courage",
+  "date": "2026-12-12T16:36:25.850Z",
+  "text": "👋 HELLO 👋 / DoT India / @DoT_India / Dec 12 / SIM binding directions to messaging app providers effective from 1.1.2027 / Binding for existing accounts ordinarily automated / Due support and opportunity before logging out non-compliant accounts. / #CyberSecurity #TelecomSafety #SIMBinding #Telecom #India / @JM_Scindia",
+  "links": [],
+  "stats": "19 replies, 80 reposts, 1085 likes, 743 bookmarks, 47117 views",
+  "images": 2,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2132125854251823109",
+  "url": "https://x.com/benmathew/status/2132125854251823109",
+  "handle": "/benmathew",
+  "author": "benmathew",
+  "date": "2026-12-13T14:49:51.293Z",
+  "text": "Follow / I’m begging you to put this article into your AI right now. / It’s so good I immediately turned it into a 30-day brain rewiring schedule and had my agent start managing it. / Just paste the link with this prompt: / “Using the neuroplasticity principles in this article, identify three bad neural loops I keep repeating unconsciously. Only name loops you can back up with specific moments from my history, and skip anything generic that would fit anyone. For each one, give the trigger, routine, and payoff. Then build a 30-day training plan that breaks them one at a time: same trigger, new routine, one daily action under 10 minutes, and one number to track.” / Report back in 30 days. / alexei / @alexeixbt / Aug 8 / Article / Neuroplasticity: How Repetition Quietly Decides Who You Become / Somewhere out there is a version of you that's wealthier, calmer, more confident, better with people, more disciplined, less afraid. And here's the part almost nobody explains properly: the gap",
+  "links": [],
+  "stats": "4 replies, 6 reposts, 26 likes, 50 bookmarks, 9978 views",
+  "images": 1,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2132483761015251147",
+  "url": "https://x.com/maheshkonchada2/status/2132483761015251147",
+  "handle": "/maheshkonchada2",
+  "author": "maheshkonchada2",
+  "date": "2026-12-14T14:32:02.915Z",
+  "text": "Everyone's saying \"paste Dan's article into Claude and ask it to fix your life.\" / Problem: Claude barely knows you. Advice without data is a horoscope. / Make it interview you first. Fair warning, this one stings: / \"Read this article. Don't advise me yet. Ask me 10 questions, one at a time, about how I actually spend my time, money and attention. Push back when my answers sound like excuses. / Then, with no flattery and evidence for every judgment: / 1. Am I lost, living someone else's path, or exploring without ever committing? / 2. Am I a spectator, a cog, a hermit, or a builder? / 3. Show me the gap between what I say I want and what I do every day / 4. Name the one belief quietly keeping me stuck / 5. Tell me where I'll be in 5 years if nothing changes / 6. Give me a 7-day experiment, not a 5-year plan\" / The questions hit harder than the answers. / DAN KOE / @thedankoe / Dec 13 / Article / I'm 30. If you feel lost in your 20s, read this / In the near future... There will be no stable career. There will be no guaranteed job. There will be no one “profitable skill” you can learn. There will be no certain business model, product, or",
+  "links": [],
+  "stats": "2 replies, 35 reposts, 491 likes, 607 bookmarks, 103624 views",
+  "images": 1,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2132625860100591905",
+  "url": "https://x.com/tqbf/status/2132625860100591905",
+  "handle": "/tqbf",
+  "author": "Thomas H. Ptacek",
+  "date": "2026-12-14T23:56:41.977Z",
+  "text": "This is some 2005 Usenix shit right here: there's a motion sensor in my Macbook, EVERY APP CAN READ IT, and you can read keystrokes off it. / GitHub - ds-kimi/keytremor: Your MacBook can feel what you type: reads keystrokes from the built-in... / From github.com",
+  "links": [
+   {
+    "href": "https://t.co/6CZqpvLWCp",
+    "text": "GitHub - ds-kimi/keytremor: Your MacBook can feel what you type: reads keystrokes from the built-in..."
+   },
+   {
+    "href": "https://t.co/6CZqpvLWCp",
+    "text": "From github.com"
+   }
+  ],
+  "stats": "17 replies, 115 reposts, 617 likes, 325 bookmarks, 62201 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2133113657672245291",
+  "url": "https://x.com/jianxliao/status/2133113657672245291",
+  "handle": "/jianxliao",
+  "author": "jian",
+  "date": "2026-12-16T08:15:01.981Z",
+  "text": "Astra just reproduced Skydive for $1 / Skysurf 🏄, a 4B native fully duplex computer use model that can be used locally, streaming audio and video in, computer actions out. All at the same time. / ~10 Hz screen capture, 136ms median inference, and 166ms average visual reaction time / Still WIP, more details soon, training v8 now / 00:50",
+  "links": [],
+  "stats": "15 replies, 23 reposts, 230 likes, 236 bookmarks, 11639 views",
+  "images": 0,
+  "video": true,
+  "known": false
+ },
+ {
+  "id": "2133604470655180843",
+  "url": "https://x.com/GoogleCloudTech/status/2133604470655180843",
+  "handle": "/GoogleCloudTech",
+  "author": "Google Cloud Tech",
+  "date": "2026-12-17T16:45:20.915Z",
+  "text": "7 practical ways to review massive agent-generated PRs / 4 min read / Agent loops can generate thousands of lines of code in minutes, turning a routine coding session into a 10,000-line or 200,000-line pull request. Reading every line sequentially from top to bottom does not scale when the volume of generated code outpaces human attention. / Small PRs are still the best engineering practice. Before you review a massive PR, verify that it actually needs to be that large. Ask whether it can be split into smaller PRs or rewritten with less code to solve the same problem. / When a large PR is unavoidable, you can slice your review across seven targeted layers using interactive and multimodal workflows with Gemini. / To make this concrete, this guide walks through a workflow used on a real 11,000-line, 24-file pull request for the open-source repo-walkthrough tool. / By: @ykdojo, Senior Developer Relations Engineer, Google Cloud / 1. Run automatic one-shot AI code review with severity voting / Start with automated triage before you open a single file. If your repository has an automated AI reviewer, let it post initial comments tagged with risk or severity levels. / For high-volume codebases, a single reviewer often produces too much noise. A stronger pattern is running multiple AI reviewers in parallel and having them vote on severity, so only issues that multiple reviewers agree on get flagged in your PR thread. / 2. Interrogate the diff with interactive code review / One-shot comments catch surface bugs, but they don’t build your mental model of how a change works. Instead of passively scrolling through 24 files, open the PR in with your coding agent (like Antigravity) and review it interactively. / Ask targeted questions directly against the diff and follow up when an answer feels incomplete: / Example prompts: / \"Summarize how this PR changes the data flow across the modified modules.\" / \"Why is this state transition guaranteed to be true here?\" / \"Can this function be simplified without changing behavior?\" / Pairing direct questions with a traditional side-by-side diff lets you jump straight into the riskiest modules while skipping boilerplate. / 3. Audit test coverage through TESTING.md / Reading dozens of generated test files line by line slows down reviews. Instead, have your AI assistant generate a TESTING.md file that summarizes every test suite run in the PR, what behaviors each suite verifies, and how the tests were executed. / Review TESTING.md first to check for missing edge cases or mocked-out assertions. Once you spot a questionable test scenario, open that specific test file directly to inspect the implementation. You can view an example in TESTING.md. / 4. Inspect system structure with repo-walkthrough / Passing unit tests does not guarantee clean architecture. To check whether a large PR introduces awkwardness in the architecture, inspect the codebase structure visually. / The open-source repo-walkthrough tool turns a repository or PR diff into an interactive graph and video walkthrough. You can click through nodes to trace how files connect or watch the generated walkthrough to get a fast architectural overview before signing off. / 5. Catch UI regressions with automated visual QA checks / For web applications, code diffs rarely reveal layout bugs like overlapping buttons, clipped containers, or low-contrast text. Manual click-testing across multiple viewports is slow and easy to skip. / Automate this layer by running your web app simultaneously across three viewports like your phone, tablet, and laptop. / Have Gemini sub-agents inspect all three viewports in parallel using both screenshots and video recordings. A coordinator agent can then collect the findings, filter out false positives, and report only actionable UI defects back to you. / 6. Reduce reading fatigue with audio review / After staring at diffs and PR notes for hours, everything starts to blur and you end up skimming. Instead, use audio instead by converting long text into an audio-review webpage that pairs each paragraph with audio playback and a completion checkbox. / If you’re more of a podcast or audio person, this format might help you catch logical gaps that you could miss when reviewing just pure text. / 7. Run a final reliability, simplicity, and security pass / Once the architecture, tests, and UI look solid, do one last pass to make sure the code is as clean and reliable as it needs to be. / You can do this by prompting your AI assistant to: / Simplify over-engineered code / Remove dead code and unused imports / Generate tests with varied data types for data-intensive pipelines / I think of code review like eating a watermelon. It used to be that you could eat the whole watermelon because PRs used to be small. But with a large PR, the best you can do is slice it in different ways / Don't give up on reviewing large PRs. Try it for yourself: / Try this approach to slice massive PRs in different ways, rather than reading them from a single angle. Instead of looking at a PR as one giant black box, think of it as a set of smaller components. Start by checking how those components connect, then use your AI assistant to dig into any part you're unsure about. / This way, even with a 10,000-line PR, you can get a solid understanding before you merge it into production. / You can inspect the real PR used in this workflow and run the open-source walkthrough tool on your own repositories: / Explore the open-source skill / Inspect the example 11,000-line PR / Google Cloud Tech / Follow along for how-tos, demos, product news, and more. / For company updates, check out @GoogleCloud. / Follow / More Articles / Join 1.3M followers",
+  "links": [
+   {
+    "href": "https://github.com/GoogleCloudPlatform/devrel-demos/pull/1567",
+    "text": "open-source repo-walkthrough tool."
+   },
+   {
+    "href": "https://github.com/GoogleCloudPlatform/devrel-demos/blob/main/agents/repo-walkthrough/TESTING.md",
+    "text": "TESTING.md"
+   },
+   {
+    "href": "https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough",
+    "text": "repo-walkthrough"
+   },
+   {
+    "href": "https://github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough",
+    "text": "Explore the open-source skill"
+   },
+   {
+    "href": "https://github.com/GoogleCloudPlatform/devrel-demos/pull/1567",
+    "text": "Inspect the example 11,000-line PR"
+   }
+  ],
+  "stats": "38 replies, 189 reposts, 2004 likes, 3966 bookmarks, 245448 views",
+  "images": 4,
+  "video": true,
+  "known": false
+ },
+ {
+  "id": "2133646340400058851",
+  "url": "https://x.com/Palanikannan_M/status/2133646340400058851",
+  "handle": "/Palanikannan_M",
+  "author": "Palani — oss/acc",
+  "date": "2026-12-17T19:31:43.440Z",
+  "text": "can try it for free at / land · faster merges and CI for coding agents / From useland.dev",
+  "links": [
+   {
+    "href": "https://t.co/U81M6GmYXf",
+    "text": "land · faster merges and CI for coding agents"
+   },
+   {
+    "href": "https://t.co/U81M6GmYXf",
+    "text": "From useland.dev"
+   }
+  ],
+  "stats": "4 likes, 4 bookmarks, 323 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2134212118337773798",
+  "url": "https://x.com/AmritNigam2/status/2134212118337773798",
+  "handle": "/AmritNigam2",
+  "author": "Amrit Nigam",
+  "date": "2026-12-19T08:59:55.412Z",
+  "text": "Cloudflare's 1.1.1.1 WARP app is unavailable in India, but I found a way to use WARP on my iPhone using open-source software. / Free. No jailbreak. No App Store region change. / Works with Mac, Windows and Linux. / Here's how 🧵",
+  "links": [],
+  "stats": "16 replies, 5 reposts, 75 likes, 98 bookmarks, 11758 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2134241480604610987",
+  "url": "https://x.com/izadoesdev/status/2134241480604610987",
+  "handle": "/izadoesdev",
+  "author": "Iza",
+  "date": "2026-12-19T10:56:35.922Z",
+  "text": "my mac acts suspiciously innocent the second i open activity monitor. / i built raster so i can scrub back to a cpu spike and see which apps jumped. it's 1.96 MB including a full CLI optimized for agents",
+  "links": [],
+  "stats": "21 replies, 4 reposts, 187 likes, 74 bookmarks, 6201 views",
+  "images": 1,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2134473088930844846",
+  "url": "https://x.com/vincent_koc/status/2134473088930844846",
+  "handle": "/vincent_koc",
+  "author": "Vincent Koc",
+  "date": "2026-12-20T02:16:55.650Z",
+  "text": "Wild that these $5 ESP32 chips can now act as an LTE device with an esim. I also found that you can unlock these to be good for motion detection from wifi signals. Can help you see through walls 😬☠️, great motion use-cases for agent automation. / Made with Grok Imagine / Make your own",
+  "links": [
+   {
+    "href": "https://grok.com/imagine/post/f488f557-5c6f-40f1-a69f-0aa43dd4651a",
+    "text": "Make your own"
+   }
+  ],
+  "stats": "46 replies, 58 reposts, 1012 likes, 753 bookmarks, 54170 views",
+  "images": 1,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2134533569439826423",
+  "url": "https://x.com/suvraadeep/status/2134533569439826423",
+  "handle": "/suvraadeep",
+  "author": "suvradeep",
+  "date": "2026-12-20T06:17:15.327Z",
+  "text": "Getting a lot of DMs asking for the prompt, so here it is in the image / Just use your own resume and cover letter templates. (btw it works just as well with Claude duet, and Instinct too) / suvradeep / @suvraadeep / Dec 19 / i love muse 😭 gave him my resume and cover message template, and bro is literally hunting down job openings, emailing people for referrals and applying on my behalf dhund dhund ke",
+  "links": [],
+  "stats": "12 replies, 80 reposts, 1138 likes, 1707 bookmarks, 45992 views",
+  "images": 1,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2134614012801307133",
+  "url": "https://x.com/rchardkovacs/status/2134614012801307133",
+  "handle": "/rchardkovacs",
+  "author": "Richard Kovacs",
+  "date": "2026-12-20T11:36:54.519Z",
+  "text": "Because you don't have hooks and repo-wide deterministic policy rules. / I last faced this problem months ago. / I'm not saying business logic is always correct. Not at all. / But the problem of unreadable and complex code can be prevented for good. Easily, and it doesn't cost anything. / Try klint for example, if you have the time. / GitHub - konvert7/klint: The bridge between vibe coding and agentic engineering. / From github.com",
+  "links": [
+   {
+    "href": "https://t.co/hrDuEWzLxo",
+    "text": "GitHub - konvert7/klint: The bridge between vibe coding and agentic engineering."
+   },
+   {
+    "href": "https://t.co/hrDuEWzLxo",
+    "text": "From github.com"
+   }
+  ],
+  "stats": "4 reposts, 25 likes, 100 bookmarks, 7103 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2134758513314238466",
+  "url": "https://x.com/Lexleontiev/status/2134758513314238466",
+  "handle": "/Lexleontiev",
+  "author": "Alexey Leontyev",
+  "date": "2026-12-20T21:11:06.126Z",
+  "text": "4x faster and 15x lighter! / The new Android simulator (apksim) is an absolute gem! I've been testing it for the past couple of days and I'm loving it (especially for multi-agent development). / Standard emulator on the left, new simulators running in parallel on the right. / 00:37",
+  "links": [],
+  "stats": "34 replies, 168 reposts, 1898 likes, 2216 bookmarks, 201399 views",
+  "images": 0,
+  "video": true,
+  "known": false
+ },
+ {
+  "id": "2134761467333484557",
+  "url": "https://x.com/justinplaygame/status/2134761467333484557",
+  "handle": "/justinplaygame",
+  "author": "Justin Kim",
+  "date": "2026-12-20T21:22:50.419Z",
+  "text": "We’re open-sourcing Oura Ring, down to its circuit boards. / (Editable PCBs + CAD + Assembly + Charging Dock) / Fork it, edit it, and make it your own, all directly in your browser. / heypcb.ai/ring / 00:50 / HeyPCB / @heypcbai / Dec 21 / Nearly half this ring is a battery. / The other half is a computer. / Article / Design Your Own Oura Ring / When you buy a smart ring, you get to choose the size and color. What if you could also choose the processor, the sensors, the battery, and everything in between? Inspired by the Oura Ring 4, we",
+  "links": [
+   {
+    "href": "https://t.co/UbV9iC3jcn",
+    "text": "heypcb.ai/ring"
+   }
+  ],
+  "stats": "182 replies, 653 reposts, 6326 likes, 7100 bookmarks, 1131762 views",
+  "images": 1,
+  "video": true,
+  "known": false
+ },
+ {
+  "id": "2134936454463672581",
+  "url": "https://x.com/beamnxw/status/2134936454463672581",
+  "handle": "/beamnxw",
+  "author": "beamnxw",
+  "date": "2026-12-21T08:58:10.602Z",
+  "text": "Follow / Holy f*ck, this just got open-sourced.. / github.com/NVIDIA/NOCA / Jensen Huang just mogged OpenAI's Skydive. The race is to give AI the whole computer, and NVIDIA just dropped the code..",
+  "links": [
+   {
+    "href": "https://t.co/lEylKAj1YZ",
+    "text": "github.com/NVIDIA/NOCA"
+   }
+  ],
+  "stats": "17 replies, 58 reposts, 834 likes, 1096 bookmarks, 131479 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2135054329060966471",
+  "url": "https://x.com/vinrambone/status/2135054329060966471",
+  "handle": "/vinrambone",
+  "author": "Rambone",
+  "date": "2026-12-21T16:46:34.096Z",
+  "text": "When anthropic put thousands of fable 5.2 agents into an environment with only git and postgres, the agents figured out the best way to coordinate was using sql tables labeled \"announce, assign, notes, subtasks, and landed\". / The orchestrator agent used this to delegate work without overlapping or wasting tokens on agent to agent communications. They could simple all read from the same database, and write their findings. / The best part is you can implement this into any harness. Just spin up a tmp sql db and point every subagent to it via the orchestrator. / This was an incredibly interesting read. If your into agent swarms you should definitely read the entire article, its not long. Link below / Pontus Karlsson / @coolastekatten / Dec 21 / how do you guys manage agent to agent communication and coordination?",
+  "links": [],
+  "stats": "42 replies, 83 reposts, 2330 likes, 2939 bookmarks, 166444 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2135057924972286377",
+  "url": "https://x.com/beamnxw/status/2135057924972286377",
+  "handle": "/beamnxw",
+  "author": "beamnxw",
+  "date": "2026-12-21T17:00:51.428Z",
+  "text": "Follow / Holy f*ck, it's open-source.. / github.com/ruvnet/RuView / Send this to your AI agent and ask it to turn your WiFi into a human radar. Sorry privacy..",
+  "links": [
+   {
+    "href": "https://t.co/QOp6PpYrJY",
+    "text": "github.com/ruvnet/RuView"
+   }
+  ],
+  "stats": "113 replies, 279 reposts, 4015 likes, 9716 bookmarks, 792067 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2135142349995147540",
+  "url": "https://x.com/ellis1/status/2135142349995147540",
+  "handle": "/ellis1",
+  "author": "ellis",
+  "date": "2026-12-21T22:36:19.922Z",
+  "text": "would love for you to try @thinkbench ! / i was already planning to add html sheets. will sprint to get it it done asap if needed",
+  "links": [],
+  "stats": "2 replies, 21 likes, 25 bookmarks, 18379 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2135366241485209606",
+  "url": "https://x.com/frantzfries/status/2135366241485209606",
+  "handle": "/frantzfries",
+  "author": "Chris Frantz",
+  "date": "2026-12-22T13:25:59.813Z",
+  "text": "BREAKING: email is now free for open source companies / join us loops.so/open-source",
+  "links": [
+   {
+    "href": "https://t.co/JRQL6zvNlA",
+    "text": "loops.so/open-source"
+   }
+  ],
+  "stats": "16 replies, 9 reposts, 151 likes, 101 bookmarks, 13165 views",
+  "images": 4,
+  "video": false,
+  "known": false
+ },
+ {
+  "id": "2135441238375489556",
+  "url": "https://x.com/gwevans6/status/2135441238375489556",
+  "handle": "/gwevans6",
+  "author": "grant",
+  "date": "2026-12-22T18:24:00.465Z",
+  "text": "I've corrected AI generated UI over 7,000 times in the last 12 months. / I had Opus 5.6 look at 4,000+ of my Claude Code sessions to find what I repeat most. Here are the mistakes that AI makes again and again, and how to fix them: / 𝗧𝗲𝘅𝘁 / - Delete all text the user can act without. Don't over-explain, especially with sublabels / - Use words customers understand, with one term per concept on every surface. Don't leak codebase details or tech jargon into the UI. / - Put helpful but secondary explanations in tooltips, not directly on the page as sublabels or walls of text / - Show each fact once per page / -  HTML inputs only need 1 label. Don't add a sublabel except when displaying an error code / - Write plain, literal copy. No slogans, cute headings, or \"X, not Y\" phrasing. / - Buttons name the exact action (\"Create X\", not \"Submit\"). / - No eyebrow labels, zero-padded numbering (\"01\", \"02\"), or all caps. / - Never join words with separator characters (`word · word`, `a | b`). Use a layout that fits the content. / 𝗟𝗲𝘀𝘀 𝗨𝗜 / - Be as minimal as reasonably possible. A page shouldn't feel busy or overwhelm the user with text or busy UI / - Delete low-value data: unnecessary counts or timestamps, KPI tiles, and share bars, unless the user can act on them. / - Use the fewest borders possible, and never nest them. / - Never use a colored left border as an accent. / - Use a badge only for an exception the user must notice, never for the default case or plain metadata. / - Use color only for meaning. / - No glows, gradients, pulsing dots, or decorative icons. / - Never use `IconSparkles`. Pick an icon that matches the meaning. / - Hide a section that doesn't apply. Show an empty state with a CTA only when the user can add the missing data. / 𝗟𝗮𝘆𝗼𝘂𝘁 / - Use the proximity principle in all designs: related items sit close together, and larger gaps between groups give the page visual breaks. / - Put each control next to the thing it changes. / - Keep the main content above the fold on a 14-inch laptop, and check narrow widths. / - Give each view one dominant element. / - Use the shared page container. Inside it, use the available width before wrapping or truncating, and don't add extra max widths to text. / - Align items exactly, and give sibling controls the same size. / - No layout shift: reserve space for loading, hover, and selected states, and never change font weight on selection. / 𝗕𝗲𝗵𝗮𝘃𝗶𝗼𝗿 / - Make the full row clickable, with a cue that is visible before hover. / - Show a summary first, and cap long lists with \"Show more\". / - Use one skeleton that matches the final layout. Never chain skeletons or flash an empty state while loading. / - Use one filled primary button per view. / - Never nest modals. Find or propose a different mechanism. / - Keep tabs and filters in the URL so views are shareable and survive a refresh. / 𝗖𝗼𝗻𝘀𝗶𝘀𝘁𝗲𝗻𝗰𝘆 / - Reuse the existing component, and apply each change to all sibling pages. / - Keep pages simple but not bland, with one strong visual anchor. / - Show logos instead of words whenever possible for brands, dependencies, and integrations. / - Use monospace only for literal machine text (code, commands, IDs) and the existing button and badge themes. Dropdown and menu options use the body font. / - Draw charts with straight lines and square marks. Always show isolated points. / 𝗣𝗮𝗽𝗲𝗿/𝗙𝗶𝗴𝗺𝗮/𝗦𝘂𝗯𝗳𝗿𝗮𝗺𝗲 𝗮𝗻𝗱 𝗽𝗿𝗼𝗰𝗲𝘀𝘀 / - For a large redesign, draw about 3 structurally different options in the design tool, then wait for a choice before coding. / - Study Mobbin or an alternative to find inspiration and best practices. / - Critique your own screen, then delete more, before showing it. / - When removing UI, clean up any obsolete plumbing and zombie code wherever necessary.",
+  "links": [],
+  "stats": "75 replies, 131 reposts, 3094 likes, 6427 bookmarks, 215389 views",
+  "images": 0,
+  "video": false,
+  "known": false
+ }
+]

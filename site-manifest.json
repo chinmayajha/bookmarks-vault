@@ -20,7 +20,7 @@
    "wiki": "AI & LLM",
    "title": "🗂 AI & LLM",
    "group": "category",
-   "count": 137
+   "count": 147
   },
   {
    "name": "Dev Tools & Productivity",
@@ -29,7 +29,7 @@
    "wiki": "Dev Tools & Productivity",
    "title": "🗂 Dev Tools & Productivity",
    "group": "category",
-   "count": 130
+   "count": 146
   },
   {
    "name": "Programming & CS Learning",
@@ -83,7 +83,7 @@
    "wiki": "Startups, Product & Marketing",
    "title": "🗂 Startups, Product & Marketing",
    "group": "category",
-   "count": 65
+   "count": 66
   },
   {
    "name": "Health, Fitness & Wellness",
@@ -101,7 +101,7 @@
    "wiki": "Life, Relationships & Self-Improvement",
    "title": "🗂 Life, Relationships & Self-Improvement",
    "group": "category",
-   "count": 4
+   "count": 6
   },
   {
    "name": "India Life & City Guides",
@@ -128,7 +128,7 @@
    "wiki": "Tech Industry & News",
    "title": "🗂 Tech Industry & News",
    "group": "category",
-   "count": 6
+   "count": 8
   },
   {
    "name": "Other",
@@ -137,7 +137,7 @@
    "wiki": "Other",
    "title": "🗂 Other",
    "group": "category",
-   "count": 6
+   "count": 5
   },
   {
    "path": "Entries/L-001 - my-interview-experiences-zomato-google-tower-nvi.md",
@@ -4976,24 +4976,6 @@
    ]
   },
   {
-   "path": "Entries/X-233 - apply-for-summer-internships-via-gethired-devhub.md",
-   "wiki": "X-233 - apply-for-summer-internships-via-gethired-devhub",
-   "title": "Apply for summer internships via gethired.devhub.co.in",
-   "group": "entry",
-   "uid": "X-233",
-   "platform": "Twitter",
-   "category": "Jobs, Careers & Compensation",
-   "followup": "low",
-   "tags": [
-    "internships",
-    "job-portal",
-    "india-careers",
-    "summer-internships",
-    "twitter",
-    "jobs-careers-compensation"
-   ]
-  },
-  {
    "path": "Entries/X-234 - check-if-email-exists-verify-emails-without-send.md",
    "wiki": "X-234 - check-if-email-exists-verify-emails-without-send",
    "title": "check-if-email-exists: verify emails without sending mail",
@@ -8608,25 +8590,6 @@
    ]
   },
   {
-   "path": "Entries/X-428 - a-free-edu-style-email-at-mail-flame-edu-kg-with.md",
-   "wiki": "X-428 - a-free-edu-style-email-at-mail-flame-edu-kg-with",
-   "title": "A free edu-style email at mail.flame.edu.kg, with an invite code: treat with care",
-   "group": "entry",
-   "uid": "X-428",
-   "platform": "Twitter",
-   "category": "Other",
-   "followup": "low",
-   "tags": [
-    "edu-email",
-    "student-perks",
-    "invite-code",
-    "risk",
-    "free",
-    "twitter",
-    "other"
-   ]
-  },
-  {
    "path": "Entries/X-429 - an-old-android-phone-as-a-24-7-home-server-nextc.md",
    "wiki": "X-429 - an-old-android-phone-as-a-24-7-home-server-nextc",
    "title": "An old Android phone as a 24/7 home server: Nextcloud, Pi-hole and Navidrome at 2 to 3 W",
@@ -9769,6 +9732,613 @@
     "twitter",
     "dev-tools-productivity"
    ]
+  },
+  {
+   "path": "Entries/X-491 - qwen4-35b-a3b-cyber-gguf-a-35b-moe-model-tuned-f.md",
+   "wiki": "X-491 - qwen4-35b-a3b-cyber-gguf-a-35b-moe-model-tuned-f",
+   "title": "Qwen4-35B-A3B-Cyber-GGUF: a 35B MoE model tuned for security and red teaming",
+   "group": "entry",
+   "uid": "X-491",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "qwen4",
+    "gguf",
+    "cybersecurity",
+    "red-teaming",
+    "local-llm",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-492 - gabriel1-s-master-prompt-makes-an-agent-re-read.md",
+   "wiki": "X-492 - gabriel1-s-master-prompt-makes-an-agent-re-read",
+   "title": "gabriel1's 'master prompt' makes an agent re-read all your prompts and simplify a vibe-coded project 10x",
+   "group": "entry",
+   "uid": "X-492",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "master-prompt",
+    "vibe-coding",
+    "simplification",
+    "prompt-hacks",
+    "refactoring",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-493 - github-next-projections-agents-show-a-diff-as-a.md",
+   "wiki": "X-493 - github-next-projections-agents-show-a-diff-as-a",
+   "title": "GitHub Next Projections: agents show a diff as a visualization instead of text",
+   "group": "entry",
+   "uid": "X-493",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "github-next",
+    "projections",
+    "diff-visualization",
+    "code-review",
+    "coding-agents",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-494 - uncensored-qwen4-35b-a3b-reaches-4-28m-downloads.md",
+   "wiki": "X-494 - uncensored-qwen4-35b-a3b-reaches-4-28m-downloads",
+   "title": "Uncensored Qwen4-35B-A3B reaches 4.28M downloads in four days",
+   "group": "entry",
+   "uid": "X-494",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "qwen4",
+    "uncensored-models",
+    "gguf",
+    "local-llm",
+    "huggingface",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-495 - bruce-s-free-claude-skill-for-vox-style-crime-st.md",
+   "wiki": "X-495 - bruce-s-free-claude-skill-for-vox-style-crime-st",
+   "title": "Bruce's free Claude skill for Vox-style crime-story animations (V2)",
+   "group": "entry",
+   "uid": "X-495",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "claude-skills",
+    "animation",
+    "faceless-youtube",
+    "video-workflow",
+    "vox-style",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-496 - pstack-nine-claude-code-skills-that-make-an-agen.md",
+   "wiki": "X-496 - pstack-nine-claude-code-skills-that-make-an-agen",
+   "title": "pstack: nine Claude Code skills that make an agent prove its own work",
+   "group": "entry",
+   "uid": "X-496",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "pstack",
+    "claude-code",
+    "agent-skills",
+    "verification",
+    "plugins",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-497 - bland-s-oatmeal-1-speech-to-speech-model-goes-pu.md",
+   "wiki": "X-497 - bland-s-oatmeal-1-speech-to-speech-model-goes-pu",
+   "title": "Bland's Oatmeal-1 speech-to-speech model goes public, with a call to end voiceprint login",
+   "group": "entry",
+   "uid": "X-497",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "speech-to-speech",
+    "voice-agents",
+    "bland-ai",
+    "voice-cloning",
+    "voiceprint-security",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-498 - stop-spotlight-from-indexing-repos-and-agent-fol.md",
+   "wiki": "X-498 - stop-spotlight-from-indexing-repos-and-agent-fol",
+   "title": "Stop Spotlight from indexing repos and agent folders with one Claude prompt",
+   "group": "entry",
+   "uid": "X-498",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "spotlight",
+    "macos",
+    "mdfind",
+    "performance",
+    "coding-agents",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-499 - e2e-publishes-its-pr-review-agent-skill-skill-md.md",
+   "wiki": "X-499 - e2e-publishes-its-pr-review-agent-skill-skill-md",
+   "title": "e2e publishes its pr-review agent skill (SKILL.md)",
+   "group": "entry",
+   "uid": "X-499",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "pr-review",
+    "agent-skills",
+    "e2e",
+    "skill-md",
+    "open-source",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-500 - motion-kit-a-free-skill-that-lets-claude-code-re.md",
+   "wiki": "X-500 - motion-kit-a-free-skill-that-lets-claude-code-re",
+   "title": "motion-kit: a free skill that lets Claude Code remake a launch video in one shot",
+   "group": "entry",
+   "uid": "X-500",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "motion-graphics",
+    "claude-code",
+    "launch-video",
+    "agent-skills",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-501 - github-actions-hack-turn-on-metacopy-for-up-to-5.md",
+   "wiki": "X-501 - github-actions-hack-turn-on-metacopy-for-up-to-5",
+   "title": "GitHub Actions hack: turn on metacopy for up to 5x faster Docker chown and chmod",
+   "group": "entry",
+   "uid": "X-501",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "github-actions",
+    "docker",
+    "ci-speed",
+    "metacopy",
+    "build-performance",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-502 - build-your-own-evals-openai-s-eval-guides-instea.md",
+   "wiki": "X-502 - build-your-own-evals-openai-s-eval-guides-instea",
+   "title": "Build your own evals: OpenAI's eval guides instead of timeline opinion",
+   "group": "entry",
+   "uid": "X-502",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "evals",
+    "openai",
+    "model-selection",
+    "benchmarks",
+    "testforge",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-503 - india-s-dot-sim-binding-for-messaging-apps-start.md",
+   "wiki": "X-503 - india-s-dot-sim-binding-for-messaging-apps-start",
+   "title": "India's DoT: SIM binding for messaging apps starts 1 January 2027",
+   "group": "entry",
+   "uid": "X-503",
+   "platform": "Twitter",
+   "category": "Tech Industry & News",
+   "followup": "high",
+   "tags": [
+    "sim-binding",
+    "dot-india",
+    "whatsapp",
+    "telegram",
+    "regulation",
+    "twitter",
+    "tech-industry-news"
+   ]
+  },
+  {
+   "path": "Entries/X-504 - prompt-turn-a-neuroplasticity-article-into-a-30.md",
+   "wiki": "X-504 - prompt-turn-a-neuroplasticity-article-into-a-30",
+   "title": "Prompt: turn a neuroplasticity article into a 30-day habit-loop plan",
+   "group": "entry",
+   "uid": "X-504",
+   "platform": "Twitter",
+   "category": "Life, Relationships & Self-Improvement",
+   "followup": "low",
+   "tags": [
+    "neuroplasticity",
+    "habits",
+    "prompts",
+    "30-day-plan",
+    "self-improvement",
+    "twitter",
+    "life-relationships-self-improvement"
+   ]
+  },
+  {
+   "path": "Entries/X-505 - make-claude-interview-you-first-before-it-gives.md",
+   "wiki": "X-505 - make-claude-interview-you-first-before-it-gives",
+   "title": "Make Claude interview you first, before it gives life advice from Dan Koe's article",
+   "group": "entry",
+   "uid": "X-505",
+   "platform": "Twitter",
+   "category": "Life, Relationships & Self-Improvement",
+   "followup": "low",
+   "tags": [
+    "prompts",
+    "self-reflection",
+    "dan-koe",
+    "claude",
+    "decision-making",
+    "twitter",
+    "life-relationships-self-improvement"
+   ]
+  },
+  {
+   "path": "Entries/X-506 - keytremor-a-macbook-s-motion-sensor-can-leak-key.md",
+   "wiki": "X-506 - keytremor-a-macbook-s-motion-sensor-can-leak-key",
+   "title": "keytremor: a MacBook's motion sensor can leak keystrokes (tqbf calls it old news)",
+   "group": "entry",
+   "uid": "X-506",
+   "platform": "Twitter",
+   "category": "Tech Industry & News",
+   "followup": "medium",
+   "tags": [
+    "side-channel",
+    "macos",
+    "keylogging",
+    "motion-sensor",
+    "security",
+    "twitter",
+    "tech-industry-news"
+   ]
+  },
+  {
+   "path": "Entries/X-507 - skysurf-a-4b-full-duplex-computer-use-model-that.md",
+   "wiki": "X-507 - skysurf-a-4b-full-duplex-computer-use-model-that",
+   "title": "Skysurf: a 4B full-duplex computer-use model that jianxliao calls a $1 reproduction of Skydive",
+   "group": "entry",
+   "uid": "X-507",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "computer-use",
+    "full-duplex",
+    "skysurf",
+    "skydive",
+    "small-models",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-508 - google-cloud-seven-ways-to-review-a-massive-agen.md",
+   "wiki": "X-508 - google-cloud-seven-ways-to-review-a-massive-agen",
+   "title": "Google Cloud: seven ways to review a massive agent-written PR (11,000-line example)",
+   "group": "entry",
+   "uid": "X-508",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "code-review",
+    "agent-generated-code",
+    "large-prs",
+    "gemini",
+    "repo-walkthrough",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-509 - land-skip-the-tests-that-a-pr-cannot-affect-93-s.md",
+   "wiki": "X-509 - land-skip-the-tests-that-a-pr-cannot-affect-93-s",
+   "title": "land: skip the tests that a PR cannot affect (93% skipped on 2,500 replayed PRs)",
+   "group": "entry",
+   "uid": "X-509",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "ci",
+    "test-selection",
+    "coding-agents",
+    "cost-reduction",
+    "land",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-510 - use-cloudflare-warp-on-an-iphone-in-india-with-w.md",
+   "wiki": "X-510 - use-cloudflare-warp-on-an-iphone-in-india-with-w",
+   "title": "Use Cloudflare WARP on an iPhone in India with wgcf and the WireGuard app",
+   "group": "entry",
+   "uid": "X-510",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "cloudflare-warp",
+    "wireguard",
+    "wgcf",
+    "ios",
+    "india",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-511 - raster-scrub-back-to-a-cpu-spike-on-macos-and-se.md",
+   "wiki": "X-511 - raster-scrub-back-to-a-cpu-spike-on-macos-and-se",
+   "title": "raster: scrub back to a CPU spike on macOS and see which apps jumped",
+   "group": "entry",
+   "uid": "X-511",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "macos",
+    "resource-monitor",
+    "rust",
+    "cpu-spikes",
+    "cli-for-agents",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-512 - nomodem-lte-on-a-5-esp32-s3-with-no-modem-chip-a.md",
+   "wiki": "X-512 - nomodem-lte-on-a-5-esp32-s3-with-no-modem-chip-a",
+   "title": "NoModem: LTE on a $5 ESP32-S3 with no modem chip and no SIM card",
+   "group": "entry",
+   "uid": "X-512",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "esp32",
+    "lte",
+    "software-defined-radio",
+    "wifi-sensing",
+    "hardware",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-513 - career-agent-prompt-finds-ai-ml-roles-drafts-ref.md",
+   "wiki": "X-513 - career-agent-prompt-finds-ai-ml-roles-drafts-ref",
+   "title": "Career-agent prompt: finds AI/ML roles, drafts referral emails and repeats every 6 hours",
+   "group": "entry",
+   "uid": "X-513",
+   "platform": "Twitter",
+   "category": "Jobs, Careers & Compensation",
+   "followup": "high",
+   "tags": [
+    "job-search",
+    "career-agent",
+    "referrals",
+    "cold-email",
+    "cron-automation",
+    "twitter",
+    "jobs-careers-compensation"
+   ]
+  },
+  {
+   "path": "Entries/X-514 - klint-hooks-and-repo-wide-rules-that-stop-agent.md",
+   "wiki": "X-514 - klint-hooks-and-repo-wide-rules-that-stop-agent",
+   "title": "klint: hooks and repo-wide rules that stop agent code from becoming 40-argument functions",
+   "group": "entry",
+   "uid": "X-514",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "klint",
+    "hooks",
+    "lint-rules",
+    "vibe-coding",
+    "code-quality",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-515 - apksim-run-android-apks-on-an-apple-silicon-mac.md",
+   "wiki": "X-515 - apksim-run-android-apks-on-an-apple-silicon-mac",
+   "title": "apksim: run Android APKs on an Apple Silicon Mac, 4x faster and 15x lighter than the emulator",
+   "group": "entry",
+   "uid": "X-515",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "android",
+    "apksim",
+    "simulator",
+    "multi-agent",
+    "apple-silicon",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-516 - heypcb-open-sources-an-oura-style-smart-ring-dow.md",
+   "wiki": "X-516 - heypcb-open-sources-an-oura-style-smart-ring-dow",
+   "title": "HeyPCB open-sources an Oura-style smart ring, down to the circuit boards",
+   "group": "entry",
+   "uid": "X-516",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "open-hardware",
+    "smart-ring",
+    "pcb",
+    "heypcb",
+    "wearables",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-517 - nvidia-open-sources-noca-a-computer-use-agent-an.md",
+   "wiki": "X-517 - nvidia-open-sources-noca-a-computer-use-agent-an",
+   "title": "NVIDIA open-sources NOCA, a computer-use agent and CLI",
+   "group": "entry",
+   "uid": "X-517",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "nvidia",
+    "noca",
+    "computer-use",
+    "open-source",
+    "agents",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-518 - agent-crews-coordinate-through-sql-tables-rambon.md",
+   "wiki": "X-518 - agent-crews-coordinate-through-sql-tables-rambon",
+   "title": "Agent crews coordinate through SQL tables: Rambone's summary of an Anthropic post",
+   "group": "entry",
+   "uid": "X-518",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "multi-agent",
+    "sql",
+    "agent-coordination",
+    "orchestrator",
+    "anthropic",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-519 - ruview-open-source-wi-fi-human-radar-110k-stars.md",
+   "wiki": "X-519 - ruview-open-source-wi-fi-human-radar-110k-stars",
+   "title": "RuView: open-source Wi-Fi 'human radar' (110K stars), with one reader calling it slop",
+   "group": "entry",
+   "uid": "X-519",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "wifi-sensing",
+    "ruview",
+    "privacy",
+    "open-source",
+    "surveillance",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-520 - what-replaces-claude-artifacts-for-non-developer.md",
+   "wiki": "X-520 - what-replaces-claude-artifacts-for-non-developer",
+   "title": "What replaces Claude artifacts for non-developers? A 473-reply thread (and thinkbench)",
+   "group": "entry",
+   "uid": "X-520",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "claude-artifacts",
+    "alternatives",
+    "non-developers",
+    "html",
+    "thinkbench",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-521 - loops-email-is-free-for-open-source-projects-wit.md",
+   "wiki": "X-521 - loops-email-is-free-for-open-source-projects-wit",
+   "title": "Loops: email is free for open-source projects with under 50,000 contacts",
+   "group": "entry",
+   "uid": "X-521",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "medium",
+   "tags": [
+    "loops",
+    "email",
+    "open-source",
+    "free-tier",
+    "startups",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-522 - gwevans-rules-that-stop-ai-generated-ui-from-loo.md",
+   "wiki": "X-522 - gwevans-rules-that-stop-ai-generated-ui-from-loo",
+   "title": "gwevans: rules that stop AI-generated UI from looking AI-made, plus a deslop-ui skill",
+   "group": "entry",
+   "uid": "X-522",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "ui-design",
+    "deslop",
+    "claude-code",
+    "design-rules",
+    "agent-skills",
+    "twitter",
+    "dev-tools-productivity"
+   ]
   }
  ],
  "categories": [
@@ -9779,7 +10349,7 @@
    "wiki": "AI & LLM",
    "title": "🗂 AI & LLM",
    "group": "category",
-   "count": 137
+   "count": 147
   },
   {
    "name": "Dev Tools & Productivity",
@@ -9788,7 +10358,7 @@
    "wiki": "Dev Tools & Productivity",
    "title": "🗂 Dev Tools & Productivity",
    "group": "category",
-   "count": 130
+   "count": 146
   },
   {
    "name": "Programming & CS Learning",
@@ -9842,7 +10412,7 @@
    "wiki": "Startups, Product & Marketing",
    "title": "🗂 Startups, Product & Marketing",
    "group": "category",
-   "count": 65
+   "count": 66
   },
   {
    "name": "Health, Fitness & Wellness",
@@ -9860,7 +10430,7 @@
    "wiki": "Life, Relationships & Self-Improvement",
    "title": "🗂 Life, Relationships & Self-Improvement",
    "group": "category",
-   "count": 4
+   "count": 6
   },
   {
    "name": "India Life & City Guides",
@@ -9887,7 +10457,7 @@
    "wiki": "Tech Industry & News",
    "title": "🗂 Tech Industry & News",
    "group": "category",
-   "count": 6
+   "count": 8
   },
   {
    "name": "Other",
@@ -9896,7 +10466,7 @@
    "wiki": "Other",
    "title": "🗂 Other",
    "group": "category",
-   "count": 6
+   "count": 5
   }
  ],
  "entries": [
@@ -14737,24 +15307,6 @@
    ]
   },
   {
-   "path": "Entries/X-233 - apply-for-summer-internships-via-gethired-devhub.md",
-   "wiki": "X-233 - apply-for-summer-internships-via-gethired-devhub",
-   "title": "Apply for summer internships via gethired.devhub.co.in",
-   "group": "entry",
-   "uid": "X-233",
-   "platform": "Twitter",
-   "category": "Jobs, Careers & Compensation",
-   "followup": "low",
-   "tags": [
-    "internships",
-    "job-portal",
-    "india-careers",
-    "summer-internships",
-    "twitter",
-    "jobs-careers-compensation"
-   ]
-  },
-  {
    "path": "Entries/X-234 - check-if-email-exists-verify-emails-without-send.md",
    "wiki": "X-234 - check-if-email-exists-verify-emails-without-send",
    "title": "check-if-email-exists: verify emails without sending mail",
@@ -18369,25 +18921,6 @@
    ]
   },
   {
-   "path": "Entries/X-428 - a-free-edu-style-email-at-mail-flame-edu-kg-with.md",
-   "wiki": "X-428 - a-free-edu-style-email-at-mail-flame-edu-kg-with",
-   "title": "A free edu-style email at mail.flame.edu.kg, with an invite code: treat with care",
-   "group": "entry",
-   "uid": "X-428",
-   "platform": "Twitter",
-   "category": "Other",
-   "followup": "low",
-   "tags": [
-    "edu-email",
-    "student-perks",
-    "invite-code",
-    "risk",
-    "free",
-    "twitter",
-    "other"
-   ]
-  },
-  {
    "path": "Entries/X-429 - an-old-android-phone-as-a-24-7-home-server-nextc.md",
    "wiki": "X-429 - an-old-android-phone-as-a-24-7-home-server-nextc",
    "title": "An old Android phone as a 24/7 home server: Nextcloud, Pi-hole and Navidrome at 2 to 3 W",
@@ -19527,6 +20060,613 @@
     "architecture",
     "refactoring",
     "code-review",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-491 - qwen4-35b-a3b-cyber-gguf-a-35b-moe-model-tuned-f.md",
+   "wiki": "X-491 - qwen4-35b-a3b-cyber-gguf-a-35b-moe-model-tuned-f",
+   "title": "Qwen4-35B-A3B-Cyber-GGUF: a 35B MoE model tuned for security and red teaming",
+   "group": "entry",
+   "uid": "X-491",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "qwen4",
+    "gguf",
+    "cybersecurity",
+    "red-teaming",
+    "local-llm",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-492 - gabriel1-s-master-prompt-makes-an-agent-re-read.md",
+   "wiki": "X-492 - gabriel1-s-master-prompt-makes-an-agent-re-read",
+   "title": "gabriel1's 'master prompt' makes an agent re-read all your prompts and simplify a vibe-coded project 10x",
+   "group": "entry",
+   "uid": "X-492",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "master-prompt",
+    "vibe-coding",
+    "simplification",
+    "prompt-hacks",
+    "refactoring",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-493 - github-next-projections-agents-show-a-diff-as-a.md",
+   "wiki": "X-493 - github-next-projections-agents-show-a-diff-as-a",
+   "title": "GitHub Next Projections: agents show a diff as a visualization instead of text",
+   "group": "entry",
+   "uid": "X-493",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "github-next",
+    "projections",
+    "diff-visualization",
+    "code-review",
+    "coding-agents",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-494 - uncensored-qwen4-35b-a3b-reaches-4-28m-downloads.md",
+   "wiki": "X-494 - uncensored-qwen4-35b-a3b-reaches-4-28m-downloads",
+   "title": "Uncensored Qwen4-35B-A3B reaches 4.28M downloads in four days",
+   "group": "entry",
+   "uid": "X-494",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "qwen4",
+    "uncensored-models",
+    "gguf",
+    "local-llm",
+    "huggingface",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-495 - bruce-s-free-claude-skill-for-vox-style-crime-st.md",
+   "wiki": "X-495 - bruce-s-free-claude-skill-for-vox-style-crime-st",
+   "title": "Bruce's free Claude skill for Vox-style crime-story animations (V2)",
+   "group": "entry",
+   "uid": "X-495",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "claude-skills",
+    "animation",
+    "faceless-youtube",
+    "video-workflow",
+    "vox-style",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-496 - pstack-nine-claude-code-skills-that-make-an-agen.md",
+   "wiki": "X-496 - pstack-nine-claude-code-skills-that-make-an-agen",
+   "title": "pstack: nine Claude Code skills that make an agent prove its own work",
+   "group": "entry",
+   "uid": "X-496",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "pstack",
+    "claude-code",
+    "agent-skills",
+    "verification",
+    "plugins",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-497 - bland-s-oatmeal-1-speech-to-speech-model-goes-pu.md",
+   "wiki": "X-497 - bland-s-oatmeal-1-speech-to-speech-model-goes-pu",
+   "title": "Bland's Oatmeal-1 speech-to-speech model goes public, with a call to end voiceprint login",
+   "group": "entry",
+   "uid": "X-497",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "speech-to-speech",
+    "voice-agents",
+    "bland-ai",
+    "voice-cloning",
+    "voiceprint-security",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-498 - stop-spotlight-from-indexing-repos-and-agent-fol.md",
+   "wiki": "X-498 - stop-spotlight-from-indexing-repos-and-agent-fol",
+   "title": "Stop Spotlight from indexing repos and agent folders with one Claude prompt",
+   "group": "entry",
+   "uid": "X-498",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "spotlight",
+    "macos",
+    "mdfind",
+    "performance",
+    "coding-agents",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-499 - e2e-publishes-its-pr-review-agent-skill-skill-md.md",
+   "wiki": "X-499 - e2e-publishes-its-pr-review-agent-skill-skill-md",
+   "title": "e2e publishes its pr-review agent skill (SKILL.md)",
+   "group": "entry",
+   "uid": "X-499",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "pr-review",
+    "agent-skills",
+    "e2e",
+    "skill-md",
+    "open-source",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-500 - motion-kit-a-free-skill-that-lets-claude-code-re.md",
+   "wiki": "X-500 - motion-kit-a-free-skill-that-lets-claude-code-re",
+   "title": "motion-kit: a free skill that lets Claude Code remake a launch video in one shot",
+   "group": "entry",
+   "uid": "X-500",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "low",
+   "tags": [
+    "motion-graphics",
+    "claude-code",
+    "launch-video",
+    "agent-skills",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-501 - github-actions-hack-turn-on-metacopy-for-up-to-5.md",
+   "wiki": "X-501 - github-actions-hack-turn-on-metacopy-for-up-to-5",
+   "title": "GitHub Actions hack: turn on metacopy for up to 5x faster Docker chown and chmod",
+   "group": "entry",
+   "uid": "X-501",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "github-actions",
+    "docker",
+    "ci-speed",
+    "metacopy",
+    "build-performance",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-502 - build-your-own-evals-openai-s-eval-guides-instea.md",
+   "wiki": "X-502 - build-your-own-evals-openai-s-eval-guides-instea",
+   "title": "Build your own evals: OpenAI's eval guides instead of timeline opinion",
+   "group": "entry",
+   "uid": "X-502",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "evals",
+    "openai",
+    "model-selection",
+    "benchmarks",
+    "testforge",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-503 - india-s-dot-sim-binding-for-messaging-apps-start.md",
+   "wiki": "X-503 - india-s-dot-sim-binding-for-messaging-apps-start",
+   "title": "India's DoT: SIM binding for messaging apps starts 1 January 2027",
+   "group": "entry",
+   "uid": "X-503",
+   "platform": "Twitter",
+   "category": "Tech Industry & News",
+   "followup": "high",
+   "tags": [
+    "sim-binding",
+    "dot-india",
+    "whatsapp",
+    "telegram",
+    "regulation",
+    "twitter",
+    "tech-industry-news"
+   ]
+  },
+  {
+   "path": "Entries/X-504 - prompt-turn-a-neuroplasticity-article-into-a-30.md",
+   "wiki": "X-504 - prompt-turn-a-neuroplasticity-article-into-a-30",
+   "title": "Prompt: turn a neuroplasticity article into a 30-day habit-loop plan",
+   "group": "entry",
+   "uid": "X-504",
+   "platform": "Twitter",
+   "category": "Life, Relationships & Self-Improvement",
+   "followup": "low",
+   "tags": [
+    "neuroplasticity",
+    "habits",
+    "prompts",
+    "30-day-plan",
+    "self-improvement",
+    "twitter",
+    "life-relationships-self-improvement"
+   ]
+  },
+  {
+   "path": "Entries/X-505 - make-claude-interview-you-first-before-it-gives.md",
+   "wiki": "X-505 - make-claude-interview-you-first-before-it-gives",
+   "title": "Make Claude interview you first, before it gives life advice from Dan Koe's article",
+   "group": "entry",
+   "uid": "X-505",
+   "platform": "Twitter",
+   "category": "Life, Relationships & Self-Improvement",
+   "followup": "low",
+   "tags": [
+    "prompts",
+    "self-reflection",
+    "dan-koe",
+    "claude",
+    "decision-making",
+    "twitter",
+    "life-relationships-self-improvement"
+   ]
+  },
+  {
+   "path": "Entries/X-506 - keytremor-a-macbook-s-motion-sensor-can-leak-key.md",
+   "wiki": "X-506 - keytremor-a-macbook-s-motion-sensor-can-leak-key",
+   "title": "keytremor: a MacBook's motion sensor can leak keystrokes (tqbf calls it old news)",
+   "group": "entry",
+   "uid": "X-506",
+   "platform": "Twitter",
+   "category": "Tech Industry & News",
+   "followup": "medium",
+   "tags": [
+    "side-channel",
+    "macos",
+    "keylogging",
+    "motion-sensor",
+    "security",
+    "twitter",
+    "tech-industry-news"
+   ]
+  },
+  {
+   "path": "Entries/X-507 - skysurf-a-4b-full-duplex-computer-use-model-that.md",
+   "wiki": "X-507 - skysurf-a-4b-full-duplex-computer-use-model-that",
+   "title": "Skysurf: a 4B full-duplex computer-use model that jianxliao calls a $1 reproduction of Skydive",
+   "group": "entry",
+   "uid": "X-507",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "computer-use",
+    "full-duplex",
+    "skysurf",
+    "skydive",
+    "small-models",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-508 - google-cloud-seven-ways-to-review-a-massive-agen.md",
+   "wiki": "X-508 - google-cloud-seven-ways-to-review-a-massive-agen",
+   "title": "Google Cloud: seven ways to review a massive agent-written PR (11,000-line example)",
+   "group": "entry",
+   "uid": "X-508",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "code-review",
+    "agent-generated-code",
+    "large-prs",
+    "gemini",
+    "repo-walkthrough",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-509 - land-skip-the-tests-that-a-pr-cannot-affect-93-s.md",
+   "wiki": "X-509 - land-skip-the-tests-that-a-pr-cannot-affect-93-s",
+   "title": "land: skip the tests that a PR cannot affect (93% skipped on 2,500 replayed PRs)",
+   "group": "entry",
+   "uid": "X-509",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "ci",
+    "test-selection",
+    "coding-agents",
+    "cost-reduction",
+    "land",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-510 - use-cloudflare-warp-on-an-iphone-in-india-with-w.md",
+   "wiki": "X-510 - use-cloudflare-warp-on-an-iphone-in-india-with-w",
+   "title": "Use Cloudflare WARP on an iPhone in India with wgcf and the WireGuard app",
+   "group": "entry",
+   "uid": "X-510",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "cloudflare-warp",
+    "wireguard",
+    "wgcf",
+    "ios",
+    "india",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-511 - raster-scrub-back-to-a-cpu-spike-on-macos-and-se.md",
+   "wiki": "X-511 - raster-scrub-back-to-a-cpu-spike-on-macos-and-se",
+   "title": "raster: scrub back to a CPU spike on macOS and see which apps jumped",
+   "group": "entry",
+   "uid": "X-511",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "macos",
+    "resource-monitor",
+    "rust",
+    "cpu-spikes",
+    "cli-for-agents",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-512 - nomodem-lte-on-a-5-esp32-s3-with-no-modem-chip-a.md",
+   "wiki": "X-512 - nomodem-lte-on-a-5-esp32-s3-with-no-modem-chip-a",
+   "title": "NoModem: LTE on a $5 ESP32-S3 with no modem chip and no SIM card",
+   "group": "entry",
+   "uid": "X-512",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "esp32",
+    "lte",
+    "software-defined-radio",
+    "wifi-sensing",
+    "hardware",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-513 - career-agent-prompt-finds-ai-ml-roles-drafts-ref.md",
+   "wiki": "X-513 - career-agent-prompt-finds-ai-ml-roles-drafts-ref",
+   "title": "Career-agent prompt: finds AI/ML roles, drafts referral emails and repeats every 6 hours",
+   "group": "entry",
+   "uid": "X-513",
+   "platform": "Twitter",
+   "category": "Jobs, Careers & Compensation",
+   "followup": "high",
+   "tags": [
+    "job-search",
+    "career-agent",
+    "referrals",
+    "cold-email",
+    "cron-automation",
+    "twitter",
+    "jobs-careers-compensation"
+   ]
+  },
+  {
+   "path": "Entries/X-514 - klint-hooks-and-repo-wide-rules-that-stop-agent.md",
+   "wiki": "X-514 - klint-hooks-and-repo-wide-rules-that-stop-agent",
+   "title": "klint: hooks and repo-wide rules that stop agent code from becoming 40-argument functions",
+   "group": "entry",
+   "uid": "X-514",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "klint",
+    "hooks",
+    "lint-rules",
+    "vibe-coding",
+    "code-quality",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-515 - apksim-run-android-apks-on-an-apple-silicon-mac.md",
+   "wiki": "X-515 - apksim-run-android-apks-on-an-apple-silicon-mac",
+   "title": "apksim: run Android APKs on an Apple Silicon Mac, 4x faster and 15x lighter than the emulator",
+   "group": "entry",
+   "uid": "X-515",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "android",
+    "apksim",
+    "simulator",
+    "multi-agent",
+    "apple-silicon",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-516 - heypcb-open-sources-an-oura-style-smart-ring-dow.md",
+   "wiki": "X-516 - heypcb-open-sources-an-oura-style-smart-ring-dow",
+   "title": "HeyPCB open-sources an Oura-style smart ring, down to the circuit boards",
+   "group": "entry",
+   "uid": "X-516",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "open-hardware",
+    "smart-ring",
+    "pcb",
+    "heypcb",
+    "wearables",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-517 - nvidia-open-sources-noca-a-computer-use-agent-an.md",
+   "wiki": "X-517 - nvidia-open-sources-noca-a-computer-use-agent-an",
+   "title": "NVIDIA open-sources NOCA, a computer-use agent and CLI",
+   "group": "entry",
+   "uid": "X-517",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "medium",
+   "tags": [
+    "nvidia",
+    "noca",
+    "computer-use",
+    "open-source",
+    "agents",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-518 - agent-crews-coordinate-through-sql-tables-rambon.md",
+   "wiki": "X-518 - agent-crews-coordinate-through-sql-tables-rambon",
+   "title": "Agent crews coordinate through SQL tables: Rambone's summary of an Anthropic post",
+   "group": "entry",
+   "uid": "X-518",
+   "platform": "Twitter",
+   "category": "AI & LLM",
+   "followup": "high",
+   "tags": [
+    "multi-agent",
+    "sql",
+    "agent-coordination",
+    "orchestrator",
+    "anthropic",
+    "twitter",
+    "ai-llm"
+   ]
+  },
+  {
+   "path": "Entries/X-519 - ruview-open-source-wi-fi-human-radar-110k-stars.md",
+   "wiki": "X-519 - ruview-open-source-wi-fi-human-radar-110k-stars",
+   "title": "RuView: open-source Wi-Fi 'human radar' (110K stars), with one reader calling it slop",
+   "group": "entry",
+   "uid": "X-519",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "wifi-sensing",
+    "ruview",
+    "privacy",
+    "open-source",
+    "surveillance",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-520 - what-replaces-claude-artifacts-for-non-developer.md",
+   "wiki": "X-520 - what-replaces-claude-artifacts-for-non-developer",
+   "title": "What replaces Claude artifacts for non-developers? A 473-reply thread (and thinkbench)",
+   "group": "entry",
+   "uid": "X-520",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "medium",
+   "tags": [
+    "claude-artifacts",
+    "alternatives",
+    "non-developers",
+    "html",
+    "thinkbench",
+    "twitter",
+    "dev-tools-productivity"
+   ]
+  },
+  {
+   "path": "Entries/X-521 - loops-email-is-free-for-open-source-projects-wit.md",
+   "wiki": "X-521 - loops-email-is-free-for-open-source-projects-wit",
+   "title": "Loops: email is free for open-source projects with under 50,000 contacts",
+   "group": "entry",
+   "uid": "X-521",
+   "platform": "Twitter",
+   "category": "Startups, Product & Marketing",
+   "followup": "medium",
+   "tags": [
+    "loops",
+    "email",
+    "open-source",
+    "free-tier",
+    "startups",
+    "twitter",
+    "startups-product-marketing"
+   ]
+  },
+  {
+   "path": "Entries/X-522 - gwevans-rules-that-stop-ai-generated-ui-from-loo.md",
+   "wiki": "X-522 - gwevans-rules-that-stop-ai-generated-ui-from-loo",
+   "title": "gwevans: rules that stop AI-generated UI from looking AI-made, plus a deslop-ui skill",
+   "group": "entry",
+   "uid": "X-522",
+   "platform": "Twitter",
+   "category": "Dev Tools & Productivity",
+   "followup": "high",
+   "tags": [
+    "ui-design",
+    "deslop",
+    "claude-code",
+    "design-rules",
+    "agent-skills",
     "twitter",
     "dev-tools-productivity"
    ]
