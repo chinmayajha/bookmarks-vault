@@ -10,7 +10,7 @@ url: "https://x.com/amrnth0/status/2120849097871810973"
 engagement: "6 replies · 20 reposts · 456 likes · 291 bookmarks · 34.1K views"
 followup: "high"
 media: "video"
-important: "Railway breach (20 to 21 Oct 2026): up to 1.85% of workspaces had environment variables decrypted. If you use Railway, rotate secrets and report AI token charges that you did not make. Checked 18 Nov 2026."
+important: "Railway breach (20 to 21 Oct 2026): up to 1.85% of workspaces had environment variables decrypted. Railway published its full incident report on 10 Nov 2026. If you stored secrets there before 22 Oct, rotate them and report AI token charges that you did not make. Checked 23 Dec 2026."
 links: ["https://blog.railway.com/p/incident-report-october-security-incident"]
 tags: ["railway", "security-incident", "oidc", "secrets", "build-isolation", "twitter", "tech-industry-news"]
 ---
@@ -19,7 +19,7 @@ tags: ["railway", "security-incident", "oidc", "secrets", "build-isolation", "tw
 
 **[Open original ↗](https://x.com/amrnth0/status/2120849097871810973)** · `Amarnath` · 2026-11-10 · 6 replies · 20 reposts · 456 likes · 291 bookmarks · 34.1K views · 🎬 · ⭐ high follow-up
 
-> ⏰ **Important:** Railway breach (20 to 21 Oct 2026): up to 1.85% of workspaces had environment variables decrypted. If you use Railway, rotate secrets and report AI token charges that you did not make. Checked 18 Nov 2026.
+> ⏰ **Important:** Railway breach (20 to 21 Oct 2026): up to 1.85% of workspaces had environment variables decrypted. Railway published its full incident report on 10 Nov 2026. If you stored secrets there before 22 Oct, rotate them and report AI token charges that you did not make. Checked 23 Dec 2026.
 
 ## 💬 Essence
 

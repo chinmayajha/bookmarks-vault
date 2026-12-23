@@ -10,7 +10,7 @@ url: "https://x.com/owickstrom/status/2123389608549343504"
 engagement: "8 replies · 31 reposts · 322 likes · 397 bookmarks · 45.8K views"
 followup: "medium"
 media: "none"
-links: ["https://github.com/antithesishq/bombadil/releases/tag/v0.8.0", "https://antithesishq.github.io/bombadil/browser/4.4-running-with-chrome-headless-shell.html"]
+links: ["https://github.com/antithesishq/bombadil/releases/tag/v0.8.0", "https://antithesishq.github.io/bombadil/browser/4.5-running-with-chrome-headless-shell.html"]
 tags: ["fuzzing", "property-testing", "browser-testing", "antithesis", "twitter", "dev-tools-productivity"]
 ---
 
@@ -29,7 +29,7 @@ A speed-focused release of a property-based browser tester. Docs describe the he
 ## 🔗 Try it
 
 - [https://github.com/antithesishq/bombadil/releases/tag/v0.8.0](https://github.com/antithesishq/bombadil/releases/tag/v0.8.0)
-- [https://antithesishq.github.io/bombadil/browser/4.4-running-with-chrome-headless-shell.html](https://antithesishq.github.io/bombadil/browser/4.4-running-with-chrome-headless-shell.html)
+- [https://antithesishq.github.io/bombadil/browser/4.5-running-with-chrome-headless-shell.html](https://antithesishq.github.io/bombadil/browser/4.5-running-with-chrome-headless-shell.html)
 
 **Filed in:** [[Dev Tools & Productivity]] · [[Home]]
 

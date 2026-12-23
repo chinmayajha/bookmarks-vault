@@ -13,40 +13,41 @@
 
 | | |
 |---|---|
-| **Total entries** | **517** |
-| **By source** | 🐦 X/Twitter **474** · 💬 Reddit **30** · 💼 LinkedIn **13** |
+| **Total entries** | **547** |
+| **By source** | 🐦 X/Twitter **504** · 💬 Reddit **30** · 💼 LinkedIn **13** |
 | **Categories** | 14 |
-| **With product/tryout links** | 273 |
-| **Video entries** | 99 |
-| **⭐ High follow-up** | 221 (medium 219 · low 77) |
+| **With product/tryout links** | 298 |
+| **Video entries** | 107 |
+| **⭐ High follow-up** | 229 (medium 237 · low 81) |
 
 Each entry below shows the **essence of the whole discussion** (main post + thread + top replies)
 and a one-line **takeaway** — you shouldn't need to click through to get the point.
 
 ## ⏰ Important
 
-- **[mcp-ffmpeg and other MCP servers pass file names into a shell: no patch yet](https://x.com/jcinjpn/status/2116194202967224345)** — mcp-ffmpeg 1.0.5 and below allow shell injection through file names. No fixed release exists (npm latest is 1.0.5, checked 10 Dec 2026). Check your MCP config and sandbox the agent.
-- **[Railway's October 21 breach, explained in a video: how the attacker got to customer variables](https://x.com/amrnth0/status/2120849097871810973)** — Railway breach (20 to 21 Oct 2026): up to 1.85% of workspaces had environment variables decrypted. If you use Railway, rotate secrets and report AI token charges that you did not make. Checked 18 Nov 2026.
-- **[Browser Use 1.0.0: the library drops 90% of its code and runs a Python REPL on raw CDP](https://x.com/browser_use/status/2119983662162952278)** — Browser Use 1.0.0 deletes about 90% of the old library, and the team ships fast. Version 1.0.12 came out on 8 Dec 2026. Pin the exact version with == before you upgrade.
+- **[India's DoT: SIM binding for messaging apps starts 1 January 2027](https://x.com/CowardlyHacker/status/2131790287102157310)** — DoT directions: messaging apps must bind accounts to an active SIM from 1 Jan 2027. New accounts first. Existing accounts move in phases, with a warning before logout. Reports say users can lose access if the registered SIM is removed or inactive. Checked 23 Dec 2026. · ⏳ by 2027-01-01
+- **[mcp-ffmpeg and other MCP servers pass file names into a shell: no patch yet](https://x.com/jcinjpn/status/2116194202967224345)** — mcp-ffmpeg 1.0.5 and below allow shell injection through file names. No fixed release exists (npm latest is 1.0.5, checked 23 Dec 2026). Check your MCP config and sandbox the agent.
+- **[Railway's October 21 breach, explained in a video: how the attacker got to customer variables](https://x.com/amrnth0/status/2120849097871810973)** — Railway breach (20 to 21 Oct 2026): up to 1.85% of workspaces had environment variables decrypted. Railway published its full incident report on 10 Nov 2026. If you stored secrets there before 22 Oct, rotate them and report AI token charges that you did not make. Checked 23 Dec 2026.
+- **[Browser Use 1.0.0: the library drops 90% of its code and runs a Python REPL on raw CDP](https://x.com/browser_use/status/2119983662162952278)** — Browser Use 1.0.0 deletes about 90% of the old library, and the team ships fast. Version 1.0.12 came out on 8 Dec 2026 and is still the newest release on 23 Dec 2026. Pin the exact version with == before you upgrade.
 
 ## 🗂 Category index
 
 | Category | Items | What's inside |
 |---|---:|---|
-| [AI & LLM](#ai-llm) | 137 | LLM models, prompts, AI agents, AI coding assistants, AI benchmarks, AI research, LLM … |
-| [Dev Tools & Productivity](#dev-tools-productivity) | 130 | IDEs, developer utilities, open-source libraries, CLI tools, workflows, editor/tool … |
+| [AI & LLM](#ai-llm) | 147 | LLM models, prompts, AI agents, AI coding assistants, AI benchmarks, AI research, LLM … |
+| [Dev Tools & Productivity](#dev-tools-productivity) | 146 | IDEs, developer utilities, open-source libraries, CLI tools, workflows, editor/tool … |
 | [Programming & CS Learning](#programming-cs-learning) | 53 | Courses, playlists, books, tutorials, CS concepts (DB, OS, systems, ML theory), learning … |
 | [Interviews, OA & DSA](#interviews-oa-dsa) | 32 | Online assessments, interview experiences/questions, DSA prep, system design/HLD prep … |
 | [Jobs, Careers & Compensation](#jobs-careers-compensation) | 27 | Hiring posts, referral/job openings, offer comparisons, salary/CTC data, resume/ATS tips … |
 | [Quant & Trading](#quant-trading) | 21 | Quant trading/research roles, HFT firms, trading competitions, market structure, quant … |
 | [Personal Finance & Money](#personal-finance-money) | 9 | Credit cards, loans, insurance, investing, stocks/gold/crypto money matters, taxes … |
-| [Startups, Product & Marketing](#startups-product-marketing) | 65 | Founder content, growth/marketing tactics, product building, YC/startup programs, side … |
+| [Startups, Product & Marketing](#startups-product-marketing) | 66 | Founder content, growth/marketing tactics, product building, YC/startup programs, side … |
 | [Health, Fitness & Wellness](#health-fitness-wellness) | 12 | Exercise, sleep, supplements, nutrition, mental health, recovery, physical training |
-| [Life, Relationships & Self-Improvement](#life-relationships-self-improvement) | 4 | Relationships, habits, psychology, dating/marriage, soft skills, lifestyle design … |
+| [Life, Relationships & Self-Improvement](#life-relationships-self-improvement) | 6 | Relationships, habits, psychology, dating/marriage, soft skills, lifestyle design … |
 | [India Life & City Guides](#india-life-city-guides) | 3 | City guides (Bangalore/Delhi/Gurgaon), food, breweries, travel, India-specific living … |
 | [Entertainment, Culture & Fun](#entertainment-culture-fun) | 12 | Memes, TV shows, movies, fun threads, viral discussions, hobbies, internet culture, jokes |
-| [Tech Industry & News](#tech-industry-news) | 6 | Company announcements, industry drama, big-tech news, product launches by majors, policy |
-| [Other](#other) | 6 | Genuinely uncategorizable items; explain in subcategory |
+| [Tech Industry & News](#tech-industry-news) | 8 | Company announcements, industry drama, big-tech news, product launches by majors, policy |
+| [Other](#other) | 5 | Genuinely uncategorizable items; explain in subcategory |
 
 ## 🌟 Start here — high-signal picks
 
@@ -93,9 +94,9 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
 
 <a id="ai-llm"></a>
 
-## AI & LLM (137)
+## AI & LLM (147)
 
-<details><summary><b>Show 137 entries</b> — LLM models, prompts, AI agents, AI coding assistants, AI benchmarks, AI research, LLM workflows and tips</summary>
+<details><summary><b>Show 147 entries</b> — LLM models, prompts, AI agents, AI coding assistants, AI benchmarks, AI research, LLM workflows and tips</summary>
 
 - **[Sahaj won't push a PR without /codebase-design and /zero-tech-debt skills](https://x.com/iamsahaj_xyz/status/2105746013709631735)**  
   `Sahaj` · `2026-10-01` · `3 replies · 6 reposts · 250 likes · 28.8K views · 460 …`
@@ -798,7 +799,7 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
 - **[OrcaRouter pulls its abliterated weights and opens OrcaCyber Ergo 1.0 by API for verified …](https://x.com/OrcaRouter/status/2128400686367010888)**  
   `OrcaRouter 🐳` · `2026-12-03` · `19 replies · 15 reposts · 105 likes · 61 bookmarks · 45.7K …`
   - **Essence:** OrcaRouter says it had to take down its abliterated weights, so the cyber post-trained model is now API only. The model is OrcaCyber Ergo 1.0, called Amazon's frontier intelligence with cyber post-training. It is not fully abliterated or uncensored. It is for security research by verified researchers. The OrcaRouter page lists a 1M context, $1.50 input and $4.50 output per 1M tokens, and an OpenAI SDK drop-in API. OrcaCyber's quoted post says 'the weights are gone, the research continues'. Replies are angry. Readers ask who forced the takedown and want the weights back. One reader needs local GGUF files for offline red team work. This post explains why the Flint 1.1 weights are no longer a …
-  - **Takeaway:** The open weights are gone and access now needs verification. Plan for an API, not a local model.
+  - **Takeaway:** The open weights are gone and access now needs verification. Plan for an API, not a local model. Read the license before you publish or download modified weights.
   - **Try it:** [www.orcarouter.ai/models/orca/orcacyber-ergo-1.0](https://www.orcarouter.ai/models/orca/orcacyber-ergo-1.0)
   - 🏷 orcarouter, takedown, cyber-model, api, open-weights
 - **[Retrain a tweet-writer LoRA for $2 on Tinker, then run it locally with Ollama at 27 tok/s](https://x.com/rnikhilcom/status/2128147443107946673)**  
@@ -849,6 +850,65 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - **Takeaway:** A reusable stress test for coding agents, and a template for code-made video. The 'Opus 5.6' claim is not confirmed.
   - **Try it:** [github.com/RezAIT00/agent-demos/tree/main/prompts/cr …](https://github.com/RezAIT00/agent-demos/tree/main/prompts/creates-everything)
   - 🏷 opus, video, prompts, generative-art, agent-demos
+- **[Qwen4-35B-A3B-Cyber-GGUF: a 35B MoE model tuned for security and red teaming](https://x.com/HuggingModels/status/2130741021608972294)**  
+  `Hugging Models` · `2026-12-09` · `19 replies · 111 reposts · 1,330 likes · 1,281 bookmarks · …`
+  - **Essence:** The HuggingModels account promotes sergiogmn/Qwen4-35B-A3B-Cyber-GGUF. It has 35B parameters with about 3B active per token (mixture of experts), accepts images with text, and uses a LoRA fine-tune with an imatrix GGUF quantization. The post cites almost 60K downloads and 167 likes. The thread says you can use it to read screenshots of network diagrams, write red-team reports and craft phishing simulations, and that it runs on modest hardware with llama.cpp. The post gives no benchmark. A reply asks 'does it actually work?' because the author never shows a demo. Another joker asks for a license and government KYC before download.
+  - **Takeaway:** The weights exist, but the post shows no proof of skill. Use a security model only on systems that you own or have permission to test.
+  - **Try it:** [huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF)
+  - 🏷 qwen4, gguf, cybersecurity, red-teaming, local-llm
+- **[gabriel1's 'master prompt' makes an agent re-read all your prompts and simplify a vibe-coded …](https://x.com/gabriel1/status/2130749150522114306)**  
+  `gabriel` · `2026-12-09` · `122 replies · 531 reposts · 7,339 likes · 24.2K bookmarks · …`
+  - **Essence:** gabriel1 asked an AI to read every prompt he ever wrote and merge the hacks into one master prompt (a 15-minute X Article). The core text: read every raw prompt and full transcript, with a bias to recent ones. Find the real intent, because about 90% of what you typed does not matter. Question every big decision, list all options, simplify without mercy and prove that everything works. His argument is that people add more and never zoom out, so the main abstractions and data objects are probably too complex. The prompt works for code, research, decks and deals. In a follow-up he warns that it also fixed UI details, so tell it to change nothing except bugs if you want the same output. Replies …
+  - **Takeaway:** Two useful moves: re-derive intent from the history, and demand proof. Ask for a plan before it rewrites anything.
+  - 🏷 master-prompt, vibe-coding, simplification, prompt-hacks, refactoring
+- **[Uncensored Qwen4-35B-A3B reaches 4.28M downloads in four days](https://x.com/bencongyyds/status/2130893269630435610)**  
+  `王本聪` · `2026-12-10` · `117 replies · 441 reposts · 5,412 likes · 6,559 bookmarks · …`
+  - **Essence:** The post (translated from Chinese) says the uncensored Qwen4-35B-A3B passed 4.28 million downloads in 4 days, about a million a day. The author claims the refusal rate is near zero and the vision feature still works. If you have the original model, a patch of about 100M unlocks it. You can also run it free on Kaggle and ModelScope without a login. The GGUF is AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF on Hugging Face. Replies: one reader says the numbers show demand for local freedom, but model skill and use limits need thought. One deployed it on a phone. realTJ complains that Hugging Face has about ten cryptic links with different file names and no clear single download.
+  - **Takeaway:** Pick the GGUF quantization that fits your VRAM. 'Zero refusals' is the uploader's claim, and you own what the model outputs.
+  - **Try it:** [huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF)
+  - 🏷 qwen4, uncensored-models, gguf, local-llm, huggingface
+- **[Bruce's free Claude skill for Vox-style crime-story animations (V2)](https://x.com/Bruceisrich/status/2130948377240064259)** 🎬  
+  `Bruce` · `2026-12-10` · `111 replies · 355 reposts · 4,066 likes · 6,935 bookmarks · …`
+  - **Essence:** Bruce says the first version of this animation style got 1.5M views, so he releases V2 for free. It is a Claude skill built for Vox-style crime stories and case files, with the full workflow at bruce-case-story-file.pages.dev. In the thread, he links V1 (7 Dec): a map animation 'made entirely with Claude in 10 minutes', with its skill at bruce-map-animation.pages.dev. He promises more. Replies call it a 'money glitch' for YouTube, and one reader says automated channels have never been easier. One reader says the style looks too old and simple. The post has 6.9K bookmarks and 428K views.
+  - **Takeaway:** A free template for faceless story videos. Check the platform rules on AI-made content before you try to earn money.
+  - **Try it:** [bruce-case-story-file.pages.dev](bruce-case-story-file.pages.dev) · [bruce-map-animation.pages.dev](bruce-map-animation.pages.dev)
+  - 🏷 claude-skills, animation, faceless-youtube, video-workflow, vox-style
+- **[Bland's Oatmeal-1 speech-to-speech model goes public, with a call to end voiceprint login](https://x.com/zaygranet/status/2131086795446337748)** 🎬  
+  `Isaiah Granet` · `2026-12-10` · `139 replies · 241 reposts · 2,089 likes · 1,750 bookmarks · …`
+  - **Essence:** Bland introduces Oatmeal-1, its second speech-to-speech model, available to everyone. The post does not say that the weights are open. The post says builders talk to a voice agent but customers do not, so the model learns how real people talk from call recordings. You can use it now in Bland Studio (studio.bland.ai/dashboard/tts). The post also gives a security warning: any company that uses voiceprint or voice authentication must begin to phase it out at once. A tester reports that it sneezed and the agent corrected itself. Other replies joke about model names. The post has 139 replies and 1M views.
+  - **Takeaway:** Try the model in Studio. Treat voice-based identity checks as broken now that a voice clone is cheap.
+  - **Try it:** [bland.ai/oatmeal-1](bland.ai/oatmeal-1) · [studio.bland.ai/dashboard/tts](studio.bland.ai/dashboard/tts)
+  - 🏷 speech-to-speech, voice-agents, bland-ai, voice-cloning, voiceprint-security
+- **[motion-kit: a free skill that lets Claude Code remake a launch video in one shot](https://x.com/armousa7/status/2131542683378417984)** 🎬  
+  `Ar7` · `2026-12-12` · `14 replies · 32 reposts · 762 likes · 1,265 bookmarks · …`
+  - **Essence:** armousa7 recreated an Apple Watch launch video for Grok Bot with Claude Code in one shot. He gives the recipe: grab the free skill at go.trakyo.io/motion-kit, then add it to Claude Code. The post has a 17-second demo, 762 likes, 1.2K bookmarks and 95K views. One reply says Claude Code does well with a reference video but not from a prompt alone. The author answers that the skill adds sound with the Epidemic Sound MCP. The link goes through the author's own short domain.
+  - **Takeaway:** Read the skill before you install it. The link is a redirect, and the demo is the only proof.
+  - **Try it:** [go.trakyo.io/motion-kit](go.trakyo.io/motion-kit)
+  - 🏷 motion-graphics, claude-code, launch-video, agent-skills
+- **[Build your own evals: OpenAI's eval guides instead of timeline opinion](https://x.com/akhileshutup/status/2131704578353627355)** ⭐  
+  `akhilesh` · `2026-12-12` · `37 replies · 107 reposts · 2,088 likes · 3,655 bookmarks · …`
+  - **Essence:** akhileshutup says: learn how to build your own evals, and you will never need the opinion of the timeline to choose a model again. He links three OpenAI pages: the agent-evals guide, the evaluation-best-practices guide and the blog post 'eval-skills'. Links in the thread also point to TestForge (Stunspot) and basedbench.pdl.wtf. Replies give a real case. FastCodeAI says no public leaderboard grades scanned P&ID drawings. A general OCR read one plant's line numbers at 77.76%, and a model fine-tuned on that plant's own drawings reached 99.49%. Another reader jokes about evals startups. A third says the opinion of the crowd is not that bad. The post has 3.6K bookmarks.
+  - **Takeaway:** Start with a small private eval set from your own task. Leaderboards cannot grade your data.
+  - **Try it:** [developers.openai.com/api/docs/guides/agent-evals](developers.openai.com/api/docs/guides/agent-evals) · [developers.openai.com/api/docs/guides/evaluation-best-practi …](developers.openai.com/api/docs/guides/evaluation-best-practices) · [developers.openai.com/blog/eval-skills](developers.openai.com/blog/eval-skills) · [github.com/Stunspot/TestForge](github.com/Stunspot/TestForge)
+  - 🏷 evals, openai, model-selection, benchmarks, testforge
+- **[Skysurf: a 4B full-duplex computer-use model that jianxliao calls a $1 reproduction of Skydive](https://x.com/jianxliao/status/2133113657672245291)** 🎬  
+  `jian` · `2026-12-16` · `15 replies · 23 reposts · 230 likes · 236 bookmarks · 11.6K …`
+  - **Essence:** jianxliao says 'Astra just reproduced Skydive for $1' (the post does not say what Astra is). Skysurf is a 4B, natively full-duplex computer-use model that runs locally. It takes audio and video in and gives computer actions out at the same time, with about 10 Hz screen capture, 136 ms median inference and 166 ms average visual reaction time. It is still work in progress, and he trains v8 now. In the thread, he explains that the base vision-language model needs architecture changes and a retrain to stream action tokens, because tool calls are too slow. It ran on an A100. The post has no weights. A reader links SteelmanLabs/Dexter-1-0.8B as another open try, and a second reader calls Skysurf …
+  - **Takeaway:** A project to watch. There is no release yet, and the speed numbers are the author's own.
+  - **Try it:** [huggingface.co/SteelmanLabs/Dexter-1-0.8B](huggingface.co/SteelmanLabs/Dexter-1-0.8B) · [teknikforce.com/blog/project-skydive-alternatives](teknikforce.com/blog/project-skydive-alternatives)
+  - 🏷 computer-use, full-duplex, skysurf, skydive, small-models
+- **[NVIDIA open-sources NOCA, a computer-use agent and CLI](https://x.com/beamnxw/status/2134936454463672581)**  
+  `beamnxw` · `2026-12-21` · `17 replies · 58 reposts · 834 likes · 1,096 bookmarks · …`
+  - **Essence:** beamnxw posts that NVIDIA open-sourced NOCA (NVIDIA Open Computer Agent), a computer-use agent and CLI for desktop and browser tasks (Apache-2.0, about 9.5K stars). His claim: Jensen Huang 'mogged OpenAI's Skydive'. The race, he says, is to give AI the whole computer. The author adds a GIF. Replies praise the release but give no test results. Read the claim about Skydive as hype, and see the Skysurf entry for another open try.
+  - **Takeaway:** Open code for a computer-use agent from a large vendor. Test it in a sandbox first.
+  - **Try it:** [github.com/NVIDIA/NOCA](github.com/NVIDIA/NOCA)
+  - 🏷 nvidia, noca, computer-use, open-source, agents
+- **[Agent crews coordinate through SQL tables: Rambone's summary of an Anthropic post](https://x.com/vinrambone/status/2135054329060966471)** ⭐  
+  `Rambone` · `2026-12-21` · `42 replies · 83 reposts · 2,330 likes · 2,939 bookmarks · …`
+  - **Essence:** Rambone summarizes an Anthropic post, 'Safely scaling multi-agent teams with Claude Fable 5.2', in answer to a question from Pontus Karlsson about agent-to-agent communication. Rambone says thousands of agents in an environment with only git and Postgres found the best way to coordinate: SQL tables named announce, assign, notes, subtasks and landed (his words). The orchestrator used them to delegate without overlap and without spending tokens on agent-to-agent chat, because all agents read and write one database. The blog confirms the main design: a database with an announce table for instructions, a notes table, and a subtasks table, where a captain in each crew posts a plan and splits …
+  - **Takeaway:** A cheap pattern: one shared database replaces agent chat. Start with a temporary SQLite file.
+  - **Try it:** [claude.dev/blog/safely-scaling-multi-agent-teams-with-fable …](claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2)
+  - 🏷 multi-agent, sql, agent-coordination, orchestrator, anthropic
 - **[Cut Claude Code / Cursor token usage ~60% with a small CLI tool](https://www.linkedin.com/feed/update/urn:li:activity:7462777658507051010)**  
   `Daniel Engelhardt` · `2026-05-20` · `♥94 · 37 comments · 5 reposts`
   - **Essence:** Daniel shares that a small open-source CLI (rtk), which rewrites bash commands into compact output before execution, cut his team's Claude Code and Cursor token usage by roughly 60%, and describes his own counter-analysis: a local audit skill over his session logs found about 28% of spend was cuttable, but rtk's output compression covered under 1% of his bill because almost all the money sat in bloated context — sessions crossing 200k into the 2x pricing tier, plus skills and plugins riding along on every request that were never called. He concludes output compression and context hygiene are different layers that stack, and thanks whoever pointed him at the tool. The comment thread is a …
@@ -872,9 +932,9 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
 
 <a id="dev-tools-productivity"></a>
 
-## Dev Tools & Productivity (130)
+## Dev Tools & Productivity (146)
 
-<details><summary><b>Show 130 entries</b> — IDEs, developer utilities, open-source libraries, CLI tools, workflows, editor/tool releases, dev infrastructure</summary>
+<details><summary><b>Show 146 entries</b> — IDEs, developer utilities, open-source libraries, CLI tools, workflows, editor/tool releases, dev infrastructure</summary>
 
 - **[pnpm asks your coding agent to fix its 629 open issues](https://x.com/pnpmjs/status/2103438679478010198)**  
   `pnpm` · `2026-09-25` · `33 replies · 60 reposts · 567 likes · 61.7K views · 266 …`
@@ -1509,7 +1569,7 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   `Oskar Wickström` · `2026-11-19` · `8 replies · 31 reposts · 322 likes · 397 bookmarks · 45.8K …`
   - **Essence:** Oskar Wickström announces Bombadil 0.8.0 from Antithesis. Browser fuzzing is up to 4x faster and TUI fuzzing 2x faster. Binary compressed traces save disk space and I/O. He advises you to try it with chrome-headless-shell and links the doc page. One reply says 2026 is the year of property testing. The thread has little other discussion of Bombadil.
   - **Takeaway:** A speed-focused release of a property-based browser tester. Docs describe the headless setup.
-  - **Try it:** [github.com/antithesishq/bombadil/releases/tag/v0.8.0](https://github.com/antithesishq/bombadil/releases/tag/v0.8.0) · [antithesishq.github.io/bombadil/browser/4.4-running …](https://antithesishq.github.io/bombadil/browser/4.4-running-with-chrome-headless-shell.html)
+  - **Try it:** [github.com/antithesishq/bombadil/releases/tag/v0.8.0](https://github.com/antithesishq/bombadil/releases/tag/v0.8.0) · [antithesishq.github.io/bombadil/browser/4.5-running …](https://antithesishq.github.io/bombadil/browser/4.5-running-with-chrome-headless-shell.html)
   - 🏷 fuzzing, property-testing, browser-testing, antithesis
 - **[Autosana Mobile Sandboxes: cloud iOS and Android devices for coding agents (beta)](https://x.com/autosanaai/status/2123142626748903436)** 🎬  
   `Autosana (YC S25)` · `2026-11-18` · `12 replies · 15 reposts · 111 likes · 116 bookmarks · 43.8K …`
@@ -1605,6 +1665,101 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - **Essence:** The goldengrape post (X translated it from Chinese) gives a quick coupling test. Give any open-source project link to ChatGPT or Gemini. Ask it to list the functional requirements and do an MIT Axiomatic Design analysis. Then ask whether the design matrix is lower triangular. Only a lower triangular or diagonal matrix is uncoupled. A strongly coupled project is like an old pirate ship that must turn the whole ship to fire a cannon. He says t3 code is a total mess. In the thread, a design matrix full of X marks killed his wish to refactor, so he will let an agent do it. A lower triangular result makes maintenance easy. A diagonal result lets you swap parts on the fly. Two readers ran the …
   - **Takeaway:** A cheap architecture review you can run on any repo. The result is only as good as the model's analysis, so check the matrix yourself.
   - 🏷 axiomatic-design, coupling, architecture, refactoring, code-review
+- **[GitHub Next Projections: agents show a diff as a visualization instead of text](https://x.com/GitHubNext/status/2130811941010772209)** 🎬  
+  `GitHub Next` · `2026-12-09` · `40 replies · 116 reposts · 1,838 likes · 1,760 bookmarks · …`
+  - **Essence:** GitHub Next posts a demo with the line 'Code diffs are kinda 🥱' and a link to gh.io/projections. A projection turns a change into a visual view that an agent builds for you. In the thread, GitHub Next says a built-in projection draws .NET dependency-injection containers, and you can plug your own analyzer in as a custom extractor. The key trick: have an agent draw the diff this way, commit the visualization to the repo and run it again and again without more tokens. Replies show that others had the same idea. RedEagle-dh shares atlas-reviewer, and one reader links codescope. Two more readers want to try it.
+  - **Takeaway:** Try it on a pull request where the text diff is hard to read. Commit the visualization to reuse it for free.
+  - **Try it:** [gh.io/projections](gh.io/projections) · [github.com/RedEagle-dh/atlas-reviewer](github.com/RedEagle-dh/atlas-reviewer) · [github.com/pminkov/codescope](github.com/pminkov/codescope)
+  - 🏷 github-next, projections, diff-visualization, code-review, coding-agents
+- **[pstack: nine Claude Code skills that make an agent prove its own work](https://x.com/ziwenxu_/status/2130956673384657281)** ⭐  
+  `Ziwen` · `2026-12-10` · `15 replies · 15 reposts · 338 likes · 500 bookmarks · 26.1K …`
+  - **Essence:** ziwenxu_ says his team ships a large amount to production each month with pstack. The idea: if the agent cannot prove its work, you babysit it all day. Flow: run /setup-pstack once to pick models, use /poteto-mode for real tasks and /poteto-help when lost. The skills are /sharpen (tighten the prompt), /architect (sketch types and file layout first), /teach, /how, /why (answers from commits and PR talks), /recall (where did I leave off), /create-verification-skill (run the app like a user), /technical-writing and /blast-radius (what else can this break before merge). Typical flow: sharpen, architect, build in poteto-mode, then verify. Install: /plugin marketplace add cursor/plugins, then …
+  - **Takeaway:** The verification skill is the part to copy. Read each skill before you install it.
+  - **Try it:** [github.com/cursor/plugins](github.com/cursor/plugins)
+  - 🏷 pstack, claude-code, agent-skills, verification, plugins
+- **[Stop Spotlight from indexing repos and agent folders with one Claude prompt](https://x.com/NicolasZu/status/2131267717785153752)**  
+  `Nicolas Zullo` · `2026-12-11` · `35 replies · 38 reposts · 1,176 likes · 2,734 bookmarks · …`
+  - **Essence:** NicolasZu says agentic coding on a Mac makes Spotlight index repos and node_modules again and again. This burns CPU, battery and SSD writes. His prompt asks the agent to: use mdfind to find which code, worktree and AI-app folders (Claude, Codex, T3 Code, Cursor, Antigravity, including ~/Library/Application Support) are indexed, skip hidden dotfiles that already show 0, and show file counts. Then exclude the noisy folders in System Settings, Spotlight, Search Privacy (with Computer Use if available). It must not rename folders to .noindex or use .metadata_never_index. Last, verify with mdfind that the excluded folders show 0 while /Applications stays searchable. He says Spotlight caused …
+  - **Takeaway:** The audit step is the value. The fix itself takes two minutes by hand: add your repo root to Search Privacy.
+  - 🏷 spotlight, macos, mdfind, performance, coding-agents
+- **[e2e publishes its pr-review agent skill (SKILL.md)](https://x.com/o_kwasniewski/status/2131385804165685757)**  
+  `Oskar` · `2026-12-11` · `2 replies · 8 likes · 9 bookmarks · 250 views`
+  - **Essence:** In a thread about PR review, simciudev says he thought about a tool like codersbbit but never built it, and asks for a shared setup. o_kwasniewski replies that the skill is public: .dev/skills/pr-review/SKILL.md in the e2e-inc/e2e repository. The e2e project is an open-source testing framework for web, mobile and desktop (Apache-2.0). The reader thanks him, and another reader calls it a really nice skill. The post is short, with 250 views and 9 bookmarks.
+  - **Takeaway:** A real, production PR-review skill file that you can read and adapt.
+  - **Try it:** [github.com/e2e-inc/e2e/blob/main/.dev/skills/pr-review/SKILL …](github.com/e2e-inc/e2e/blob/main/.dev/skills/pr-review/SKILL.md)
+  - 🏷 pr-review, agent-skills, e2e, skill-md, open-source
+- **[GitHub Actions hack: turn on metacopy for up to 5x faster Docker chown and chmod](https://x.com/DanielLockyer/status/2131674983709704382)**  
+  `Daniel Lockyer` · `2026-12-12` · `5 replies · 3 reposts · 92 likes · 91 bookmarks · 6,433 …`
+  - **Essence:** DanielLockyer shares a GitHub Actions step for Docker builds: turn on metacopy, which gives up to a 5x speed gain for chown and chmod operations. Use it as 'lockyer-labs/github-actions-hacks/docker@v0.5.0'. The repository holds measured tweaks that make GitHub-hosted runners faster, for example nodiscard and parallel git checkout (MIT, 61 stars). The post includes one image. The only reply gives praise, so there is no outside test.
+  - **Takeaway:** A one-line CI speed-up. Pin the version, and measure it on your own build before you trust it.
+  - **Try it:** [github.com/lockyer-labs/github-actions-hacks](github.com/lockyer-labs/github-actions-hacks)
+  - 🏷 github-actions, docker, ci-speed, metacopy, build-performance
+- **[Google Cloud: seven ways to review a massive agent-written PR (11,000-line example)](https://x.com/GoogleCloudTech/status/2133604470655180843)** 🎬 ⭐  
+  `Google Cloud Tech` · `2026-12-17` · `38 replies · 189 reposts · 2,004 likes · 3,966 bookmarks · …`
+  - **Essence:** A Google Cloud Tech article by ykdojo. Small PRs are still best. Ask first if a PR can be split. If not, slice the review in layers with Gemini. (1) Run several AI reviewers in parallel that vote on severity, and flag only what many agree on. (2) Question the diff in an agent. A sample prompt is 'Why is this state change guaranteed here?' (3) Have the AI write a TESTING.md that lists every test suite and what it proves, then read it first. (4) Use the open-source repo-walkthrough tool to turn the repo or diff into a graph and video. (5) Run visual QA across phone, tablet and laptop viewports with sub-agents. (6) Convert long notes to audio review with a checkbox for each paragraph. (7) Do a …
+  - **Takeaway:** Layer 3 (TESTING.md first) and layer 1 (severity voting) are the cheapest to copy.
+  - **Try it:** [github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents …](github.com/GoogleCloudPlatform/devrel-demos/tree/main/agents/repo-walkthrough) · [github.com/GoogleCloudPlatform/devrel-demos/pull/1567](github.com/GoogleCloudPlatform/devrel-demos/pull/1567)
+  - 🏷 code-review, agent-generated-code, large-prs, gemini, repo-walkthrough
+- **[land: skip the tests that a PR cannot affect (93% skipped on 2,500 replayed PRs)](https://x.com/Palanikannan_M/status/2133646340400058851)**  
+  `Palani — oss/acc` · `2026-12-17` · `4 likes · 4 bookmarks · 323 views`
+  - **Essence:** Palanikannan_M says he replayed 2,500 real pull requests across 50 open-source repositories. His tool watches what each test reads in the Linux kernel, so it needs no Bazel and no build file. It skipped 93% of the tests, and the CI bill fell from $828 to $9.61. You can try the tool, named land ('faster merges and CI for coding agents'), free at useland.dev. The result is the author's own replay, and the post has 323 views.
+  - **Takeaway:** A promising CI idea with only the author's numbers so far. Test it on one repo before you trust it.
+  - **Try it:** [useland.dev](useland.dev)
+  - 🏷 ci, test-selection, coding-agents, cost-reduction, land
+- **[Use Cloudflare WARP on an iPhone in India with wgcf and the WireGuard app](https://x.com/AmritNigam2/status/2134212118337773798)**  
+  `Amrit Nigam` · `2026-12-19` · `16 replies · 5 reposts · 75 likes · 98 bookmarks · 11.8K …`
+  - **Essence:** AmritNigam2 says Cloudflare's 1.1.1.1 WARP app is not available in India. He found a free way to use WARP on an iPhone with open-source tools: no jailbreak and no App Store region change. It also works with Mac, Windows and Linux. The steps: install wgcf (the unofficial WARP CLI, ViRb3/wgcf) and qrencode. Run 'wgcf register' and 'wgcf generate --keepalive'. Make a QR code with 'qrencode -o warp.png -s 10 -r wgcf-profile.conf'. Scan it in the WireGuard iOS app. On Windows, install both tools with winget. On Linux, download the wgcf binary and run the same commands. The post has 98 bookmarks and 11.7K views. Replies give other ways: change the App Store region for the download, or get the …
+  - **Takeaway:** wgcf is unofficial, so Cloudflare can change or block it. Check the terms of use first.
+  - **Try it:** [github.com/ViRb3/wgcf](github.com/ViRb3/wgcf) · [one.one.one.one](one.one.one.one) · [apps.apple.com/in/app/wireguard/id1441195209](apps.apple.com/in/app/wireguard/id1441195209)
+  - 🏷 cloudflare-warp, wireguard, wgcf, ios, india
+- **[raster: scrub back to a CPU spike on macOS and see which apps jumped](https://x.com/izadoesdev/status/2134241480604610987)**  
+  `Iza` · `2026-12-19` · `21 replies · 4 reposts · 187 likes · 74 bookmarks · 6,201 …`
+  - **Essence:** izadoesdev built raster because his Mac looks innocent as soon as he opens Activity Monitor. You can scrub back in time to a CPU spike and see which apps jumped. The app is 1.96 MB and includes a full CLI made for agents. The GitHub description reads: native macOS resource monitor for local apps and remote devices over SSH, built with Rust (MIT, 21 stars). Replies call it a 'dashcam for the CPU'. Other readers link similar tools: systo (MohammedIbrahim8887/systo) and Argus (Ray-lea/Argus, a task manager for Windows). One reader tells the author to cut the AI fluff from the README.
+  - **Takeaway:** A useful gap in Activity Monitor: history. Check the first release before you give it system access.
+  - **Try it:** [github.com/izadoesdev/raster](github.com/izadoesdev/raster) · [github.com/MohammedIbrahim8887/systo](github.com/MohammedIbrahim8887/systo) · [github.com/Ray-lea/Argus](github.com/Ray-lea/Argus)
+  - 🏷 macos, resource-monitor, rust, cpu-spikes, cli-for-agents
+- **[NoModem: LTE on a $5 ESP32-S3 with no modem chip and no SIM card](https://x.com/vincent_koc/status/2134473088930844846)**  
+  `Vincent Koc` · `2026-12-20` · `46 replies · 58 reposts · 1,012 likes · 753 bookmarks · …`
+  - **Essence:** vincent_koc says it is wild that $5 ESP32 chips can now act as an LTE device with an eSIM. He also found that you can unlock them to sense motion from Wi-Fi signals, which can see through walls, a good fit for agent automation. The repository is jonathanmuller/NoModem (AGPL-3.0, 10.7K stars): LTE on a $5 ESP32-S3 where the Wi-Fi radio becomes a software-defined radio. A reply links a second repository, HeroesLament/newmodem. In the thread, he adds tools that stream data from the radio bands, with an adaptive UI that works on tiny screens, and asks people to share their builds. Replies joke that the FCC will notice. One reader asks if this solves a tiny USB-C tether for a Mac.
+  - **Takeaway:** Impressive demo. Radio rules apply: do not transmit on licensed bands without authorization. See also the RuView post.
+  - **Try it:** [github.com/jonathanmuller/NoModem](github.com/jonathanmuller/NoModem) · [github.com/HeroesLament/newmodem](github.com/HeroesLament/newmodem)
+  - 🏷 esp32, lte, software-defined-radio, wifi-sensing, hardware
+- **[klint: hooks and repo-wide rules that stop agent code from becoming 40-argument functions](https://x.com/rchardkovacs/status/2134614012801307133)**  
+  `Richard Kovacs` · `2026-12-20` · `4 reposts · 25 likes · 100 bookmarks · 7,103 views`
+  - **Essence:** markessien says that after weeks of coding with the Claude Code UI, he opened VS Code and found functions with over 40 arguments and tangled loops. rchardkovacs replies that this happens because you have no hooks and no repo-wide deterministic policy rules. He solved it months ago, and the fix costs nothing. He suggests klint, 'the bridge between vibe coding and agentic engineering' (konvert7/klint, MIT). He admits that business logic is not always correct, but you can prevent unreadable and complex code. klint is a small project (11 stars, last push 15 Dec).
+  - **Takeaway:** The point is right: enforce code shape with hooks and lint rules, not with prompts. Try klint or write your own rules.
+  - **Try it:** [github.com/konvert7/klint](github.com/konvert7/klint)
+  - 🏷 klint, hooks, lint-rules, vibe-coding, code-quality
+- **[apksim: run Android APKs on an Apple Silicon Mac, 4x faster and 15x lighter than the emulator](https://x.com/Lexleontiev/status/2134758513314238466)** 🎬 ⭐  
+  `Alexey Leontyev` · `2026-12-20` · `34 replies · 168 reposts · 1,898 likes · 2,216 bookmarks · …`
+  - **Essence:** Lexleontiev tested the new Android simulator (apksim) for days and calls it a gem for multi-agent development: 4x faster and 15x lighter than the standard emulator, with several simulators in parallel. Mac steps (Apple Silicon only): brew tap android/tap, brew install android-cli, android update, set ANDROID_CLI_APKSIM=1, then run 'android apksim -- app.apk'. The first launch downloads about 600 MB. Linux (x86_64) uses the install script from dl.google.com/android/cli. He notes that it is not announced yet and asks for its roadmap. csinco replies 'Thanks for giving it an early go. Anything we can improve?' Another reader says the original aglose/apksim project is faster and lighter …
+  - **Takeaway:** Good for parallel agent test runs. It is off by default and not officially announced, so expect change.
+  - **Try it:** [github.com/aglose/apksim](github.com/aglose/apksim)
+  - 🏷 android, apksim, simulator, multi-agent, apple-silicon
+- **[HeyPCB open-sources an Oura-style smart ring, down to the circuit boards](https://x.com/justinplaygame/status/2134761467333484557)** 🎬  
+  `Justin Kim` · `2026-12-20` · `182 replies · 653 reposts · 6,326 likes · 7,100 bookmarks · …`
+  - **Essence:** justinplaygame posts that HeyPCB open-sources a smart ring inspired by the Oura Ring 4. It includes editable PCBs, CAD, assembly files and a charging dock. You can fork and edit everything in the browser at heypcb.ai/ring. The linked HeyPCB article, 'Design Your Own Oura Ring', notes that nearly half the ring is battery and the other half is a computer. Readers love the custom PCBs. One bought a $30 Shenzhen ring with a microphone and wrote his own firmware and app, so the ring is a voice link to his phone agent. Another asks for a microphone in the ring so he can talk to his agents. The post has 7.1K bookmarks and 1.1M views.
+  - **Takeaway:** A full open reference for a wearable. The microphone request shows the next idea people want.
+  - **Try it:** [heypcb.ai/ring](heypcb.ai/ring)
+  - 🏷 open-hardware, smart-ring, pcb, heypcb, wearables
+- **[RuView: open-source Wi-Fi 'human radar' (110K stars), with one reader calling it slop](https://x.com/beamnxw/status/2135057924972286377)**  
+  `beamnxw` · `2026-12-21` · `113 replies · 279 reposts · 4,015 likes · 9,716 bookmarks · …`
+  - **Essence:** beamnxw posts that it is open source ('Holy f*ck') with github.com/ruvnet/RuView and says to send it to your AI agent and ask it to turn your Wi-Fi into a human radar. The repository (MIT, about 110K stars) says it turns commodity Wi-Fi signals into real-time spatial intelligence and vital-sign monitoring. A YouTube video, 'The Secret Surveillance System in Your WiFi', is in the thread. Reactions: one reader says it is pure slop and that he lost a whole day on it. Another wants a physical off switch before he gives it to an agent. The author replies that he wants to know exactly when it senses. The post has 9.7K bookmarks and 792K views.
+  - **Takeaway:** Big star count, mixed proof. One reader says he lost a day on it, so run it on test hardware. See also NoModem.
+  - **Try it:** [github.com/ruvnet/RuView](github.com/ruvnet/RuView) · [youtu.be/oBDX_dPvq4A](youtu.be/oBDX_dPvq4A)
+  - 🏷 wifi-sensing, ruview, privacy, open-source, surveillance
+- **[What replaces Claude artifacts for non-developers? A 473-reply thread (and thinkbench)](https://x.com/ellis1/status/2135142349995147540)**  
+  `ellis` · `2026-12-21` · `2 replies · 21 likes · 25 bookmarks · 18.4K views`
+  - **Essence:** abettertake asks what third-party tool can replace Claude 'artifacts' so non-developers can make docs, charts and slides that look good (he wants to leave Claude at his company). ellis1 answers with his tool thinkbench and says he will add HTML sheets quickly if needed. The parent thread has 473 replies. Top answers: make static HTML files you can share on Slack or Drive (MarkovMagnifico, 256 likes), pages in Grok Bot, canvases in Cursor, Hermes Agent from Nous Research, and open-artifacts (openartifactsai/open-artifacts: open, model-agnostic artifacts saved as local plain files for slides, UI, sheets, docs and more). Another reader promotes Glass Apps from Ramp. ChatGPT has sites, but the …
+  - **Takeaway:** No clear winner. The cheapest answer: have the AI write static HTML that people can share.
+  - **Try it:** [github.com/openartifactsai/open-artifacts](github.com/openartifactsai/open-artifacts)
+  - 🏷 claude-artifacts, alternatives, non-developers, html, thinkbench
+- **[gwevans: rules that stop AI-generated UI from looking AI-made, plus a deslop-ui skill](https://x.com/gwevans6/status/2135441238375489556)** ⭐  
+  `grant` · `2026-12-22` · `75 replies · 131 reposts · 3,094 likes · 6,427 bookmarks · …`
+  - **Essence:** gwevans6 says he corrected AI-made UI over 7,000 times in a year. He had Opus 5.6 read more than 4,000 of his Claude Code sessions to find what he repeats most. Text: delete text the user cannot act on, use one term for each concept, no jargon from the codebase, no slogans, buttons name the exact action ('Create X', not 'Submit'), no eyebrow labels, no zero-padded numbers, no 'word · word' separators. Less UI: show each fact once, delete low-value counts and KPI tiles, use the fewest borders, never a colored left border, badges only for exceptions, no glows, gradients or sparkle icons. Layout: use the proximity principle. Process: for a big redesign, draw about three different options …
+  - **Takeaway:** Copy the rules into your own UI skill or rules file. The post has 6.4K bookmarks.
+  - **Try it:** [github.com/gwevans/skills](github.com/gwevans/skills)
+  - 🏷 ui-design, deslop, claude-code, design-rules, agent-skills
 - **[I built Kal, an interpreted programming language from scratch!](https://www.reddit.com/r/IndiaTech/comments/1uf263n/i_built_kal_an_interpreted_programming_language/)**  
   `u/KILLinefficiency` · `2026-06-25` · `↑21 · 13 comments`
   - **Essence:** OP releases v0.1.0 of Kal, a lightweight interpreted language written from scratch in C++ with no third-party dependencies, GPL v3, mixing paradigms and embeddable into C++, Python and JavaScript; he ships a website and GitHub repo and asks for stars. Replies ask whether it was a team effort — OP says he's a solo dev and that this first release took four years with no libraries and no AI — plus what Kal is good for today (CLI tools and embedding) and what the long-term goal is (still being defined). Commenters are impressed by the codebase at a glance, with one reminiscing about dreaming of writing his own OS, and the thread's tone is supportive rather than critical.
@@ -2196,7 +2351,7 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - 🏷 portfolio, projects, hiring, app ideas, resume
 - **[20+ paid open-source internship programs](https://x.com/im_niteshy/status/1551785835116146688)**  
   `Nitesh yadav` · `2022-07-26` · `22 replies · 198 likes`
-  - **Essence:** OP lists stipend-paying open-source internship programs to build development ability: Google Summer of Code, Linux Foundation LFX mentorship, MLH Fellowship, Google Season of Docs, Outreachy, Season of KDE, Girlscript Summer of Code, FSF internships, Linux Kernel Mentorship, Linux Foundation Networking mentorship, FOSSASIA Codeheat and its internship, Red Hat Open Source Contest, Segment Open Fellowship, Open Summer of Code, Open Mainframe Project mentorship, CNCF Mentoring, X.Org EVoC, Hyperledger mentorship, Julia Seasons of Contributions, Summer of Haskell and 24 Pull Requests - each with its application URL. Replies are mostly thanks and save-bot reminders.
+  - **Essence:** OP lists stipend-paying open-source internship programs to build development ability: Google Summer of Code, Linux Foundation LFX mentorship, MLH Fellowship, Google Season of Docs, Outreachy, Season of KDE, Girlscript Summer of Code, FSF internships, Linux Kernel Mentorship, Linux Foundation Networking mentorship, FOSSASIA Codeheat and its internship, Red Hat Open Source Contest, Segment Open Fellowship, Open Summer of Code, Open Mainframe Project mentorship, CNCF Mentoring, X.Org EVoC, Hyperledger mentorship, Julia Seasons of Contributions, Summer of Haskell and 24 Pull Requests - each with its application URL. Replies are mostly thanks and save-bot reminders. The Girlscript Summer of Code …
   - **Takeaway:** Comprehensive global OSS-internship directory - a genuinely useful careers resource.
   - **Try it:** [summerofcode.withgoogle.com](https://summerofcode.withgoogle.com) · [lfx.linuxfoundation.org/tools/mentorship](https://lfx.linuxfoundation.org/tools/mentorship/) · [fellowship.mlh.io](https://fellowship.mlh.io) · [outreachy.org](https://outreachy.org)
   - 🏷 open source, internships, gsoc, outreachy, careers
@@ -2206,12 +2361,6 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - **Takeaway:** Project ladder with ready source code - a practical portfolio path for Web3 roles.
   - **Try it:** [github.com/alto-io/hello-crypto](https://github.com/alto-io/hello-crypto) · [github.com/ethers-io/tutorial-simplestore](https://github.com/ethers-io/tutorial-simplestore) · [github.com/MyEtherWallet/etherwallet](https://github.com/MyEtherWallet/etherwallet) · [github.com/doriancrutcher/blockvotetutorial2](https://github.com/doriancrutcher/blockvotetutorial2)
   - 🏷 web3, blockchain projects, portfolio, solidity, github
-- **[Apply for summer internships via gethired.devhub.co.in](https://x.com/blckchan_vk/status/2019131191207841897)**  
-  `Varun` · `2026-02-04` · `1 reply · 0 likes · 926 views`
-  - **Essence:** Replying to someone hunting summer internship roles and asking for resume feedback (a thread with 35 replies), OP points them to gethired.devhub.co.in; when the poster asks whether the site is even running, OP follows up 'Yes. Just checked. Working for me.' Only one reply digest was captured.
-  - **Takeaway:** Small but concrete lead on an internship portal - verified working at time of posting.
-  - **Try it:** [http://gethired.devhub.co.in](http://gethired.devhub.co.in)
-  - 🏷 internships, job portal, india careers, summer internships
 - **[India's hackathon-based hiring pipelines, month by month](https://x.com/Resorcinolworks/status/2017581625819992435)**  
   `0xReso` · `2026-01-31` · `5 replies · 320 likes · 20.1K views`
   - **Essence:** OP maps the Indian hackathon-based hiring calendar for 2026: Jan-Feb - Microsoft Imagine Cup India qualifiers, MLH-backed hackathons at Indian colleges, early campus scouting by startups; Feb-Mar - Google Summer of Code applications and open-source programs via IITs, NITs, IIITs and community OSS internships; Mar-Apr - TCS CodeVita regional and national rounds, Infosys HackWithInfy, Cognizant and Wipro coding challenges; Apr-May - Accenture Hack Diva, Deloitte India tech challenges, fintech and SaaS startup hackathons; May-Aug - Amazon HackOn, Flipkart GRiD, Adobe India Hackathon, Bajaj HackRx, Walmart Sparkathon, and Paytm, PhonePe and Swiggy tech events. One captured reply just says …
@@ -2222,6 +2371,11 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - **Essence:** Mr Nikola says ChatGPT applied to 500 jobs while he slept and 12 interview calls came within 24 hours. The thread gives the prompts. Step 1: upload your resume and ask ChatGPT to act as a senior recruiter and list 20 job titles you fit with the ATS keywords for each. Step 2: rewrite the resume into a master template with the Google XYZ formula and no red flags. Step 3: turn on Agent mode with the + sign so ChatGPT can open LinkedIn and Indeed. Step 4: ask it to find matching postings from the last 7 days and build a spreadsheet with links, match scores and a tailored resume version for each. The post has about 1.1M views, but the replies are mostly doubtful: 'clickbait', 'seems untrue', and …
   - **Takeaway:** Steps 1, 2 and 4 are a sound resume and tracking routine. The 500-applications and 12-calls result is unproven.
   - 🏷 chatgpt, job-search, resume, ats, agent-mode
+- **[Career-agent prompt: finds AI/ML roles, drafts referral emails and repeats every 6 hours](https://x.com/suvraadeep/status/2134533569439826423)** ⭐  
+  `suvradeep` · `2026-12-20` · `12 replies · 80 reposts · 1,138 likes · 1,707 bookmarks · …`
+  - **Essence:** suvraadeep says he gave his resume and cover message to an agent and it hunted for openings, emailed people for referrals and applied for him. After many DM requests, he posts the prompt as an image (he says it also works with other agent apps). The prompt: attach the resume, a cold-outreach message and a sample from your Sent folder. Act as a personal AI/ML career agent. Find openings for 7 months to 1 year of experience, including roles that ask 1 to 2 years. Prefer product companies, AI startups and research groups. Find recruiters and hiring managers with public, verified work emails. Personalize the cover message for each company and copy the style of your Sent folder. Use a connected …
+  - **Takeaway:** Keep the approval gate in the prompt. Automated LinkedIn browsing can break the site's rules, so use drafts only.
+  - 🏷 job-search, career-agent, referrals, cold-email, cron-automation
 - **[JPMorgan Chase India Salary Megathread (2026)](https://www.reddit.com/r/jpmorganchase_india/comments/1sxer5x/jpmorgan_chase_india_salary_megathread_2026/)** ⭐  
   `u/Think-Way-510` · `2026-04-27` · `↑227 · 157 comments`
   - **Essence:** OP invites JPMorgan Chase India employees to post role, LOB, education, experience, CTC and a 1-10 work-life score, and the 157 replies deliver a genuine comp dataset: an investment-banking VP at 34 reports INR 1.1cr base plus 70-100% bonus (~INR 2cr), a markets QR with 4.5 YOE reports 53+30 (WLB 3), an SDE-2 with 1.9 YOE 21+6 (WLB 7), a senior finance associate 15+5 (WLB 8), non-tech bands of 8-17 LPA (analyst), 15-25 (associate), 25-45 (senior associate), an 18-year ED in product management at 1.2cr + 33L (WLB 8), a 9-year PM at 90+20 with WLB 2, and a 4.5-year SWE at 30 fixed who claims full remote and ~2 hours a day 'cuz of claude'. Several people use the thread to ask what base to …
@@ -2441,9 +2595,9 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
 
 <a id="startups-product-marketing"></a>
 
-## Startups, Product & Marketing (65)
+## Startups, Product & Marketing (66)
 
-<details><summary><b>Show 65 entries</b> — Founder content, growth/marketing tactics, product building, YC/startup programs, side projects, launch strategies</summary>
+<details><summary><b>Show 66 entries</b> — Founder content, growth/marketing tactics, product building, YC/startup programs, side projects, launch strategies</summary>
 
 - **[Technical writer pitch riding on a 'get your website cited by AI tools' article](https://x.com/Tech_girl/status/2105727717077405869)**  
   `Mari` · `2026-09-30` · `2 likes · 39.2K views · 11 bookmarks`
@@ -2793,6 +2947,12 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - **Takeaway:** A useful audit list, but also an ad for a paid tool. Use it as a checklist and decide which tasks to run yourself.
   - **Try it:** [spreadjam.com](https://spreadjam.com/)
   - 🏷 aeo, geo, seo, ai-search, checklist
+- **[Loops: email is free for open-source projects with under 50,000 contacts](https://x.com/frantzfries/status/2135366241485209606)**  
+  `Chris Frantz` · `2026-12-22` · `16 replies · 9 reposts · 151 likes · 101 bookmarks · 13.2K …`
+  - **Essence:** Chris Frantz announces that email is now free for open-source companies and links loops.so/open-source. The page says approved projects send unlimited marketing, product and transactional email free while they have under 50,000 subscribed contacts, with no time limit and no Loops branding (the normal plan was $249 a month). A maintainer who can speak for the project applies, and Loops reviews each application and replies by email. An open-core project with a paid version can apply. Above 50,000 contacts, standard prices apply. The regular free plan is 1,000 contacts and 4,000 sends in 30 days. Replies: emailexpert will update its listing, and one user already got the plan.
+  - **Takeaway:** Apply with your repository link if you run an open-source project that sends email.
+  - **Try it:** [loops.so/open-source](loops.so/open-source)
+  - 🏷 loops, email, open-source, free-tier, startups
 - **[I built ThreadLens: upload a chat export and see the patterns in any argument](https://www.linkedin.com/feed/update/urn:li:activity:7467073714950434816)**  
   `Vipul Bajaj` · `2026-06-01` · `♥44 · 4 comments`
   - **Essence:** Vipul tells the origin story of ThreadLens: a friend emerged from a fight absolutely sure she was right because she only had screenshots, so he had her drop a full chat export into what he'd been building — and seeing every message and gap, not just her selected ones, changed her view in twenty minutes. The product takes WhatsApp, Telegram or iMessage exports, runs entirely in the browser with no account, and shows who messages first, who waits longer, who apologizes more and who escalates, with an optional AI that only sees what you ask about; it's free. The four replies are light praise and a joke he leans into — 'every group chat has someone who remembers every message and someone who …
@@ -2873,9 +3033,9 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
 
 <a id="life-relationships-self-improvement"></a>
 
-## Life, Relationships & Self-Improvement (4)
+## Life, Relationships & Self-Improvement (6)
 
-<details><summary><b>Show 4 entries</b> — Relationships, habits, psychology, dating/marriage, soft skills, lifestyle design, motivation</summary>
+<details><summary><b>Show 6 entries</b> — Relationships, habits, psychology, dating/marriage, soft skills, lifestyle design, motivation</summary>
 
 - **[35k INR desk setup - 'anything to change from here?'](https://x.com/vidit_odedra/status/2070804023511597410)**  
   `vidit._od` · `2026-06-27` · `264 replies · 38 reposts · 976 likes · 276.3K views · 1.3K …`
@@ -2897,6 +3057,16 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - **Essence:** OP shares eight months of nikkah takeaways for men: learn women's skincare and makeup vocabulary (contour, lip oil, brands like Huda) to gift well, baby's breath and fluffy toys make great gifts, control your temperament constantly, post and react to her reels even when not asked, and above all fix your memory with a diary - expensive gifts matter less than meaningful ones. The self-thread continues the list, jokes with angry repliers ('some of you are either incels or really hate happiness'), confirms he's sending his wife another bouquet, and drops an NGL link for anonymous questions. The post drew 281 replies and 34K likes with only 8 captured conversation tweets.
   - **Takeaway:** Viral relationship thread with an unusually specific gift/gesture checklist; light but high-reach.
   - 🏷 marriage, relationships, gifts, habits
+- **[Prompt: turn a neuroplasticity article into a 30-day habit-loop plan](https://x.com/benmathew/status/2132125854251823109)**  
+  `benmathew` · `2026-12-13` · `4 replies · 6 reposts · 26 likes · 50 bookmarks · 9,978 …`
+  - **Essence:** benmathew quotes alexeixbt's article 'Neuroplasticity: How Repetition Quietly Decides Who You Become' and gives a prompt for it. Paste the article link and ask the AI to name three bad neural loops that you repeat without thought, only loops it can back with specific moments from your history. For each loop it gives the trigger, routine and payoff. Then it builds a 30-day plan that breaks the loops one at a time: same trigger, new routine, one daily action under 10 minutes and one number to track. He says he asked his agent to run the schedule and report back in 30 days.
+  - **Takeaway:** This works only if the chat has your history. Without it, the AI will guess generic loops.
+  - 🏷 neuroplasticity, habits, prompts, 30-day-plan, self-improvement
+- **[Make Claude interview you first, before it gives life advice from Dan Koe's article](https://x.com/maheshkonchada2/status/2132483761015251147)**  
+  `maheshkonchada2` · `2026-12-14` · `2 replies · 35 reposts · 491 likes · 607 bookmarks · 103.6K …`
+  - **Essence:** Many people paste Dan Koe's article 'I'm 30. If you feel lost in your 20s, read this' into Claude. maheshkonchada2 argues that Claude barely knows you, so the advice is a horoscope. His prompt: read the article, do not advise yet, ask 10 questions one at a time about how you spend time, money and attention, and push back on excuses. Then, with no flattery and with evidence, answer six points: (1) lost, on someone else's path or exploring, (2) spectator, cog, hermit or builder, (3) the gap between what you say and what you do, (4) the one belief that keeps you stuck, (5) where you will be in 5 years if nothing changes, and (6) a 7-day experiment instead of a 5-year plan. A reply says you can …
+  - **Takeaway:** The interview step is the useful part. It gives the model real data about you.
+  - 🏷 prompts, self-reflection, dan-koe, claude, decision-making
 
 </details>
 
@@ -2995,9 +3165,9 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
 
 <a id="tech-industry-news"></a>
 
-## Tech Industry & News (6)
+## Tech Industry & News (8)
 
-<details><summary><b>Show 6 entries</b> — Company announcements, industry drama, big-tech news, product launches by majors, policy</summary>
+<details><summary><b>Show 8 entries</b> — Company announcements, industry drama, big-tech news, product launches by majors, policy</summary>
 
 - **[How Hotstar streams to 65M+ concurrent viewers over HLS](https://x.com/mehulmpt/status/2031803518630453287)**  
   `Mehul Mohan` · `2026-03-11` · `18 replies · 39 reposts · 820 likes · 65.8K views · 491 …`
@@ -3032,14 +3202,26 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - **Takeaway:** If you use Railway, rotate your secrets and report any AI token charges that you did not make.
   - **Try it:** [blog.railway.com/p/incident-report-october-security …](https://blog.railway.com/p/incident-report-october-security-incident)
   - 🏷 railway, security-incident, oidc, secrets, build-isolation
+- **[India's DoT: SIM binding for messaging apps starts 1 January 2027](https://x.com/CowardlyHacker/status/2131790287102157310)** ⭐  
+  `Courage` · `2026-12-12` · `19 replies · 80 reposts · 1,085 likes · 743 bookmarks · …`
+  - **Essence:** CowardlyHacker (X marks the account as commentary) relays a DoT India post of 12 Dec: the SIM-binding directions to messaging app providers take effect from 1.1.2027. Binding for existing accounts is ordinarily automated, with due support and a chance to comply before non-compliant accounts are logged out. News reports checked on 23 Dec name WhatsApp, Telegram, Snapchat, Arattai, ShareChat, Josh, JioChat and Signal. New accounts need SIM binding from that date. Existing accounts move in phases. Users can lose access if the registered SIM is removed or inactive. One report says web and desktop access is not affected. Reports differ on how fast existing accounts are checked. One reply warns …
+  - **Takeaway:** Keep the SIM that you registered with active in your phone from 1 Jan. Read the DoT text for details.
+  - **Try it:** [fonearena.com/blog/498671/dot-sim-binding-mandate-messaging …](fonearena.com/blog/498671/dot-sim-binding-mandate-messaging-apps.html)
+  - 🏷 sim-binding, dot-india, whatsapp, telegram, regulation
+- **[keytremor: a MacBook's motion sensor can leak keystrokes (tqbf calls it old news)](https://x.com/tqbf/status/2132625860100591905)**  
+  `Thomas H. Ptacek` · `2026-12-14` · `17 replies · 115 reposts · 617 likes · 325 bookmarks · …`
+  - **Essence:** Thomas Ptacek (tqbf) calls this '2005 Usenix' work: a motion sensor in a MacBook can be read by every app, and keystrokes can be read from it. He links ds-kimi/keytremor (805 stars, MIT), which says your MacBook can feel what you type through the built-in motion sensor. In the thread, he adds a limit: random apps cannot generally act as keyloggers for every other app, because separating apps is a main job of the operating system. Other links in the thread are an IEEE Spectrum story on an AI that tells what you type from side-channel signals, and ambilux/SensorLock, a macOS menu-bar app for Apple silicon that covers the accelerometer and gyroscope (privacy and security). The post has 62K …
+  - **Takeaway:** A known class of side channel, now with working code. Treat sensor access like a permission.
+  - **Try it:** [github.com/ds-kimi/keytremor](github.com/ds-kimi/keytremor) · [github.com/ambilux/SensorLock](github.com/ambilux/SensorLock) · [spectrum.ieee.org/side-channel-attack](spectrum.ieee.org/side-channel-attack)
+  - 🏷 side-channel, macos, keylogging, motion-sensor, security
 
 </details>
 
 <a id="other"></a>
 
-## Other (6)
+## Other (5)
 
-<details><summary><b>Show 6 entries</b> — Genuinely uncategorizable items; explain in subcategory</summary>
+<details><summary><b>Show 5 entries</b> — Genuinely uncategorizable items; explain in subcategory</summary>
 
 - **[Hacker dumps a Voice AI company's prod data via IDOR and BAC](https://x.com/archiexzzz/status/2030144621003878586)**  
   `Archie Sengupta` · `2026-03-07` · `131 replies · 96 reposts · 2.2K likes · 348.6K views · 1.7K …`
@@ -3061,12 +3243,6 @@ and a one-line **takeaway** — you shouldn't need to click through to get the p
   - **Essence:** Harkirat Singh: personalized software in Rust everywhere might become the norm, quoting 'Rust is a beautiful language if you don't have to look at it' — replies attribute the line to DHH (Anas, Arvind). The replies are the debate: Fauzan (Rust is Arijit Singh to Bollywood; if nobody looks at the code, C/C++/Zig do fine); Akshat (experiment in Python, build in Rust); Milind (Rust-everywhere is not the way, Rust is great at low-level); Anderson (Rust fanatics are the new crypto bros); Siddhant (bad name for a fine-wine language). 42 replies, 46 reposts, 1.2K likes. Category rationale: opinion debate, not a tool, tutorial or news item.
   - **Takeaway:** The DHH attribution plus the experiment-in-Python-build-in-Rust rule are the keepers.
   - 🏷 rust, programming-languages, debate
-- **[A free edu-style email at mail.flame.edu.kg, with an invite code: treat with care](https://x.com/Nico69Oliveira/status/2119347566316019958)**  
-  `Nico爱分享` · `2026-11-08` · `80 replies · 156 reposts · 2.7K likes · 5.5K bookmarks · …`
-  - **Essence:** Nico posts mail.flame.edu.kg, which offers a free student-style email address valid until 2083 with no student ID. The first invite code was Happy November 11th. Later posts in the thread give new codes (Snowden, FREESnowden) and admit the domain is a Kyrgyzstan education domain. Replies are mixed. One user got an address, but a site did not accept it as a university address. Others say the invite code expired, or ask how to use it for education benefits when a form asks for a university name. This looks like a way around student verification, and many programs ban such use.
-  - **Takeaway:** Do not rely on it for student perks, because services check eligibility and can close accounts. Use a real student status.
-  - **Try it:** [mail.flame.edu.kg](https://mail.flame.edu.kg/)
-  - 🏷 edu-email, student-perks, invite-code, risk, free
 - **[MOCK PAPERS FOR BSTAT/MSTAT EXAM](https://www.reddit.com/r/ISIKolkata/comments/1snq0wn/mock_papers_for_bstatmstat_exam/)**  
   `u/WearySuggestion9500` · `2026-04-17` · `↑8 · 1 comment`
   - **Essence:** OP asks r/ISIKolkata whether mock papers for the ISI BStat/MStat entrance exam are available online, specifically RSM mocks. The single reply points to a Telegram channel (Scieastra) where they can be found and offers to trade — asking that any mocks found elsewhere be sent to them too. That is the whole thread: a one-question, one-answer resource hunt.
@@ -3082,7 +3258,7 @@ bookmarks-vault/                  ← also an Obsidian vault (open this folder i
 ├── README.md                     ← you are here (generated)
 ├── Home.md                       ← Obsidian dashboard (generated)
 ├── Categories/*.md               ← 14 category index notes
-├── Entries/*.md                  ← 517 bookmark notes, one per entry (frontmatter + tags)
+├── Entries/*.md                  ← 547 bookmark notes, one per entry (frontmatter + tags)
 ├── Bookmarks_Categorized.xlsx    ← the full workbook: README + Master Index + a sheet per category
 ├── category_taxonomy.json        ← the fixed category list used for sorting
 ├── data/
@@ -3116,5 +3292,5 @@ python scripts/generate_obsidian.py    # rows → Home.md + Categories/ + Entrie
 ```
 
 _Extraction: Ego browser automation over X Bookmarks, Reddit Saved and LinkedIn Saved Posts._
-_Coverage: 474 X bookmarks (5 original tweets now deleted — flagged in their entries), all Reddit
+_Coverage: 504 X bookmarks (5 original tweets now deleted — flagged in their entries), all Reddit
 saved items, and all LinkedIn saved posts. Replies captured are the top ~15 per thread._
